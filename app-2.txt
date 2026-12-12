@@ -1,0 +1,758 @@
+tot,Kricketune,Shinx,Luxio,Luxray,Budew,Roserade,Cranidos,Rampardos,Shieldon,Bastiodon,Burmy,Wormadam,Mothim,Combee,Vespiquen,Pachirisu,Buizel,Floatzel,Cherubi,Cherrim,Shellos,Gastrodon,Ambipom,Drifloon,Drifblim,Buneary,Lopunny,Mismagius,Honchkrow,Glameow,Purugly,Chingling,Stunky,Skuntank,Bronzor,Bronzong,Bonsly,Mime Jr.,Happiny,Chatot,Spiritomb,Gible,Gabite,Garchomp,Munchlax,Riolu,Lucario,Hippopotas,Hippowdon,Skorupi,Drapion,Croagunk,Toxicroak,Carnivine,Finneon,Lumineon,Mantyke,Snover,Abomasnow,Weavile,Magnezone,Lickilicky,Rhyperior,Tangrowth,Electivire,Magmortar,Togekiss,Yanmega,Leafeon,Glaceon,Gliscor,Mamoswine,Porygon-Z,Gallade,Probopass,Dusknoir,Froslass,Rotom,Uxie,Mesprit,Azelf,Dialga,Palkia,Heatran,Regigigas,Giratina,Cresselia,Phione,Manaphy,Darkrai,Shaymin,Arceus,Victini,Snivy,Servine,Serperior,Tepig,Pignite,Emboar,Oshawott,Dewott,Samurott,Patrat,Watchog,Lillipup,Herdier,Stoutland,Purrloin,Liepard,Pansage,Simisage,Pansear,Simisear,Panpour,Simipour,Munna,Musharna,Pidove,Tranquill,Unfezant,Blitzle,Zebstrika,Roggenrola,Boldore,Gigalith,Woobat,Swoobat,Drilbur,Excadrill,Audino,Timburr,Gurdurr,Conkeldurr,Tympole,Palpitoad,Seismitoad,Throh,Sawk,Sewaddle,Swadloon,Leavanny,Venipede,Whirlipede,Scolipede,Cottonee,Whimsicott,Petilil,Lilligant,Basculin,Sandile,Krokorok,Krookodile,Darumaka,Darmanitan,Maractus,Dwebble,Crustle,Scraggy,Scrafty,Sigilyph,Yamask,Cofagrigus,Tirtouga,Carracosta,Archen,Archeops,Trubbish,Garbodor,Zorua,Zoroark,Minccino,Cinccino,Gothita,Gothorita,Gothitelle,Solosis,Duosion,Reuniclus,Ducklett,Swanna,Vanillite,Vanillish,Vanilluxe,Deerling,Sawsbuck,Emolga,Karrablast,Escavalier,Foongus,Amoonguss,Frillish,Jellicent,Alomomola,Joltik,Galvantula,Ferroseed,Ferrothorn,Klink,Klang,Klinklang,Tynamo,Eelektrik,Eelektross,Elgyem,Beheeyem,Litwick,Lampent,Chandelure,Axew,Fraxure,Haxorus,Cubchoo,Beartic,Cryogonal,Shelmet,Accelgor,Stunfisk,Mienfoo,Mienshao,Druddigon,Golett,Golurk,Pawniard,Bisharp,Bouffalant,Rufflet,Braviary,Vullaby,Mandibuzz,Heatmor,Durant,Deino,Zweilous,Hydreigon,Larvesta,Volcarona,Cobalion,Terrakion,Virizion,Tornadus,Thundurus,Reshiram,Zekrom,Landorus,Kyurem,Keldeo,Meloetta,Genesect,Chespin,Quilladin,Chesnaught,Fennekin,Braixen,Delphox,Froakie,Frogadier,Greninja,Bunnelby,Diggersby,Fletchling,Fletchinder,Talonflame,Scatterbug,Spewpa,Vivillon,Litleo,Pyroar,Flabébé,Floette,Florges,Skiddo,Gogoat,Pancham,Pangoro,Furfrou,Espurr,Meowstic,Honedge,Doublade,Aegislash,Spritzee,Aromatisse,Swirlix,Slurpuff,Inkay,Malamar,Binacle,Barbaracle,Skrelp,Dragalge,Clauncher,Clawitzer,Helioptile,Heliolisk,Tyrunt,Tyrantrum,Amaura,Aurorus,Sylveon,Hawlucha,Dedenne,Carbink,Goomy,Sliggoo,Goodra,Klefki,Phantump,Trevenant,Pumpkaboo,Gourgeist,Bergmite,Avalugg,Noibat,Noivern,Xerneas,Yveltal,Zygarde,Diancie,Hoopa,Volcanion,Rowlet,Dartrix,Decidueye,Litten,Torracat,Incineroar,Popplio,Brionne,Primarina,Pikipek,Trumbeak,Toucannon,Yungoos,Gumshoos,Grubbin,Charjabug,Vikavolt,Crabrawler,Crabominable,Oricorio,Cutiefly,Ribombee,Rockruff,Lycanroc,Wishiwashi,Mareanie,Toxapex,Mudbray,Mudsdale,Dewpider,Araquanid,Fomantis,Lurantis,Morelull,Shiinotic,Salandit,Salazzle,Stufful,Bewear,Bounsweet,Steenee,Tsareena,Comfey,Oranguru,Passimian,Wimpod,Golisopod,Sandygast,Palossand,Pyukumuku,Type: Null,Silvally,Minior,Komala,Turtonator,Togedemaru,Mimikyu,Bruxish,Drampa,Dhelmise,Jangmo-o,Hakamo-o,Kommo-o,Tapu Koko,Tapu Lele,Tapu Bulu,Tapu Fini,Cosmog,Cosmoem,Solgaleo,Lunala,Nihilego,Buzzwole,Pheromosa,Xurkitree,Celesteela,Kartana,Guzzlord,Necrozma,Magearna,Marshadow,Poipole,Naganadel,Stakataka,Blacephalon,Zeraora,Meltan,Melmetal,Grookey,Thwackey,Rillaboom,Scorbunny,Raboot,Cinderace,Sobble,Drizzile,Inteleon,Skwovet,Greedent,Rookidee,Corvisquire,Corviknight,Blipbug,Dottler,Orbeetle,Nickit,Thievul,Gossifleur,Eldegoss,Wooloo,Dubwool,Chewtle,Drednaw,Yamper,Boltund,Rolycoly,Carkol,Coalossal,Applin,Flapple,Appletun,Silicobra,Sandaconda,Cramorant,Arrokuda,Barraskewda,Toxel,Toxtricity,Sizzlipede,Centiskorch,Clobbopus,Grapploct,Sinistea,Polteageist,Hatenna,Hattrem,Hatterene,Impidimp,Morgrem,Grimmsnarl,Obstagoon,Perrserker,Cursola,Sirfetch'd,Mr. Rime,Runerigus,Milcery,Alcremie,Falinks,Pincurchin,Snom,Frosmoth,Stonjourner,Eiscue,Indeedee,Morpeko,Cufant,Copperajah,Dracozolt,Arctozolt,Dracovish,Arctovish,Duraludon,Dreepy,Drakloak,Dragapult,Zacian,Zamazenta,Eternatus,Kubfu,Urshifu,Zarude,Regieleki,Regidrago,Glastrier,Spectrier,Calyrex,Wyrdeer,Kleavor,Ursaluna,Basculegion,Sneasler,Overqwil,Enamorus,Sprigatito,Floragato,Meowscarada,Fuecoco,Crocalor,Skeledirge,Quaxly,Quaxwell,Quaquaval,Lechonk,Oinkologne,Tarountula,Spidops,Nymble,Lokix,Pawmi,Pawmo,Pawmot,Tandemaus,Maushold,Fidough,Dachsbun,Smoliv,Dolliv,Arboliva,Squawkabilly,Nacli,Naclstack,Garganacl,Charcadet,Armarouge,Ceruledge,Tadbulb,Bellibolt,Wattrel,Kilowattrel,Maschiff,Mabosstiff,Shroodle,Grafaiai,Bramblin,Brambleghast,Toedscool,Toedscruel,Klawf,Capsakid,Scovillain,Rellor,Rabsca,Flittle,Espathra,Tinkatink,Tinkatuff,Tinkaton,Wiglett,Wugtrio,Bombirdier,Finizen,Palafin,Varoom,Revavroom,Cyclizar,Orthworm,Glimmet,Glimmora,Greavard,Houndstone,Flamigo,Cetoddle,Cetitan,Veluza,Dondozo,Tatsugiri,Annihilape,Clodsire,Farigiraf,Dudunsparce,Kingambit,Great Tusk,Scream Tail,Brute Bonnet,Flutter Mane,Slither Wing,Sandy Shocks,Iron Treads,Iron Bundle,Iron Hands,Iron Jugulis,Iron Moth,Iron Thorns,Frigibax,Arctibax,Baxcalibur,Gimmighoul,Gholdengo,Wo-Chien,Chien-Pao,Ting-Lu,Chi-Yu,Roaring Moon,Iron Valiant,Koraidon,Miraidon,Walking Wake,Iron Leaves,Dipplin,Poltchageist,Sinistcha,Okidogi,Munkidori,Fezandipiti,Ogerpon,Archaludon,Hydrapple,Gouging Fire,Raging Bolt,Iron Boulder,Iron Crown,Terapagos,Pecharunt".split(",");
+const TYPE_EN = {"Plante": "Grass", "Poison": "Poison", "Feu": "Fire", "Vol": "Flying", "Eau": "Water", "Insecte": "Bug", "Normal": "Normal", "Électrik": "Electric", "Sol": "Ground", "Fée": "Fairy", "Combat": "Fighting", "Psy": "Psychic", "Roche": "Rock", "Glace": "Ice", "Spectre": "Ghost", "Dragon": "Dragon", "Ténèbres": "Dark", "Acier": "Steel"};
+const AB_EN = {"Absentéisme": "Truant", "Absorb Eau": "Water Absorb", "Absorb Volt": "Volt Absorb", "Absorbe-Terre": "Earth Eater", "Acharné": "Defiant", "Adaptabilité": "Adaptability", "Affût": "Stakeout", "Agitation": "Hustle", "Ailes Bourrasque": "Gale Wings", "Air Lock": "Air Lock", "Alerte Neige": "Snow Warning", "Amour Filial": "Parental Bond", "Analyse": "Analytic", "Analyste": "Analytic", "Animacœur": "Soul-Heart", "Annule Garde": "No Guard", "Anti-Bruit": "Soundproof", "Anticipation": "Anticipation", "Anxiété": "Unnerve", "Armumagma": "Magma Armor", "Armurbaston": "Battle Armor", "Armure Caudale": "Armor Tail", "Armure Miroir": "Mirror Armor", "Armurouillée": "Weak Armor", "Aroma-Voile": "Aroma Veil", "Attention": "Inner Focus", "Aura Féérique": "Fairy Aura", "Aura Inversée": "Aura Break", "Aura Ténébreuse": "Dark Aura", "Aéroporté": "Wind Rider", "Baigne Sable": "Sand Rush", "Bajoues": "Cheek Pouch", "Banc": "Schooling", "Battant": "Competitive", "Benêt": "Oblivious", "Bien Cuit": "Well-Baked Body", "Blanche Ruade": "Chilling Neigh", "Bois du Fléau": "Tablets of Ruin", "Boom Final": "Aftermath", "Boost Acier": "Steely Spirit", "Boost Chimère": "Beast Boost", "Bouclier-Carcan": "Shields Down", "Boule de Poils": "Fluffy", "Brasier": "Blaze", "Breuvage Suspect": "Curious Medicine", "Brise Moule": "Mold Breaker", "Bulle d'Eau": "Water Bubble", "Calque": "Trace", "Cauchemar": "Bad Dreams", "Cercle d'Énergie": "Power Spot", "Chanceux": "Super Luck", "Charge Quantique": "Quark Drive", "Charge Rocheuse": "Rocky Payload", "Chasse-Neige": "Slush Rush", "Chaîne Toxique": "Toxic Chain", "Cherche Miel": "Honey Gather", "Cheveux Emmêlés": "Tangling Hair", "Chien de Garde": "Guard Dog", "Chlorophylle": "Chlorophyll", "Ciel Gris": "Cloud Nine", "Collab": "Costar", "Coloforce": "Huge Power", "Colérique": "Anger Point", "Comateux": "Comatose", "Commandant": "Commander", "Contestation": "Contrary", "Coque Armure": "Shell Armor", "Corps Ardent": "Flame Body", "Corps Coloré": "Dazzling", "Corps Gel": "Ice Body", "Corps Maudit": "Cursed Body", "Corps Sain": "Clear Body", "Corps en Or": "Good as Gold", "Corrosion": "Corrosion", "Courroupace": "Anger Shell", "Crachin": "Drizzle", "Cran": "Guts", "Cruauté": "Merciless", "Créa-Brume": "Misty Surge", "Créa-Herbe": "Grassy Surge", "Créa-Psy": "Psychic Surge", "Créa-Élec": "Electric Surge", "Cuvette": "Rain Dish", "Cœur Noble": "Justified", "Cœur Soin": "Healer", "Cœur de Coq": "Big Pecks", "Danseuse": "Dancer", "Dent de Dragon": "Dragon's Maw", "Don Floral": "Flower Gift", "Dracolère": "Berserk", "Début Calme": "Slow Start", "Déclic Fringale": "Hunger Switch", "Déclic Tactique": "Stance Change", "Défaitiste": "Defeatist", "Dégobage": "Gulp Missile", "Déguisement": "Color Change", "Délestage": "Unburden", "Dépôt Toxique": "Toxic Debris", "Effilochage": "Cotton Down", "Endurance": "Stamina", "Engrais": "Overgrow", "Entêtement": "Gorilla Tactics", "Envelocape": "Overcoat", "Esprit Vital": "Vital Spirit", "Essaim": "Swarm", "Expert Acier": "Steelworker", "Expul'Sable": "Sand Spit", "Expuls'Organes": "Innards Out", "Fantômasque": "Disguise", "Farceur": "Prankster", "Fermeté": "Sturdy", "Feuil. Garde": "Leaf Guard", "Filtre": "Filter", "Flora-Voile": "Flower Veil", "Floraison": "Flower Gift", "Force Mycélium": "Mycelium Might", "Force Pure": "Pure Power", "Force Sable": "Sand Force", "Force Soleil": "Solar Power", "Fouille": "Frisk", "Frein": "Stall", "Fuite": "Run Away", "Garde Amie": "Friend Guard", "Garde Magik": "Magic Guard", "Garde Mystik": "Wonder Guard", "Gaz Inhibiteur": "Neutralizing Gas", "Glissade": "Swift Swim", "Gloutonnerie": "Gluttony", "Gluant": "Gooey", "Glue": "Sticky Hold", "Griffe Dure": "Tough Claws", "Herbivore": "Sap Sipper", "Hospitalité": "Hospitality", "Hydratation": "Hydration", "Hydrocompaction": "Water Compaction", "Hyper Cutter": "Hyper Cutter", "Ignifu-Voile": "Water Veil", "Ignifuge": "Heatproof", "Illusion": "Illusion", "Impassible": "Steadfast", "Imposteur": "Imposter", "Impudence": "Moxie", "Inconscient": "Unaware", "Infiltration": "Infiltrator", "Inflexible": "Stalwart", "Insomnia": "Insomnia", "Intimidation": "Intimidate", "Isograisse": "Thick Fat", "Joli Sourire": "Cute Charm", "Lavabo": "Storm Drain", "Lentiteintée": "Tinted Lens", "Libéro": "Libero", "Longue Portée": "Long Reach", "Luminescence": "Illuminate", "Lunatique": "Moody", "Lévitation": "Levitate", "Machine à Vapeur": "Steam Engine", "Magicien": "Magician", "Magnépiège": "Magnet Pull", "Majesté": "Queenly Majesty", "Maladresse": "Klutz", "Marionnettiste Toxique": "Poison Puppeteer", "Marque Ombre": "Shadow Tag", "Matinal": "Early Bird", "Mimétisme": "Mimicry", "Minus": "Minus", "Miroir Magik": "Magic Bounce", "Mode Transe": "Zen Mode", "Moins": "Minus", "Moiteur": "Damp", "Momie": "Mummy", "Moteur Hadron": "Hadron Engine", "Motorisé": "Motor Drive", "Mue": "Shed Skin", "Multi-Coups": "Skill Link", "Multitype": "Multitype", "Multiécaille": "Multiscale", "Médic Nature": "Natural Cure", "Méga Blaster": "Mega Launcher", "Métal Lourd": "Heavy Metal", "Métal Léger": "Light Metal", "Métallo-Garde": "Full Metal Body", "Météo": "Forecast", "Mûrissement": "Ripen", "Nettoyeur": "Screen Cleaner", "Noire Ruade": "Grim Neigh", "Normalise": "Normalize", "Opportuniste": "Opportunist", "Paléosynthèse": "Protosynthesis", "Paratonnerre": "Lightning Rod", "Pare-Balles": "Bulletproof", "Peau Céleste": "Aerilate", "Peau Dure": "Rough Skin", "Peau Féérique": "Pixilate", "Peau Gelée": "Refrigerate", "Peau Miracle": "Wonder Skin", "Peau Sèche": "Dry Skin", "Peau Électrique": "Galvanize", "Perles du Fléau": "Beads of Ruin", "Pickpocket": "Pickpocket", "Pied Confus": "Tangled Feet", "Pied Véloce": "Quick Feet", "Piège": "Arena Trap", "Plus": "Plus", "Poing Invisible": "Unseen Fist", "Poing de Fer": "Iron Fist", "Point Poison": "Poison Point", "Poisseux": "Gooey", "Pose Spore": "Effect Spore", "Pouls Orichalque": "Orichalcum Pulse", "Pression": "Pressure", "Prioritaire": "Triage", "Prisme-Armure": "Prism Armor", "Prognathe": "Strong Jaw", "Protéen": "Protean", "Prédiction": "Forewarn", "Puanteur": "Stench", "Punk Rock": "Punk Rock", "Pétoche": "Rattled", "Querelleur": "Scrappy", "Rage Poison": "Toxic Boost", "Ramassage": "Pickup", "Rassemblement": "Power Construct", "Receveur": "Receiver", "Regard Vif": "Keen Eye", "Rideau Neige": "Snow Cloak", "Rivalité": "Rivalry", "Rumination": "Cud Chew", "Récolte": "Harvest", "Régé-Force": "Regenerator", "Sable Volant": "Sand Stream", "Sans Limite": "Sheer Force", "Sel Purificateur": "Purifying Salt", "Semeur de Graines": "Seed Sower", "Simple": "Simple", "Sirop Suprême": "Supersweet Syrup", "Sniper": "Sniper", "Soin Poison": "Poison Heal", "Solide Roc": "Solid Rock", "Sortie d'Urgence": "Emergency Exit", "Spectro-Bouclier": "Shadow Shield", "Statik": "Static", "Suintement": "Liquid Ooze", "Surf Caudal": "Surge Surfer", "Suzerain": "Supreme Overlord", "Symbiose": "Symbiosis", "Synchro": "Synchronize", "Système Alpha": "RKS System", "Sécheresse": "Drought", "Sérénité": "Serene Grace", "Technicien": "Technician", "Tempo Perso": "Own Tempo", "Tension": "Unnerve", "Tir Rapide": "Quick Draw", "Toison Herbue": "Grass Pelt", "Toison Épaisse": "Fur Coat", "Torche": "Flash Fire", "Torrent": "Torrent", "Toxitouch": "Poison Touch", "Tranchant": "Sharpness", "Transistor": "Transistor", "Triomphe": "Victory Star", "Turbo": "Speed Boost", "TurboBrasier": "Turboblaze", "Télécharge": "Download", "Télépathe": "Telepathy", "Téméraire": "Reckless", "Téra-Mutation": "Tera Shift", "Téra-Voltage": "Teravolt", "Tête de Glace": "Ice Face", "Tête de Roc": "Rock Head", "Vaccin": "Immunity", "Vase du Fléau": "Vessel of Ruin", "Ventouse": "Suction Cups", "Voile Pastel": "Pastel Veil", "Voile Sable": "Sand Veil", "Voile Sucré": "Sweet Veil", "Voix Liquide": "Liquid Voice", "Zéro Héros": "Zero to Hero", "Âme Errante": "Wandering Spirit", "Écaille Spé.": "Marvel Scale", "Écailles Glacées": "Ice Scales", "Échange Thermique": "Thermal Exchange", "Échauffement": "Limber", "Écran Fumée": "White Smoke", "Écran Poudre": "Shield Dust", "Égide Inflexible": "Dauntless Shield", "Électromorphose": "Electromorphosis", "Énergie Éolienne": "Wind Power", "Épine de Fer": "Iron Barbs", "Épée Intrépide": "Intrepid Sword", "Épée du Fléau": "Sword of Ruin", "Œil Composé": "Compound Eyes", "Œil Spirituel": "Mind's Eye"};
+const slugN = s => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+const EN_BY_SLUG = {}; EN_NAMES.forEach(n => { EN_BY_SLUG[slugN(n.replace("♀","f").replace("♂","m"))] = n; });
+function enName(p){
+  const m = p[0].match(/^(.*)-(mega|alola|galar|hisui)(?:-([xyz]))?$/);
+  if(!m) return EN_NAMES[p[1]-1] || p[2];
+  const base = EN_BY_SLUG[slugN(m[1])] || m[1];
+  return m[2] === "mega" ? "Mega " + base + (m[3] ? " " + m[3].toUpperCase() : "")
+    : (m[2] === "alola" ? "Alolan " : m[2] === "galar" ? "Galarian " : "Hisuian ") + base;
+}
+const tType = t => LANG === "en" ? (TYPE_EN[t] || t) : t;
+if(LANG === "en") DATA.forEach(p => { p[2] = enName(p); p[3] = p[3].map(tType); p[4] = p[4].map(a => AB_EN[a] || a); if(p[5]) p[5] = AB_EN[p[5]] || p[5]; });
+
+// --- Traduction de l'interface (textes statiques et dynamiques) : dictionnaire exact + motifs
+const I18N_D = {"⚖️ Ordre de grandeur":"⚖️ Order of magnitude","Écart":"Gap","Défense":"Defense","Attaque":"Attack","Vitesse":"Speed","PV":"HP","Ordre de grandeur":"Order of magnitude","Deux Pokémon : lequel a la stat la plus élevée ?":"Two Pokémon: which has the higher stat?","Attaque Spéciale":"Special Attack","Défense Spéciale":"Special Defense","Total des stats":"Base stat total","Version pixel":"Pixel style","Version normale":"Normal style","Génération":"Generation","Premier et dernier n° de la génération":"First and last number of the generation","💡 Indice (génération)":"💡 Hint (generation)","💡 Indice (n° de la génération)":"💡 Hint (generation numbers)","Stade":"Stage","Gén.":"Gen","Coul.":"Color","Taille":"Height","Poids":"Weight","Types, stade, génération, couleurs, taille, poids":"Types, stage, generation, colors, height, weight",": couleurs en partie communes. Colonnes : type 1, type 2, stade d'évolution, génération, couleurs, taille, poids. Le plus récent est en haut.":": colors partly in common. Columns: type 1, type 2, evolution stage, generation, colors, height, weight. Latest guess on top.","~ orange":"~ orange","✓ vert":"✓ green","Remplis les 6 stats.":"Fill in all 6 stats.","Activer le son":"Turn sound on","Couper le son":"Turn sound off","Quel est ce Pokémon ?": "Which Pokémon is it?", "Trouve les stats": "Guess the stats", "Choisis les stats": "Pick the stats", "Classements": "Leaderboards", "Numéro du dex": "Dex number", "Stats encadrées": "Bracketed stats", "Mon compte": "My account", "🔴 Trouve le Pokémon": "🔴 Guess the Pokémon", "Devine-le grâce à ses stats": "Work it out from its stats", "🎯 Choisis la stat": "🎯 Pick the stat", "6 Pokémon, 6 stats : vise le BST maximum": "6 Pokémon, 6 stats: aim for the highest BST", "📊 Trouve la stat": "📊 Guess the stat", "Retrouve les 6 stats d'un Pokémon": "Find a Pokémon's 6 base stats", "🔢 Numéro du dex": "🔢 Dex number", "Retrouve le Pokémon à partir de son numéro": "Find the Pokémon from its number", "🧩 Stats encadrées": "🧩 Bracketed stats", "Devine le Pokémon en comparant tes essais": "Guess the Pokémon by comparing your tries", "🏆 Classement": "🏆 Leaderboard", "Le top 5 de chaque mode": "Top 5 of each mode", "Données :": "Data:", ". Pokémon est une marque de Nintendo / Game Freak / The Pokémon Company.": ". Pokémon is a trademark of Nintendo / Game Freak / The Pokémon Company.", "Série": "Streak", "Meilleure": "Best", "Parfaite": "Perfect", "Pokémon trouvés du premier coup d'affilée": "Pokémon found on the first try, in a row", "Meilleure série parfaite": "Best perfect streak", "👤 Connexion": "👤 Log in", "Valider": "Submit", "Abandonner": "Give up", "Suivant": "Next", "Entre les 6 stats de base. Flèche bleue ↑ : ta valeur est trop basse. Flèche rouge ↓ : elle est trop haute.": "Enter the 6 base stats. Blue arrow ↑: your value is too low. Red arrow ↓: it is too high.", "Les stats trouvées se verrouillent": "Correct stats get locked", "Variante": "Variant", "Stat : 6 stats + total": "Stat: 6 stats + total", "Classique : + types": "Classic: + types", "Total : + numéro du Pokédex": "Total: + Pokédex number", "Pokémon mystère : ???": "Mystery Pokémon: ???", "Propose un Pokémon": "Suggest a Pokémon", "Nom du Pokémon": "Pokémon name", "↓ rouge": "↓ red", ":  ton Pokémon a plus que le mystère ·": ": your Pokémon has more than the mystery one ·", "↑ bleu": "↑ blue", ": il a moins ·": ": it has less ·", "✓ vert": "✓ green", ": exact. Le plus récent est en haut.": ": exact. The most recent is on top.", ": ton Pokémon a plus que le mystère ·": ": your Pokémon has more than the mystery one ·", "Essais illimités": "Unlimited tries", "Numéro → trouver le Pokémon": "Number → find the Pokémon", "Pokémon → trouver le numéro": "Pokémon → find the number", "Numéro du Pokédex national": "National Pokédex number", "Quel est son numéro dans le Pokédex national ?": "What is its National Pokédex number?", "Numéro (1 à 1025)": "Number (1 to 1025)", "Numéro du Pokédex": "Pokédex number", "Indices sur les types": "Type hints", "Premier type": "First type", "Deuxième type": "Second type", "Aucun (type unique)": "None (single type)", "💡 Indice": "💡 Hint", "💡 Indice (1er type)": "💡 Hint (1st type)", "💡 Indice (2e type)": "💡 Hint (2nd type)", "Indices épuisés": "No hints left", "Essais illimités · ↑ plus haut, ↓ plus bas": "Unlimited tries · ↑ higher, ↓ lower", "Entre un numéro entre 1 et 1025.": "Enter a number between 1 and 1025.", "Nom inconnu, réessaie.": "Unknown name, try again.", "Bon numéro, mais c'est une forme : donne le Pokémon de base.": "Right number, but that's a form: give the base Pokémon.", "Se connecter": "Log in", "Créer un compte": "Create account", "Pseudo (3 à 16 : lettres, chiffres, _ -)": "Username (3–16: letters, digits, _ -)", "Mot de passe (6 caractères minimum)": "Password (6 characters minimum)", "Confirme le mot de passe": "Confirm password", "Pseudo": "Username", "Mot de passe": "Password", "Confirmation du mot de passe": "Password confirmation", "Compte pensé pour un jeu entre amis : n'utilise pas un mot de passe que tu emploies ailleurs.": "Account made for a game among friends: don't use a password you use elsewhere.", "Connecté en tant que": "Logged in as", "Tes records sont liés à ce pseudo et retrouvés à chaque connexion.": "Your records are tied to this username and restored each time you log in.", "Se déconnecter": "Log out", "Créer mon compte": "Create my account", "Pseudo : 3 à 16 caractères (lettres, chiffres, _ ou -).": "Username: 3 to 16 characters (letters, digits, _ or -).", "Mot de passe : 6 caractères minimum.": "Password: 6 characters minimum.", "Les deux mots de passe sont différents.": "The two passwords don't match.", "Ce navigateur ne permet pas de créer un compte.": "This browser can't create an account.", "Comptes indisponibles ici : ouvre le jeu depuis son lien partagé.": "Accounts unavailable here: open the game from its shared link.", "Tu n'as pas le droit de créer un compte sur cette page.": "You're not allowed to create an account on this page.", "Ce pseudo est en cours de création, réessaie dans un instant.": "This username is being created, try again in a moment.", "Ce pseudo est déjà pris.": "This username is already taken.", "Pseudo ou mot de passe incorrect.": "Incorrect username or password.", "Compte créé, tu es connecté.": "Account created, you're logged in.", "Connecté. Tes records sont récupérés.": "Logged in. Your records have been restored.", "Une erreur est survenue, réessaie.": "An error occurred, try again.", "Déconnecté.": "Logged out.", "Un instant…": "One moment…", "Personne pour l'instant.": "Nobody yet.", "Chargement…": "Loading…", "Classement indisponible ici : ouvre le jeu depuis son lien partagé.": "Leaderboard unavailable here: open the game from its shared link.", "Connecte-toi (menu › Connexion) pour apparaître au classement.": "Log in (menu › Log in) to appear on the leaderboard.", "Tu peux voir les classements, mais pas y publier ton score.": "You can view the leaderboards but not post your score.", "Classement injoignable pour l'instant.": "Leaderboard unreachable for now.", "Classement indisponible.": "Leaderboard unavailable.", "Chaque pseudo n'apparaît qu'une fois par classement, avec son meilleur score.": "Each username appears only once per leaderboard, with their best score.", "Trouve le Pokémon": "Guess the Pokémon", "Trouve la stat": "Guess the stat", "Plus longue série": "Longest streak", "Plus longue série parfaite": "Longest perfect streak", "Variante Stat": "Stat variant", "Variante Classique": "Classic variant", "Variante Total": "Total variant", "Numéro → Pokémon": "Number → Pokémon", "Pokémon → numéro": "Pokémon → number", "Choisis la stat · BST le plus haut": "Pick the stat · Highest BST", "Choisis la stat · BST le plus faible": "Pick the stat · Lowest BST", "Tous": "All", "Légendaires": "Legendaries", "Méga-évolutions": "Mega Evolutions", "Objectif": "Goal", "Base stat la plus haute": "Highest base stat total", "Base stat la plus faible": "Lowest base stat total", "Type aléatoire": "Random type", "Rejouer": "Play again", "Ton choix": "Your pick", "Meilleur choix": "Best pick", "Ta proposition est": "Your pick ranks", "Statistiques de base": "Base stats", "Talent(s)": "Abilities", "Talent caché": "Hidden ability", "Non communiqué": "Not disclosed", "Aucun": "None", "Chaque erreur révèle un indice": "Each mistake reveals a hint", "Raté. Un indice apparaît.": "Wrong. A hint appears.", "Ce n'est pas ça, réessaie.": "Not it, try again.", "Voilà les vraies stats. Ta série repart de zéro.": "Here are the real stats. Your streak restarts from zero.", "Déjà proposé.": "Already suggested.", "Réponse": "Answer", "N°": "No.", "PV": "HP", "Atq": "Atk", "Déf": "Def", "Ats": "SpA", "Dfs": "SpD", "Vit": "Spe", "Choisis la stat de ce Pokémon que tu gardes. Sa valeur est révélée une fois choisie : vise le total (BST) le plus haut.": "Pick which stat of this Pokémon you keep. Its value is revealed once chosen: aim for the highest total (BST).", "Choisis la stat de ce Pokémon que tu gardes. Sa valeur est révélée une fois choisie : vise le total (BST) le plus faible.": "Pick which stat of this Pokémon you keep. Its value is revealed once chosen: aim for the lowest total (BST).", "Quel est ce Pokémon ?": "Which Pokémon is it?"};
+const tries = n => n === "1" ? "try" : "tries";
+const I18N_P = [
+  [/^C'était (.+)\.$/, m => "It was " + m[1] + "."],
+  [/^Génération (\d)$/, m => "Generation " + m[1]],
+  [/^Essais : (\d+)$/, m => "Tries: " + m[1]], [/^Erreurs : (\d+)$/, m => "Mistakes: " + m[1]], [/^Essai (\d+)$/, m => "Try " + m[1]],
+  [/^Bravo, c'est (.+) !$/, m => "Correct, it's " + m[1] + "!"],
+  [/^C'était (.+)\. Ta série repart de zéro\.$/, m => "It was " + m[1] + ". Your streak restarts from zero."],
+  [/^Bravo ! (.+) trouvé en (\d+) essais?\.$/, m => "Correct! " + m[1] + " found in " + m[2] + " " + tries(m[2]) + "."],
+  [/^(\d)\/6 stats trouvées\.$/, m => m[1] + "/6 stats found."],
+  [/^Bravo ! C'était (.+) \((\d+) essais?\)\.$/, m => "Correct! It was " + m[1] + " (" + m[2] + " " + tries(m[2]) + ")."],
+  [/^Bravo ! (.+ = #\d+|#\d+ = .+) \((\d+) essais?\)\.$/, m => "Correct! " + m[1] + " (" + m[2] + " " + tries(m[2]) + ")."],
+  [/^(.+ = #\d+|#\d+ = .+)\. Ta série repart de zéro\.$/, m => m[1] + ". Your streak restarts from zero."],
+  [/^Trop bas : c'est après (.+)$/, m => "Too low: it comes after " + m[1]], [/^Trop haut : c'est avant (.+)$/, m => "Too high: it comes before " + m[1]],
+  [/^Trop bas : le numéro cherché est après (.+)$/, m => "Too low: the number you want comes after " + m[1]], [/^Trop haut : le numéro cherché est avant (.+)$/, m => "Too high: the number you want comes before " + m[1]],
+  [/^Total (\d+) — (maximum|minimum) possible : (\d+)( — nouveau record !|\.)$/, m => "Total " + m[1] + " — " + m[2] + " possible: " + m[3] + (m[4] === "." ? "." : " — new record!")],
+  [/^n°(\d+)$/, m => "#" + m[1]],
+  [/^\s*sur (\d+) assignations possibles( — la meilleure !)?\s*$/, m => " out of " + m[1] + " possible assignments" + (m[2] ? " — the best one!" : "")],
+  [/^\((\d+) assignations ont le même total\)$/, m => "(" + m[1] + " assignments share the same total)"],
+  [/^(\d)\. (Premier type|Talent\(s\)|Talent caché|Deuxième type)$/, m => m[1] + ". " + I18N_D[m[2]]]
+];
+function tr(s){
+  if(!s) return s;
+  if(I18N_D.hasOwnProperty(s)) return I18N_D[s];
+  const t = s.trim(); if(!t) return s;
+  if(I18N_D.hasOwnProperty(t)) return s.replace(t, I18N_D[t]);
+  for(const [re, f] of I18N_P){ const m = t.match(re); if(m) return s.replace(t, f(m)); }
+  return s;
+}
+function trNode(n){
+  if(n.nodeType === 3){ const v = tr(n.nodeValue); if(v !== n.nodeValue) n.nodeValue = v; return; }
+  if(n.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(n.tagName)) return;
+  for(const a of ["placeholder","aria-label","title"]) if(n.hasAttribute(a)){ const v = tr(n.getAttribute(a)); if(v !== n.getAttribute(a)) n.setAttribute(a, v); }
+  n.childNodes.forEach(trNode);
+}
+if(LANG === "en"){
+  document.documentElement.lang = "en";
+  document.title = "Which Pokémon is it?";
+  trNode(document.body);
+  new MutationObserver(ms => ms.forEach(m => {
+    if(m.type === "characterData") trNode(m.target);
+    else if(m.type === "attributes") trNode(m.target);
+    else m.addedNodes.forEach(trNode);
+  })).observe(document.body, {subtree:true, childList:true, characterData:true, attributes:true, attributeFilter:["placeholder","aria-label","title"]});
+}
+
+// ===== Son : musique de fond (fichier MP3 intégré à la page) =====
+const MUSIC_SRC = "music.mp3";
+const MUSIC = (() => {
+  let au = null, on = false;
+  return {
+    // Résout true si la lecture a démarré, false si le navigateur l'a bloquée (pas encore de clic).
+    start(){ if(on) return Promise.resolve(true);
+      try{
+        if(!au){ au = new Audio(MUSIC_SRC); au.loop = true; au.volume = 0.45; }
+        on = true; const pr = au.play();
+        return Promise.resolve(pr).then(() => true, () => { on = false; return false; });
+      }catch(e){ on = false; return Promise.resolve(false); } },
+    stop(){ on = false; if(au) au.pause(); },
+    get on(){ return on; }
+  };
+})();
+(() => {
+  const b = document.getElementById("soundBtn"); if(!b) return;
+  let want = true; try{ want = localStorage.getItem("pokedevine-sound") !== "0"; }catch(e){}   // son actif par défaut
+  let startedAt = 0;
+  const paint = () => { b.textContent = want ? "🔊" : "🔇"; b.classList.toggle("on", want); b.setAttribute("aria-pressed", want ? "true" : "false");
+    const l0 = want ? "Couper le son" : "Activer le son", l = LANG === "en" ? tr(l0) : l0; b.title = l; b.setAttribute("aria-label", l); };
+  const save = () => { try{ localStorage.setItem("pokedevine-sound", want ? "1" : "0"); }catch(e){} };
+  b.addEventListener("click", e => {
+    e.stopPropagation();
+    if(want && performance.now() - startedAt < 700) return;   // ce clic vient de lancer la musique (autoplay bloqué) : on ne la coupe pas
+    want = !want; save(); if(want) MUSIC.start(); else MUSIC.stop(); paint();
+  });
+  // Lecture automatique ; si le navigateur la bloque, elle démarre dès la première interaction (clic, touche, toucher).
+  const EVS = ["pointerdown", "keydown", "touchend", "click"];
+  const go = () => { if(!want) return; startedAt = performance.now(); MUSIC.start().then(ok => { if(ok) EVS.forEach(ev => removeEventListener(ev, go, true)); }); };
+  if(want) MUSIC.start().then(ok => { if(!ok) EVS.forEach(ev => addEventListener(ev, go, true)); });
+  paint();
+})();
+
+// ===== Fond : contours de Pokéball qui défilent en diagonale (haut-gauche → bas-droite, −45°) =====
+(() => {
+  const host = document.createElement("div"); host.id = "balls"; host.setAttribute("aria-hidden", "true"); document.body.prepend(host);
+  const SVG = '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M4 50H36M64 50H96"/><circle cx="50" cy="50" r="14"/><circle cx="50" cy="50" r="6"/></svg>';
+  const still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const balls = [];
+  const W = () => innerWidth, H = () => innerHeight;
+  function place(b, fresh){
+    b.size = 70 + Math.random() * 110; b.v = 22 + Math.random() * 38; // px/s le long de chaque axe : trajectoire à 45°
+    // toujours collée au bord haut ou au bord gauche
+    if(Math.random() < 0.5){ b.x = Math.random() * W() * 0.7 - b.size * 0.4; b.y = -b.size; }
+    else { b.x = -b.size; b.y = Math.random() * H() * 0.7 - b.size * 0.4; }
+    if(fresh){ const adv = Math.random() * Math.min(W(), H()) * 0.9; b.x += adv; b.y += adv; }
+    b.el.style.width = b.el.style.height = b.size + "px"; b.el.style.opacity = (0.07 + Math.random() * 0.07).toFixed(3);
+  }
+  const n = Math.max(5, Math.min(9, Math.round(W() / 170)));
+  for(let i = 0; i < n; i++){
+    const w = document.createElement("div"); w.innerHTML = SVG; const el = w.firstChild; host.appendChild(el);
+    const b = {el, x:0, y:0, size:0, v:0}; place(b, true); balls.push(b);
+  }
+  // Version pixel : Pokéball en pixels, déplacement par pas
+  let px = false, PXD = "";
+  { const N = 24, c = (N - 1) / 2, r = 11, cell = new Set(), add = (x, y) => cell.add(x + "," + y);
+    for(let y = 0; y < N; y++) for(let x = 0; x < N; x++){
+      const d = Math.hypot(x - c, y - c), onRing = d <= r + .5 && d > r - 1.3;
+      const band = Math.abs(y - c) < 1.1 && d <= r + .5 && (d > 4.6 || d <= 2.4 ? true : false) && !(d > 2.4 && d <= 4.6 ? false : false);
+      const mid = d <= 5.2 && d > 3.4, core = d <= 1.9;
+      if(onRing || (Math.abs(y - c) < 1.1 && d <= r && !(d > 2.6 && d < 5.2) ) || mid || core) add(x, y);
+    }
+    cell.forEach(k => { const [x, y] = k.split(",").map(Number); PXD += "M" + x + " " + y + "h1v1h-1z"; }); }
+  window.__pxBalls = on => {
+    px = !!on;
+    for(const b of balls){
+      if(px){ b.el.setAttribute("viewBox", "0 0 24 24"); b.el.innerHTML = '<path d="' + PXD + '"/>'; }
+      else { b.el.setAttribute("viewBox", "0 0 100 100"); b.el.innerHTML = '<circle cx="50" cy="50" r="46"/><path d="M4 50H36M64 50H96"/><circle cx="50" cy="50" r="14"/><circle cx="50" cy="50" r="6"/>'; }
+    }
+  };
+  let last = performance.now();
+  function frame(t){
+    const dt = Math.min(0.1, (t - last) / 1000); last = t;
+    for(const b of balls){
+      if(!still){ b.x += b.v * dt; b.y += b.v * dt; }
+      if(b.x > W() + 10 || b.y > H() + 10) place(b, false);
+      b.el.style.transform = px ? "translate(" + (Math.round(b.x / 6) * 6) + "px," + (Math.round(b.y / 6) * 6) + "px)" : "translate(" + b.x.toFixed(1) + "px," + b.y.toFixed(1) + "px)";
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+(() => {
+  const b = document.getElementById("pxBtn"); if(!b) return;
+  let on = false; try{ on = localStorage.getItem("pokedevine-pixel") === "1"; }catch(e){}
+  let fontLoaded = false;
+  const paint = () => {
+    document.documentElement.classList.toggle("px", on); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false");
+    const l0 = on ? "Version normale" : "Version pixel", l = LANG === "en" ? tr(l0) : l0; b.title = l; b.setAttribute("aria-label", l);
+    if(on && !fontLoaded){ fontLoaded = true; const k = document.createElement("link"); k.rel = "stylesheet"; k.href = "https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"; document.head.appendChild(k); }
+    if(window.__pxBalls) window.__pxBalls(on);
+  };
+  b.addEventListener("click", e => { e.stopPropagation(); on = !on; try{ localStorage.setItem("pokedevine-pixel", on ? "1" : "0"); }catch(err){} paint(); });
+  paint();
+})();
+document.querySelectorAll("#langSw button").forEach(b => {
+  b.classList.toggle("on", b.dataset.lang === LANG);
+  b.addEventListener("click", () => {
+    if(b.dataset.lang === LANG) return;
+    try{ localStorage.setItem("pokedevine-lang", b.dataset.lang); }catch(e){}
+    try{ location.hash = b.dataset.lang; }catch(e){}
+    location.reload();
+  });
+});
+
+// Stats de base : PV, Atq, Déf, Ats, Dfs, Vit
+const STATS = {
+"venusaur":[80, 82, 83, 100, 100, 80],
+"venusaur-mega":[80, 100, 123, 122, 120, 80],
+"charizard":[78, 84, 78, 109, 85, 100],
+"charizard-mega-x":[78, 130, 111, 130, 85, 100],
+"charizard-mega-y":[78, 104, 78, 159, 115, 100],
+"blastoise":[79, 83, 100, 85, 105, 78],
+"blastoise-mega":[79, 103, 120, 135, 115, 78],
+"butterfree":[60, 45, 50, 90, 80, 70],
+"beedrill":[65, 90, 40, 45, 80, 75],
+"beedrill-mega":[65, 150, 40, 15, 80, 145],
+"pidgeot":[83, 80, 75, 70, 70, 101],
+"pidgeot-mega":[83, 80, 80, 135, 80, 121],
+"raticate":[55, 81, 60, 50, 70, 97],
+"raticate-alola":[75, 71, 70, 40, 80, 77],
+"fearow":[65, 90, 65, 61, 61, 100],
+"arbok":[60, 95, 69, 65, 79, 80],
+"raichu":[60, 90, 55, 90, 80, 110],
+"raichu-alola":[60, 85, 50, 95, 85, 110],
+"raichu-mega-x":[60, 135, 95, 90, 95, 110],
+"raichu-mega-y":[60, 100, 55, 160, 80, 130],
+"sandslash":[75, 100, 110, 45, 55, 65],
+"sandslash-alola":[75, 100, 120, 25, 65, 65],
+"nidoqueen":[90, 92, 87, 75, 85, 76],
+"nidoking":[81, 102, 77, 85, 75, 85],
+"clefable":[95, 70, 73, 95, 90, 60],
+"clefable-mega":[95, 80, 93, 135, 110, 70],
+"ninetales":[73, 76, 75, 81, 100, 100],
+"ninetales-alola":[73, 67, 75, 81, 100, 109],
+"wigglytuff":[140, 70, 45, 85, 50, 45],
+"vileplume":[75, 80, 85, 110, 90, 50],
+"parasect":[60, 95, 80, 60, 80, 30],
+"venomoth":[70, 65, 60, 90, 75, 90],
+"dugtrio":[35, 100, 50, 50, 70, 120],
+"dugtrio-alola":[35, 100, 60, 50, 70, 110],
+"persian":[65, 70, 60, 65, 65, 115],
+"persian-alola":[65, 60, 60, 75, 65, 115],
+"golduck":[80, 82, 78, 95, 80, 85],
+"arcanine":[90, 110, 80, 100, 80, 95],
+"arcanine-hisui":[95, 115, 80, 95, 80, 90],
+"poliwrath":[90, 95, 95, 70, 90, 70],
+"alakazam":[55, 50, 45, 135, 95, 120],
+"alakazam-mega":[55, 50, 65, 175, 105, 150],
+"machamp":[90, 130, 80, 65, 85, 55],
+"victreebel":[80, 105, 65, 100, 70, 70],
+"victreebel-mega":[80, 125, 85, 135, 95, 70],
+"tentacruel":[80, 70, 65, 80, 120, 100],
+"golem":[80, 120, 130, 55, 65, 45],
+"golem-alola":[80, 120, 130, 55, 65, 45],
+"rapidash":[65, 100, 70, 80, 80, 105],
+"rapidash-galar":[65, 100, 70, 80, 80, 105],
+"slowbro":[95, 75, 110, 100, 80, 30],
+"slowbro-galar":[95, 100, 95, 100, 70, 30],
+"slowbro-mega":[95, 75, 180, 130, 80, 30],
+"farfetchd":[52, 90, 55, 58, 62, 60],
+"dodrio":[60, 110, 70, 60, 60, 110],
+"dewgong":[90, 70, 80, 70, 95, 70],
+"muk":[105, 105, 75, 65, 100, 50],
+"muk-alola":[105, 105, 75, 65, 100, 50],
+"cloyster":[50, 95, 180, 85, 45, 70],
+"gengar":[60, 65, 60, 130, 75, 110],
+"gengar-mega":[60, 65, 80, 170, 95, 130],
+"hypno":[85, 73, 70, 73, 115, 67],
+"kingler":[55, 130, 115, 50, 50, 75],
+"electrode":[60, 50, 70, 80, 80, 150],
+"electrode-hisui":[60, 50, 70, 80, 80, 150],
+"exeggutor":[95, 95, 85, 125, 75, 55],
+"exeggutor-alola":[95, 105, 85, 125, 75, 45],
+"marowak":[60, 80, 110, 50, 80, 45],
+"marowak-alola":[60, 80, 110, 50, 80, 45],
+"hitmonlee":[50, 120, 53, 35, 110, 87],
+"hitmonchan":[50, 105, 79, 35, 110, 76],
+"weezing":[65, 90, 120, 85, 70, 60],
+"weezing-galar":[65, 90, 120, 85, 70, 60],
+"kangaskhan":[105, 95, 80, 40, 80, 90],
+"kangaskhan-mega":[105, 125, 100, 60, 100, 100],
+"seaking":[80, 92, 65, 65, 80, 68],
+"starmie":[60, 75, 85, 100, 85, 115],
+"starmie-mega":[60, 100, 105, 130, 105, 120],
+"mrmime":[40, 45, 65, 100, 120, 90],
+"jynx":[65, 50, 35, 115, 95, 95],
+"pinsir":[65, 125, 100, 55, 70, 85],
+"pinsir-mega":[65, 155, 120, 65, 90, 105],
+"tauros":[75, 100, 95, 40, 70, 110],
+"gyarados":[95, 125, 79, 60, 100, 81],
+"gyarados-mega":[95, 155, 109, 70, 130, 81],
+"lapras":[130, 85, 80, 85, 95, 60],
+"ditto":[48, 48, 48, 48, 48, 48],
+"vaporeon":[130, 65, 60, 110, 95, 65],
+"jolteon":[65, 65, 60, 110, 95, 130],
+"flareon":[65, 130, 60, 95, 110, 65],
+"omastar":[70, 60, 125, 115, 70, 55],
+"kabutops":[60, 115, 105, 65, 70, 80],
+"aerodactyl":[80, 105, 65, 60, 75, 130],
+"aerodactyl-mega":[80, 135, 85, 70, 95, 150],
+"snorlax":[160, 110, 65, 65, 110, 30],
+"articuno":[90, 85, 100, 95, 125, 85],
+"articuno-galar":[90, 85, 85, 125, 100, 95],
+"zapdos":[90, 90, 85, 125, 90, 100],
+"zapdos-galar":[90, 125, 90, 85, 90, 100],
+"moltres":[90, 100, 90, 125, 85, 90],
+"moltres-galar":[90, 85, 90, 100, 125, 90],
+"dragonite":[91, 134, 95, 100, 100, 80],
+"dragonite-mega":[91, 124, 115, 145, 125, 100],
+"mewtwo":[106, 110, 90, 154, 90, 130],
+"mewtwo-mega-x":[106, 190, 100, 154, 100, 130],
+"mewtwo-mega-y":[106, 150, 70, 194, 120, 140],
+"mew":[100, 100, 100, 100, 100, 100],
+"meganium":[80, 82, 100, 83, 100, 80],
+"meganium-mega":[80, 92, 115, 143, 115, 80],
+"typhlosion":[78, 84, 78, 109, 85, 100],
+"typhlosion-hisui":[73, 84, 78, 119, 85, 95],
+"feraligatr":[85, 105, 100, 79, 83, 78],
+"feraligatr-mega":[85, 160, 125, 89, 93, 78],
+"furret":[85, 76, 64, 45, 55, 90],
+"noctowl":[100, 50, 50, 86, 96, 70],
+"ledian":[55, 35, 50, 55, 110, 85],
+"ariados":[70, 90, 70, 60, 70, 40],
+"crobat":[85, 90, 80, 70, 80, 130],
+"lanturn":[125, 58, 58, 76, 76, 67],
+"xatu":[65, 75, 70, 95, 70, 95],
+"ampharos":[90, 75, 85, 115, 90, 55],
+"ampharos-mega":[90, 95, 105, 165, 110, 45],
+"bellossom":[75, 80, 95, 90, 100, 50],
+"azumarill":[100, 50, 80, 60, 80, 50],
+"sudowoodo":[70, 100, 115, 30, 65, 30],
+"politoed":[90, 75, 75, 90, 100, 70],
+"jumpluff":[75, 55, 70, 55, 95, 110],
+"sunflora":[75, 75, 55, 105, 85, 30],
+"quagsire":[95, 85, 85, 65, 65, 35],
+"espeon":[65, 65, 60, 130, 95, 110],
+"umbreon":[95, 65, 110, 60, 130, 65],
+"slowking":[95, 75, 80, 100, 110, 30],
+"slowking-galar":[95, 65, 80, 110, 110, 30],
+"unown":[48, 72, 48, 72, 48, 48],
+"wobbuffet":[190, 33, 58, 33, 58, 33],
+"forretress":[75, 90, 140, 60, 60, 40],
+"steelix":[75, 85, 200, 55, 65, 30],
+"steelix-mega":[75, 125, 230, 55, 95, 30],
+"granbull":[90, 120, 75, 60, 60, 45],
+"qwilfish":[65, 95, 85, 55, 55, 85],
+"scizor":[70, 130, 100, 55, 80, 65],
+"scizor-mega":[70, 150, 140, 65, 100, 75],
+"shuckle":[20, 10, 230, 10, 230, 5],
+"heracross":[80, 125, 75, 40, 95, 85],
+"heracross-mega":[80, 185, 115, 40, 105, 75],
+"magcargo":[60, 50, 120, 90, 80, 30],
+"corsola":[65, 55, 95, 65, 95, 35],
+"octillery":[75, 105, 75, 105, 75, 45],
+"delibird":[45, 55, 45, 65, 45, 75],
+"mantine":[85, 40, 70, 80, 140, 70],
+"skarmory":[65, 80, 140, 40, 70, 70],
+"skarmory-mega":[65, 140, 110, 40, 100, 110],
+"houndoom":[75, 90, 50, 110, 80, 95],
+"houndoom-mega":[75, 90, 90, 140, 90, 115],
+"kingdra":[75, 95, 95, 95, 95, 85],
+"donphan":[90, 120, 120, 60, 60, 50],
+"smeargle":[55, 20, 35, 20, 45, 75],
+"hitmontop":[50, 95, 95, 35, 110, 70],
+"miltank":[95, 80, 105, 40, 70, 100],
+"blissey":[255, 10, 10, 75, 135, 55],
+"raikou":[90, 85, 75, 115, 100, 115],
+"entei":[115, 115, 85, 90, 75, 100],
+"suicune":[100, 75, 115, 90, 115, 85],
+"tyranitar":[100, 134, 110, 95, 100, 61],
+"tyranitar-mega":[100, 164, 150, 95, 120, 71],
+"lugia":[106, 90, 130, 90, 154, 110],
+"hooh":[106, 130, 90, 110, 154, 90],
+"celebi":[100, 100, 100, 100, 100, 100],
+"sceptile":[70, 85, 65, 105, 85, 120],
+"sceptile-mega":[70, 110, 75, 145, 85, 145],
+"blaziken":[80, 120, 70, 110, 70, 80],
+"blaziken-mega":[80, 160, 80, 130, 80, 100],
+"swampert":[100, 110, 90, 85, 90, 60],
+"swampert-mega":[100, 150, 110, 95, 110, 70],
+"mightyena":[70, 90, 70, 60, 60, 70],
+"linoone":[78, 70, 61, 50, 61, 100],
+"beautifly":[60, 70, 50, 100, 50, 65],
+"dustox":[60, 50, 70, 50, 90, 65],
+"ludicolo":[80, 70, 70, 90, 100, 70],
+"shiftry":[90, 100, 60, 90, 60, 80],
+"swellow":[60, 85, 60, 75, 50, 125],
+"pelipper":[60, 50, 100, 95, 70, 65],
+"gardevoir":[68, 65, 65, 125, 115, 80],
+"gardevoir-mega":[68, 85, 65, 165, 135, 100],
+"masquerain":[70, 60, 62, 100, 82, 80],
+"breloom":[60, 130, 80, 60, 60, 70],
+"slaking":[150, 160, 100, 95, 65, 100],
+"ninjask":[61, 90, 45, 50, 50, 160],
+"shedinja":[1, 90, 45, 30, 30, 40],
+"exploud":[104, 91, 63, 91, 73, 68],
+"hariyama":[144, 120, 60, 40, 60, 50],
+"delcatty":[70, 65, 65, 55, 55, 90],
+"sableye":[50, 75, 75, 65, 65, 50],
+"sableye-mega":[50, 85, 125, 85, 115, 20],
+"mawile":[50, 85, 85, 55, 55, 50],
+"mawile-mega":[50, 105, 125, 55, 95, 50],
+"aggron":[70, 110, 180, 60, 60, 50],
+"aggron-mega":[70, 140, 230, 60, 80, 50],
+"medicham":[60, 60, 75, 60, 75, 80],
+"medicham-mega":[60, 100, 85, 80, 85, 100],
+"manectric":[70, 75, 60, 105, 60, 105],
+"manectric-mega":[70, 75, 80, 135, 80, 135],
+"plusle":[60, 50, 40, 85, 75, 95],
+"minun":[60, 40, 50, 75, 85, 95],
+"illumise":[65, 47, 75, 73, 85, 85],
+"swalot":[100, 73, 83, 73, 83, 55],
+"sharpedo":[70, 120, 40, 95, 40, 95],
+"sharpedo-mega":[70, 140, 70, 110, 65, 105],
+"wailord":[170, 90, 45, 90, 45, 60],
+"camerupt":[70, 100, 70, 105, 75, 40],
+"camerupt-mega":[70, 120, 100, 145, 105, 20],
+"torkoal":[70, 85, 140, 85, 70, 20],
+"grumpig":[80, 45, 65, 90, 110, 80],
+"spinda":[60, 60, 60, 60, 60, 60],
+"flygon":[80, 100, 80, 80, 80, 100],
+"cacturne":[70, 115, 60, 115, 60, 55],
+"altaria":[75, 70, 90, 70, 105, 80],
+"altaria-mega":[75, 110, 110, 110, 105, 80],
+"zangoose":[73, 115, 60, 60, 60, 90],
+"seviper":[73, 100, 60, 100, 60, 65],
+"lunatone":[90, 55, 65, 95, 85, 70],
+"solrock":[90, 95, 85, 55, 65, 70],
+"whiscash":[110, 78, 73, 76, 71, 60],
+"crawdaunt":[63, 120, 85, 90, 55, 55],
+"claydol":[60, 70, 105, 70, 120, 75],
+"cradily":[86, 81, 97, 81, 107, 43],
+"armaldo":[75, 125, 100, 70, 80, 45],
+"milotic":[95, 60, 79, 100, 125, 81],
+"castform":[70, 70, 70, 70, 70, 70],
+"kecleon":[60, 90, 70, 60, 120, 40],
+"banette":[64, 115, 65, 83, 63, 65],
+"banette-mega":[64, 165, 75, 93, 83, 75],
+"tropius":[99, 68, 83, 72, 87, 51],
+"chimecho":[75, 50, 80, 95, 90, 65],
+"chimecho-mega":[75, 50, 110, 135, 120, 65],
+"absol":[65, 130, 60, 75, 60, 75],
+"absol-mega":[65, 150, 60, 115, 60, 115],
+"absol-mega-z":[65, 154, 60, 75, 60, 151],
+"glalie":[80, 80, 80, 80, 80, 80],
+"glalie-mega":[80, 120, 80, 120, 80, 100],
+"walrein":[110, 80, 90, 95, 90, 65],
+"huntail":[55, 104, 105, 94, 75, 52],
+"gorebyss":[55, 84, 105, 114, 75, 52],
+"relicanth":[100, 90, 130, 45, 65, 55],
+"luvdisc":[43, 30, 55, 40, 65, 97],
+"salamence":[95, 135, 80, 110, 80, 100],
+"salamence-mega":[95, 145, 130, 120, 90, 120],
+"metagross":[80, 135, 130, 95, 90, 70],
+"metagross-mega":[80, 145, 150, 105, 110, 110],
+"regirock":[80, 100, 200, 50, 100, 50],
+"regice":[80, 50, 100, 100, 200, 50],
+"registeel":[80, 75, 150, 75, 150, 50],
+"latias":[80, 80, 90, 110, 130, 110],
+"latias-mega":[80, 100, 120, 140, 150, 110],
+"latios":[80, 90, 80, 130, 110, 110],
+"latios-mega":[80, 130, 100, 160, 120, 110],
+"kyogre":[100, 100, 90, 150, 140, 90],
+"groudon":[100, 150, 140, 100, 90, 90],
+"rayquaza":[105, 150, 90, 150, 90, 95],
+"rayquaza-mega":[105, 180, 100, 180, 100, 115],
+"jirachi":[100, 100, 100, 100, 100, 100],
+"deoxys":[50, 150, 50, 150, 50, 150],
+"torterra":[95, 109, 105, 75, 85, 56],
+"infernape":[76, 104, 71, 104, 71, 108],
+"empoleon":[84, 86, 88, 111, 101, 60],
+"staraptor":[85, 120, 70, 50, 60, 100],
+"staraptor-mega":[85, 140, 100, 60, 90, 110],
+"bibarel":[79, 85, 60, 55, 60, 71],
+"kricketune":[77, 85, 51, 55, 51, 65],
+"luxray":[80, 120, 79, 95, 79, 70],
+"roserade":[60, 70, 65, 125, 105, 90],
+"rampardos":[97, 165, 60, 65, 50, 58],
+"bastiodon":[60, 52, 168, 47, 138, 30],
+"wormadam":[60, 59, 85, 79, 105, 36],
+"mothim":[70, 94, 50, 94, 50, 66],
+"vespiquen":[70, 80, 102, 80, 102, 40],
+"pachirisu":[60, 45, 70, 45, 90, 95],
+"floatzel":[85, 105, 55, 85, 50, 115],
+"cherrim":[70, 60, 70, 87, 78, 85],
+"gastrodon":[111, 83, 68, 92, 82, 39],
+"ambipom":[75, 100, 66, 60, 66, 115],
+"drifblim":[150, 80, 44, 90, 54, 80],
+"lopunny":[65, 76, 84, 54, 96, 105],
+"lopunny-mega":[65, 136, 94, 54, 96, 135],
+"mismagius":[60, 60, 60, 105, 105, 105],
+"honchkrow":[100, 125, 52, 105, 52, 71],
+"purugly":[71, 82, 64, 64, 59, 112],
+"skuntank":[103, 93, 67, 71, 61, 84],
+"bronzong":[67, 89, 116, 79, 116, 33],
+"chatot":[76, 65, 45, 92, 42, 91],
+"spiritomb":[50, 92, 108, 92, 108, 35],
+"garchomp":[108, 130, 95, 80, 85, 102],
+"garchomp-mega":[108, 170, 115, 120, 95, 92],
+"garchomp-mega-z":[108, 130, 85, 141, 85, 151],
+"lucario":[70, 110, 70, 115, 70, 90],
+"lucario-mega":[70, 145, 88, 140, 70, 112],
+"lucario-mega-z":[70, 100, 70, 164, 70, 151],
+"hippowdon":[108, 112, 118, 68, 72, 47],
+"drapion":[70, 90, 110, 60, 75, 95],
+"toxicroak":[83, 106, 65, 86, 65, 85],
+"carnivine":[74, 100, 72, 90, 72, 46],
+"lumineon":[69, 69, 76, 69, 86, 91],
+"abomasnow":[90, 92, 75, 92, 85, 60],
+"abomasnow-mega":[90, 132, 105, 132, 105, 30],
+"weavile":[70, 120, 65, 45, 85, 125],
+"magnezone":[70, 70, 115, 130, 90, 60],
+"lickilicky":[110, 85, 95, 80, 95, 50],
+"rhyperior":[115, 140, 130, 55, 55, 40],
+"tangrowth":[100, 100, 125, 110, 50, 50],
+"electivire":[75, 123, 67, 95, 85, 95],
+"magmortar":[75, 95, 67, 125, 95, 83],
+"togekiss":[85, 50, 95, 120, 115, 80],
+"yanmega":[86, 76, 86, 116, 56, 95],
+"leafeon":[65, 110, 130, 60, 65, 95],
+"glaceon":[65, 60, 110, 130, 95, 65],
+"gliscor":[75, 95, 125, 45, 75, 95],
+"mamoswine":[110, 130, 80, 70, 60, 80],
+"porygonz":[85, 80, 70, 135, 75, 90],
+"gallade":[68, 125, 65, 65, 115, 80],
+"gallade-mega":[68, 165, 95, 65, 115, 110],
+"probopass":[60, 55, 145, 75, 150, 40],
+"dusknoir":[45, 100, 135, 65, 135, 45],
+"froslass":[70, 80, 70, 80, 70, 110],
+"froslass-mega":[70, 80, 70, 140, 100, 120],
+"rotom":[50, 50, 77, 95, 77, 91],
+"uxie":[75, 75, 130, 75, 130, 95],
+"mesprit":[80, 105, 105, 105, 105, 80],
+"azelf":[75, 125, 70, 125, 70, 115],
+"dialga":[100, 120, 120, 150, 100, 90],
+"palkia":[90, 120, 100, 150, 120, 100],
+"heatran":[91, 90, 106, 130, 106, 77],
+"heatran-mega":[91, 120, 106, 175, 141, 67],
+"regigigas":[110, 160, 110, 80, 110, 100],
+"giratina":[150, 100, 120, 100, 120, 90],
+"cresselia":[120, 70, 110, 75, 120, 85],
+"phione":[80, 80, 80, 80, 80, 80],
+"manaphy":[100, 100, 100, 100, 100, 100],
+"darkrai":[70, 90, 90, 135, 90, 125],
+"darkrai-mega":[70, 120, 130, 165, 130, 85],
+"shaymin":[100, 100, 100, 100, 100, 100],
+"arceus":[120, 120, 120, 120, 120, 120],
+"victini":[100, 100, 100, 100, 100, 100],
+"serperior":[75, 75, 95, 75, 95, 113],
+"emboar":[110, 123, 65, 100, 65, 65],
+"emboar-mega":[110, 148, 75, 110, 110, 75],
+"samurott":[95, 100, 85, 108, 70, 70],
+"samurott-hisui":[90, 108, 80, 100, 65, 85],
+"watchog":[60, 85, 69, 60, 69, 77],
+"stoutland":[85, 110, 90, 45, 90, 80],
+"liepard":[64, 88, 50, 88, 50, 106],
+"simisage":[75, 98, 63, 98, 63, 101],
+"simisear":[75, 98, 63, 98, 63, 101],
+"simipour":[75, 98, 63, 98, 63, 101],
+"musharna":[116, 55, 85, 107, 95, 29],
+"unfezant":[80, 115, 80, 65, 55, 93],
+"zebstrika":[75, 100, 63, 80, 63, 116],
+"gigalith":[85, 135, 130, 60, 80, 25],
+"swoobat":[67, 57, 55, 77, 55, 114],
+"excadrill":[110, 135, 60, 50, 65, 88],
+"excadrill-mega":[110, 165, 100, 65, 65, 103],
+"audino":[103, 60, 86, 60, 86, 50],
+"audino-mega":[103, 60, 126, 80, 126, 50],
+"conkeldurr":[105, 140, 95, 55, 65, 45],
+"seismitoad":[105, 95, 75, 85, 75, 74],
+"throh":[120, 100, 85, 30, 85, 45],
+"sawk":[75, 125, 75, 30, 75, 85],
+"leavanny":[75, 103, 80, 70, 80, 92],
+"scolipede":[60, 100, 89, 55, 69, 112],
+"scolipede-mega":[60, 140, 149, 75, 99, 62],
+"whimsicott":[60, 67, 85, 77, 75, 116],
+"lilligant":[70, 60, 75, 110, 75, 90],
+"lilligant-hisui":[70, 105, 75, 50, 75, 105],
+"basculin":[70, 92, 65, 80, 55, 98],
+"krookodile":[95, 117, 80, 65, 70, 92],
+"darmanitan":[105, 140, 55, 30, 55, 95],
+"darmanitan-galar":[105, 140, 55, 30, 55, 95],
+"maractus":[75, 86, 67, 106, 67, 60],
+"crustle":[70, 105, 125, 65, 75, 45],
+"scrafty":[65, 90, 115, 45, 115, 58],
+"scrafty-mega":[65, 130, 135, 55, 135, 68],
+"sigilyph":[72, 58, 80, 103, 80, 97],
+"cofagrigus":[58, 50, 145, 95, 105, 30],
+"carracosta":[74, 108, 133, 83, 65, 32],
+"archeops":[75, 140, 65, 112, 65, 110],
+"garbodor":[80, 95, 82, 60, 82, 75],
+"zoroark":[60, 105, 60, 120, 60, 105],
+"zoroark-hisui":[55, 100, 60, 125, 60, 110],
+"cinccino":[75, 95, 60, 65, 60, 115],
+"gothitelle":[70, 55, 95, 95, 110, 65],
+"reuniclus":[110, 65, 75, 125, 85, 30],
+"swanna":[75, 87, 63, 87, 63, 98],
+"vanilluxe":[71, 95, 85, 110, 95, 79],
+"sawsbuck":[80, 100, 70, 60, 70, 95],
+"emolga":[55, 75, 60, 75, 60, 103],
+"escavalier":[70, 135, 105, 60, 105, 20],
+"amoonguss":[114, 85, 70, 85, 80, 30],
+"jellicent":[100, 60, 70, 85, 105, 60],
+"alomomola":[165, 75, 80, 40, 45, 65],
+"galvantula":[70, 77, 60, 97, 60, 108],
+"ferrothorn":[74, 94, 131, 54, 116, 20],
+"klinklang":[60, 100, 115, 70, 85, 90],
+"eelektross":[85, 115, 80, 105, 80, 50],
+"eelektross-mega":[85, 145, 80, 135, 90, 80],
+"beheeyem":[75, 75, 75, 125, 95, 40],
+"chandelure":[60, 55, 90, 145, 90, 80],
+"chandelure-mega":[60, 75, 110, 175, 110, 90],
+"haxorus":[76, 147, 90, 60, 70, 97],
+"beartic":[95, 130, 80, 70, 80, 50],
+"cryogonal":[80, 50, 50, 95, 135, 105],
+"accelgor":[80, 70, 40, 100, 60, 145],
+"stunfisk":[109, 66, 84, 81, 99, 32],
+"stunfisk-galar":[109, 81, 99, 66, 84, 32],
+"mienshao":[65, 125, 60, 95, 60, 105],
+"druddigon":[77, 120, 90, 60, 90, 48],
+"golurk":[89, 124, 80, 55, 80, 55],
+"golurk-mega":[89, 159, 105, 70, 105, 55],
+"bouffalant":[95, 110, 95, 40, 95, 55],
+"braviary":[100, 123, 75, 57, 75, 80],
+"braviary-hisui":[110, 83, 70, 112, 70, 65],
+"mandibuzz":[110, 65, 105, 55, 95, 80],
+"heatmor":[85, 97, 66, 105, 66, 65],
+"durant":[58, 109, 112, 48, 48, 109],
+"hydreigon":[92, 105, 90, 125, 90, 98],
+"volcarona":[85, 60, 65, 135, 105, 100],
+"cobalion":[91, 90, 129, 90, 72, 108],
+"terrakion":[91, 129, 90, 72, 90, 108],
+"virizion":[91, 90, 72, 90, 129, 108],
+"tornadus":[79, 115, 70, 125, 80, 111],
+"thundurus":[79, 115, 70, 125, 80, 111],
+"reshiram":[100, 120, 100, 150, 120, 90],
+"zekrom":[100, 150, 120, 120, 100, 90],
+"landorus":[89, 125, 90, 115, 80, 101],
+"kyurem":[125, 130, 90, 130, 90, 95],
+"keldeo":[91, 72, 90, 129, 90, 108],
+"meloetta":[100, 77, 77, 128, 128, 90],
+"genesect":[71, 120, 95, 120, 95, 99],
+"chesnaught":[88, 107, 122, 74, 75, 64],
+"chesnaught-mega":[88, 137, 172, 74, 115, 44],
+"delphox":[75, 69, 72, 114, 100, 104],
+"delphox-mega":[75, 69, 72, 159, 125, 134],
+"greninja":[72, 95, 67, 103, 71, 122],
+"greninja-mega":[72, 125, 77, 133, 81, 142],
+"diggersby":[85, 56, 77, 50, 77, 78],
+"talonflame":[78, 81, 71, 74, 69, 126],
+"vivillon":[80, 52, 50, 90, 50, 89],
+"pyroar":[86, 68, 72, 109, 66, 106],
+"pyroar-mega":[86, 88, 92, 129, 86, 126],
+"floette-mega":[74, 85, 87, 155, 148, 102],
+"florges":[78, 65, 68, 112, 154, 75],
+"gogoat":[123, 100, 62, 97, 81, 68],
+"pangoro":[95, 124, 78, 69, 71, 58],
+"furfrou":[75, 80, 60, 65, 90, 102],
+"meowstic":[74, 48, 76, 83, 81, 104],
+"meowstic-mega":[74, 48, 76, 143, 101, 124],
+"aegislash":[60, 50, 140, 50, 140, 60],
+"aromatisse":[101, 72, 72, 99, 89, 29],
+"slurpuff":[82, 80, 86, 85, 75, 72],
+"malamar":[86, 92, 88, 68, 75, 73],
+"malamar-mega":[86, 102, 88, 98, 120, 88],
+"barbaracle":[72, 105, 115, 54, 86, 68],
+"barbaracle-mega":[72, 140, 130, 64, 106, 88],
+"dragalge":[65, 75, 90, 97, 123, 44],
+"dragalge-mega":[65, 85, 105, 132, 163, 44],
+"clawitzer":[71, 73, 88, 120, 89, 59],
+"heliolisk":[62, 55, 52, 109, 94, 109],
+"tyrantrum":[82, 121, 119, 69, 59, 71],
+"aurorus":[123, 77, 72, 99, 92, 58],
+"sylveon":[95, 65, 65, 110, 130, 60],
+"hawlucha":[78, 92, 75, 74, 63, 118],
+"hawlucha-mega":[78, 137, 100, 74, 93, 118],
+"dedenne":[67, 58, 57, 81, 67, 101],
+"carbink":[50, 50, 150, 50, 150, 50],
+"goodra":[90, 100, 70, 110, 150, 80],
+"goodra-hisui":[80, 100, 100, 110, 150, 60],
+"klefki":[57, 80, 91, 80, 87, 75],
+"trevenant":[85, 110, 76, 65, 82, 56],
+"gourgeist":[65, 90, 122, 58, 75, 84],
+"avalugg":[95, 117, 184, 44, 46, 28],
+"avalugg-hisui":[95, 127, 184, 34, 36, 38],
+"noivern":[85, 70, 80, 97, 80, 123],
+"xerneas":[126, 131, 95, 131, 98, 99],
+"yveltal":[126, 131, 95, 131, 98, 99],
+"zygarde":[108, 100, 121, 81, 95, 95],
+"zygarde-mega":[216, 70, 91, 216, 85, 100],
+"diancie":[50, 100, 150, 100, 150, 50],
+"diancie-mega":[50, 160, 110, 160, 110, 110],
+"hoopa":[80, 110, 60, 150, 130, 70],
+"volcanion":[80, 110, 120, 130, 90, 70],
+"decidueye":[78, 107, 75, 100, 100, 70],
+"decidueye-hisui":[88, 112, 80, 95, 95, 60],
+"incineroar":[95, 115, 90, 80, 90, 60],
+"primarina":[80, 74, 74, 126, 116, 60],
+"toucannon":[80, 120, 75, 75, 75, 60],
+"gumshoos":[88, 110, 60, 55, 60, 45],
+"vikavolt":[77, 70, 90, 145, 75, 43],
+"crabominable":[97, 132, 77, 62, 67, 43],
+"crabominable-mega":[97, 157, 122, 62, 107, 33],
+"oricorio":[75, 70, 70, 98, 70, 93],
+"ribombee":[60, 55, 60, 95, 70, 124],
+"lycanroc":[75, 115, 65, 55, 65, 112],
+"wishiwashi":[45, 20, 20, 25, 25, 40],
+"toxapex":[50, 63, 152, 53, 142, 35],
+"mudsdale":[100, 125, 100, 55, 85, 35],
+"araquanid":[68, 70, 92, 50, 132, 42],
+"lurantis":[70, 105, 90, 80, 90, 45],
+"shiinotic":[60, 45, 80, 90, 100, 30],
+"salazzle":[68, 64, 60, 111, 60, 117],
+"bewear":[120, 125, 80, 55, 60, 60],
+"tsareena":[72, 120, 98, 50, 98, 72],
+"comfey":[51, 52, 90, 82, 110, 100],
+"oranguru":[90, 60, 80, 90, 110, 60],
+"passimian":[100, 120, 90, 40, 60, 80],
+"golisopod":[75, 125, 140, 60, 90, 40],
+"golisopod-mega":[75, 150, 175, 70, 120, 40],
+"palossand":[85, 75, 110, 100, 75, 35],
+"pyukumuku":[55, 60, 130, 30, 130, 5],
+"silvally":[95, 95, 95, 95, 95, 95],
+"minior":[60, 60, 100, 60, 100, 60],
+"komala":[65, 115, 65, 75, 95, 65],
+"turtonator":[60, 78, 135, 91, 85, 36],
+"togedemaru":[65, 98, 63, 40, 73, 96],
+"mimikyu":[55, 90, 80, 50, 105, 96],
+"bruxish":[68, 105, 70, 70, 70, 92],
+"drampa":[78, 60, 85, 135, 91, 36],
+"drampa-mega":[78, 85, 110, 160, 116, 36],
+"dhelmise":[70, 131, 100, 86, 90, 40],
+"kommo-o":[75, 110, 125, 100, 105, 85],
+"tapukoko":[70, 115, 85, 95, 75, 130],
+"tapulele":[70, 85, 75, 130, 115, 95],
+"tapubulu":[70, 130, 115, 85, 95, 75],
+"tapufini":[70, 75, 115, 95, 130, 85],
+"solgaleo":[137, 137, 107, 113, 89, 97],
+"lunala":[137, 113, 89, 137, 107, 97],
+"nihilego":[109, 53, 47, 127, 131, 103],
+"buzzwole":[107, 139, 139, 53, 53, 79],
+"pheromosa":[71, 137, 37, 137, 37, 151],
+"xurkitree":[83, 89, 71, 173, 71, 83],
+"celesteela":[97, 101, 103, 107, 101, 61],
+"kartana":[59, 181, 131, 59, 31, 109],
+"guzzlord":[223, 101, 53, 97, 53, 43],
+"necrozma":[97, 107, 101, 127, 89, 79],
+"magearna":[80, 95, 115, 130, 115, 65],
+"magearna-mega":[80, 125, 115, 170, 115, 95],
+"marshadow":[90, 125, 80, 90, 90, 125],
+"naganadel":[73, 73, 73, 127, 73, 121],
+"stakataka":[61, 131, 211, 53, 101, 13],
+"blacephalon":[53, 127, 53, 151, 79, 107],
+"zeraora":[88, 112, 75, 102, 80, 143],
+"zeraora-mega":[88, 157, 75, 147, 80, 153],
+"melmetal":[135, 143, 143, 80, 65, 34],
+"rillaboom":[100, 125, 90, 60, 70, 85],
+"cinderace":[80, 116, 75, 65, 75, 119],
+"inteleon":[70, 85, 65, 125, 65, 120],
+"greedent":[120, 95, 95, 55, 75, 20],
+"corviknight":[98, 87, 105, 53, 85, 67],
+"orbeetle":[60, 45, 110, 80, 120, 90],
+"thievul":[70, 58, 58, 87, 92, 90],
+"eldegoss":[60, 50, 90, 80, 120, 60],
+"dubwool":[72, 80, 100, 60, 90, 88],
+"drednaw":[90, 115, 90, 48, 68, 74],
+"boltund":[69, 90, 60, 90, 60, 121],
+"coalossal":[110, 80, 120, 80, 90, 30],
+"flapple":[70, 110, 80, 95, 60, 70],
+"appletun":[110, 85, 80, 100, 80, 30],
+"sandaconda":[72, 107, 125, 65, 70, 71],
+"cramorant":[70, 85, 55, 85, 95, 85],
+"barraskewda":[61, 123, 60, 60, 50, 136],
+"toxtricity":[75, 98, 70, 114, 70, 75],
+"centiskorch":[100, 115, 65, 90, 90, 65],
+"grapploct":[80, 118, 90, 70, 80, 42],
+"polteageist":[60, 65, 65, 134, 114, 70],
+"hatterene":[57, 90, 95, 136, 103, 29],
+"grimmsnarl":[95, 120, 65, 95, 75, 60],
+"obstagoon":[93, 90, 101, 60, 81, 95],
+"perrserker":[70, 110, 100, 50, 60, 50],
+"cursola":[60, 95, 50, 145, 130, 30],
+"sirfetchd":[62, 135, 95, 68, 82, 65],
+"mrrime":[80, 85, 75, 110, 100, 70],
+"runerigus":[58, 95, 145, 50, 105, 30],
+"alcremie":[65, 60, 75, 110, 121, 64],
+"falinks":[65, 100, 100, 70, 60, 75],
+"falinks-mega":[65, 135, 135, 70, 65, 100],
+"pincurchin":[48, 101, 95, 91, 85, 15],
+"frosmoth":[70, 65, 60, 125, 90, 65],
+"stonjourner":[100, 125, 135, 20, 20, 70],
+"eiscue":[75, 80, 110, 65, 90, 50],
+"indeedee":[60, 65, 55, 105, 95, 95]

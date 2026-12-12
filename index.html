@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PokéDevine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1c2233">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PokéDevine">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Mise en page : une carte centrale (image + indices + saisie) entre un en-tête de scores et un pied de page de crédit. */
+:root{
+  --bg:#f3f4f8; --card:#ffffff; --fg:#1b1d2a; --muted:#666b80; --line:#dde0ea;
+  --accent:#3b5bdb; --accent-fg:#ffffff; --good:#1f9d55; --bad:#d6336c; --hint:#fff4d6; --hint-line:#f0c94d; --low:#2f6fdc; --low-bg:#e3ecfc; --high:#d6336c; --high-bg:#fde4ed;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#12141c; --card:#1b1e2b; --fg:#eceef6; --muted:#9aa0b8; --line:#2c3042;
+  --accent:#7c93ff; --accent-fg:#10131f; --good:#4cd68a; --bad:#ff6b9a; --hint:#2e2812; --hint-line:#8a7424; --low:#7ca8ff; --low-bg:#1d2b4d; --high:#ff6b9a; --high-bg:#4a1d2e; color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--body);padding-block:24px 40px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font:700 1.6rem/1.15 var(--display);margin:0;text-wrap:balance}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.scores{display:flex;gap:6px;flex-wrap:wrap}
+.score{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;text-align:center;min-width:72px}
+.score.perfect b{color:var(--good)}
+.score b{display:block;font:700 1.3rem/1.2 var(--display);font-variant-numeric:tabular-nums}
+.score span{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.stage{display:grid;place-items:center;aspect-ratio:1/1;max-width:100%;border-radius:12px;
+  background:radial-gradient(circle at 50% 60%,var(--line),transparent 70%)}
+.stage img{width:72%;max-width:100%;height:auto;image-rendering:auto;transition:opacity .2s}
+.imgnote{margin:0;text-align:center;font-size:.8rem;color:var(--muted)}
+.status{min-height:1.5em;text-align:center;font-weight:600}
+.status.good{color:var(--good)} .status.bad{color:var(--bad)}
+.stats{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.stats li{display:grid;grid-template-columns:3.2rem 1fr 2.6rem;align-items:center;gap:10px;font-size:.9rem}
+.stats .lab{color:var(--muted);font-weight:600}
+.stats .bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.stats .bar i{display:block;height:100%;background:var(--accent);border-radius:5px}
+.stats .val{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.stats li.total{border-top:1px solid var(--line);padding-top:6px;grid-template-columns:1fr auto}
+.stats-title{font:600 .78rem var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.cmp{border:1px solid var(--bad);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:5px;background:linear-gradient(135deg,var(--high-bg),transparent 60%)}
+.cmp-head{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cmp-head b{color:#fff;background:var(--bad);border-radius:999px;padding:1px 10px;font:700 .85rem var(--display);letter-spacing:0;text-transform:none}
+.cmp ul{display:flex;flex-direction:column;gap:3px;margin:0;padding:0;list-style:none}
+.cmp li{display:grid;grid-template-columns:2rem 1fr 2rem 2.6rem;align-items:center;gap:6px;font-size:.8rem;line-height:1.2}
+.cmp .lab{font-weight:700;color:var(--c,var(--muted))}
+.cmp .bar{display:flex;height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.cmp .bar i{display:block;height:100%;background:var(--c,var(--accent))}
+.cmp .bar em{display:block;height:100%;background:repeating-linear-gradient(135deg,var(--g) 0 3px,transparent 3px 6px)}
+.cmp .bar em.hi{--g:var(--high)} .cmp .bar em.lo{--g:var(--low)}
+.cmp .val{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.cmp .diff{text-align:center;font-weight:800;font-variant-numeric:tabular-nums;border-radius:5px;padding:0 2px}
+.cmp .diff.lo{color:var(--low);background:var(--low-bg)}
+.cmp .diff.hi{color:var(--high);background:var(--high-bg)}
+.cmp .diff.eq{color:var(--good);background:transparent}
+.cmp li.total{border-top:1px solid var(--line);padding-top:4px;margin-top:1px}
+.cmp-legend{margin:0;font-size:.68rem;color:var(--muted);text-align:center}
+.stats li.s0,.cmp li.s0{--c:#ef5350} .stats li.s1,.cmp li.s1{--c:#fb8c3a} .stats li.s2,.cmp li.s2{--c:#e0b020}
+.stats li.s3,.cmp li.s3{--c:#4a7fe0} .stats li.s4,.cmp li.s4{--c:#33c06f} .stats li.s5,.cmp li.s5{--c:#a35ce8}
+.stats li .bar i{background:var(--c,var(--accent))} .stats li .lab{color:var(--c,var(--muted))}
+.stats li.total{--c:var(--accent)}
+.stats.has-g li{grid-template-columns:2.2rem 1fr 2.2rem 2rem 2.6rem;gap:6px}
+.stats.has-g li.total{grid-template-columns:2.2rem 1fr 2.2rem 2rem 2.6rem}
+.stats .bar{position:relative}
+.stats .bar u{position:absolute;top:-2px;bottom:-2px;width:3px;margin-left:-1px;border-radius:2px;background:var(--fg);box-shadow:0 0 0 1px var(--card)}
+.stats .gv{text-align:right;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums;font-size:.8rem}
+.stats .diff{text-align:center;font-weight:800;font-size:.8rem;border-radius:5px;padding:0 2px;font-variant-numeric:tabular-nums}
+.stats .diff.lo{color:var(--low);background:var(--low-bg)} .stats .diff.hi{color:var(--high);background:var(--high-bg)} .stats .diff.eq{color:var(--good)}
+.stats-title .gname{color:#fff;background:var(--bad);border-radius:999px;padding:1px 9px;margin-left:6px;letter-spacing:0;text-transform:none;font:700 .8rem var(--display)}
+.home{min-height:70vh;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.home .big{padding:20px 16px;font:700 1.25rem var(--display);border-radius:18px;border:0;color:#fff;display:flex;flex-direction:column;align-items:center;gap:4px;
+  box-shadow:0 8px 22px -8px rgba(0,0,0,.45);transition:transform .15s,filter .15s;position:relative;overflow:hidden}
+.home .big small{font:500 .8rem var(--body);opacity:.9}
+.home .big::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.16)}
+.home .big{transition:transform .22s cubic-bezier(.2,.8,.3,1.2),filter .22s,box-shadow .22s}
+.home .big:hover{transform:scale(1.06);filter:brightness(1.08);box-shadow:0 14px 28px -10px rgba(0,0,0,.35);z-index:2} .home .big:active{transform:scale(1.02)}
+@media (prefers-reduced-motion:reduce){.home .big{transition:none}}
+.home .big.poke{background:linear-gradient(135deg,#ff5a5f,#ff9a3c)}
+.home .big.draft{background:linear-gradient(135deg,#12b886,#2f9e44 55%,#74c69d)}
+.home .big.stat{background:linear-gradient(135deg,#3b6cf0,#a35ce8)}
+body:has(#home:not([hidden])){background:radial-gradient(circle at 15% 10%,rgba(255,90,95,.22),transparent 45%),radial-gradient(circle at 85% 90%,rgba(163,92,232,.25),transparent 45%),var(--bg);background-attachment:fixed;background-repeat:no-repeat}
+/* Couleurs par mode de jeu (le menu garde ses propres couleurs) */
+body[data-m="poke"]{--mc:#e8484d;--mc2:#ff9a3c;--accent:#e8484d}
+body[data-m="draft"]{--mc:#12a67a;--mc2:#74c69d;--accent:#12a67a}
+body[data-m="stat"]{--mc:#5b5bf0;--mc2:#a35ce8;--accent:#5b5bf0}
+body[data-m="dex"]{--mc:#d6336c;--mc2:#f783ac;--accent:#d6336c}
+body[data-m="enc"]{--mc:#7048e8;--mc2:#15aabf;--accent:#7048e8}
+body[data-m="lb"]{--mc:#e8890c;--mc2:#f59f00;--accent:#e8890c}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) body[data-m="poke"]{--mc:#ff7b7f;--mc2:#ff9a3c;--accent:#ff7b7f;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="draft"]{--mc:#4cd6a8;--mc2:#74c69d;--accent:#4cd6a8;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="stat"]{--mc:#8f8fff;--mc2:#a35ce8;--accent:#8f8fff;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="dex"]{--mc:#ff7aa8;--mc2:#f783ac;--accent:#ff7aa8;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="enc"]{--mc:#a58bff;--mc2:#15aabf;--accent:#a58bff;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="pdl"]{--mc:#ffa94d;--mc2:#f06595;--accent:#ffa94d;--accent-fg:#10131f}
+:root:not([data-theme="light"]) body[data-m="lb"]{--mc:#ffb347;--mc2:#f59f00;--accent:#ffb347;--accent-fg:#10131f}
+}
+:root[data-theme="dark"] body[data-m="poke"]{--mc:#ff7b7f;--mc2:#ff9a3c;--accent:#ff7b7f;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="draft"]{--mc:#4cd6a8;--mc2:#74c69d;--accent:#4cd6a8;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="stat"]{--mc:#8f8fff;--mc2:#a35ce8;--accent:#8f8fff;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="dex"]{--mc:#ff7aa8;--mc2:#f783ac;--accent:#ff7aa8;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="enc"]{--mc:#a58bff;--mc2:#15aabf;--accent:#a58bff;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="pdl"]{--mc:#ffa94d;--mc2:#f06595;--accent:#ffa94d;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="lb"]{--mc:#ffb347;--mc2:#f59f00;--accent:#ffb347;--accent-fg:#10131f}
+body[data-m]{background:radial-gradient(circle at 12% 8%,color-mix(in srgb,var(--mc) 24%,transparent),transparent 46%),radial-gradient(circle at 88% 92%,color-mix(in srgb,var(--mc2) 24%,transparent),transparent 46%),var(--bg);background-attachment:fixed;background-repeat:no-repeat}
+body[data-m] h1{background:linear-gradient(90deg,var(--mc),var(--mc2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+body[data-m] .card{border-top:5px solid var(--mc);background:linear-gradient(180deg,color-mix(in srgb,var(--mc) 9%,var(--card)),var(--card) 38%);box-shadow:0 10px 26px -14px color-mix(in srgb,var(--mc) 70%,transparent)}
+body[data-m] .score{border-color:color-mix(in srgb,var(--mc) 40%,var(--line));background:color-mix(in srgb,var(--mc) 8%,var(--card))}
+body[data-m] .score b{color:var(--mc)} body[data-m] .score.perfect b{color:var(--good)}
+body[data-m] button.primary{background:linear-gradient(135deg,var(--mc),var(--mc2));border-color:transparent}
+body[data-m] .status:not(.good):not(.bad):not(:empty){color:var(--mc)}
+body[data-m] select,body[data-m] input:not([type=checkbox]){border-color:color-mix(in srgb,var(--mc) 35%,var(--line))}
+body[data-m] .meta{color:var(--muted)}
+/* Trouve la stat : lignes propres, sans halo (le formulaire imbriqué ne reprend plus le style de la carte) */
+body[data-m] .card .card{border-top:0;background:none;box-shadow:none;padding:0}
+body[data-m] .srows li{padding:6px 8px 6px 10px;border-radius:12px;border-left:5px solid var(--c);background:color-mix(in srgb,var(--c) 11%,var(--card))}
+body[data-m] .srows input{background:var(--card);border:1px solid color-mix(in srgb,var(--c) 40%,var(--line));border-left-width:1px;font-size:1.1rem}
+body[data-m] .srows input:focus-visible{outline:2px solid var(--c);outline-offset:1px}
+body[data-m] .srows input.ok{background:color-mix(in srgb,var(--good) 20%,var(--card));border-color:var(--good);color:var(--fg)}
+body[data-m] .srows input.rev{opacity:.75}
+body[data-m] .srows .lab{font-size:1rem}
+body[data-m] .srows .diff{min-height:2.1em;display:flex;align-items:center;justify-content:center;font-size:1.25rem;border-radius:8px}
+body[data-m] .srows .diff.eq{background:color-mix(in srgb,var(--good) 18%,var(--card))}
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
+.tab{flex:1;border:0;background:transparent;color:var(--muted);padding:9px 8px;border-radius:9px;font-size:.9rem}
+.tab.on{background:var(--accent);color:var(--accent-fg)}
+.sname{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.sname b{font:700 1.7rem/1.15 var(--display);text-wrap:balance}
+.chips{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.chips span{font-size:.75rem;font-weight:700;border-radius:999px;padding:2px 11px;background:var(--accent);color:var(--accent-fg)}
+.srows{display:flex;flex-direction:column;gap:7px;margin:0;padding:0;list-style:none}
+.srows li{display:grid;grid-template-columns:2.4rem 1fr 3.4rem;align-items:center;gap:8px}
+.srows .lab{font-weight:700;color:var(--c,var(--muted))}
+.srows input{width:100%;font-weight:700;font-variant-numeric:tabular-nums;border-left:5px solid var(--c,var(--line))}
+.srows input.ok{background:var(--high-bg);background:color-mix(in srgb,var(--good) 18%,var(--bg));border-color:var(--good);border-left-color:var(--good)}
+.srows input.rev{opacity:.7}
+.srows .diff{text-align:center;font-weight:800;font-size:.85rem;border-radius:6px;padding:3px 2px;font-variant-numeric:tabular-nums;min-height:1.6em}
+.srows .diff{font-size:1.15rem;line-height:1}
+.srows .diff.lo{color:#2f6fdc;background:#e3ecfc} .srows .diff.hi{color:#e03131;background:#fde3e3} .srows .diff.eq{color:var(--good)}
+:root[data-theme="dark"] .srows .diff.lo{color:#7ca8ff;background:#1d2b4d} :root[data-theme="dark"] .srows .diff.hi{color:#ff6b6b;background:#4a1d1d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .srows .diff.lo{color:#7ca8ff;background:#1d2b4d} :root:not([data-theme="light"]) .srows .diff.hi{color:#ff6b6b;background:#4a1d1d}}
+.srows li.s0{--c:#ef5350} .srows li.s1{--c:#fb8c3a} .srows li.s2{--c:#e0b020} .srows li.s3{--c:#4a7fe0} .srows li.s4{--c:#33c06f} .srows li.s5{--c:#a35ce8}
+.shelp{margin:0;font-size:.75rem;color:var(--muted);text-align:center}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts label{flex:1;min-width:9rem;display:flex;flex-direction:column;gap:3px;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+select{font:600 .95rem var(--body);padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);letter-spacing:0;text-transform:none;width:100%}
+select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.drank{margin:6px 0 8px;font-size:1rem;text-align:center}.drank small{color:var(--muted)}
+.rk{display:inline-block;padding:1px 10px;border-radius:999px;color:#fff;font:700 1rem var(--display);margin:0 2px}
+.rk.r1{background:linear-gradient(135deg,#f5b301,#ff8a00)}.rk.r2{background:#1f9d55}.rk.r3{background:#e8890c}.rk.r4{background:#d6336c}
+.dgrid{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+.dr{display:grid;grid-template-columns:2.6rem 1fr 1fr 2.8rem;gap:6px;align-items:center;font-size:.85rem;border-radius:10px;padding:5px 6px;background:color-mix(in srgb,var(--c,var(--muted)) 11%,var(--card));border-left:5px solid var(--c,var(--line))}
+.dr.dh{background:none;border-left-color:transparent;color:var(--muted);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding-block:0}
+.dr.dt{--c:var(--fg);font-weight:700;background:color-mix(in srgb,var(--fg) 8%,var(--card))}
+.dr .dl{color:var(--c);font:700 .95rem var(--display)}
+.dc{display:flex;flex-direction:column;min-width:0;line-height:1.2}
+.dc i{font-style:normal;font-size:.72rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc em{font:700 1.1rem var(--display);font-style:normal;font-variant-numeric:tabular-nums}
+.dc.same em{color:#1f9d55}.dc.best em{color:var(--accent)}
+.dd{text-align:center;font-weight:800;font-size:.85rem;border-radius:6px;padding:2px 0;font-variant-numeric:tabular-nums}
+.dd.up{color:#1f9d55;background:color-mix(in srgb,#1f9d55 16%,var(--card))}.dd.dn{color:#d6336c;background:color-mix(in srgb,#d6336c 14%,var(--card))}.dd.eq{color:var(--muted)}
+.dr.s0{--c:#ef5350}.dr.s1{--c:#fb8c3a}.dr.s2{--c:#d9a600}.dr.s3{--c:#4a7fe0}.dr.s4{--c:#33c06f}.dr.s5{--c:#a35ce8}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:12px;border:2px solid var(--c);background:var(--card);color:var(--fg);min-height:4.4rem;justify-content:center}
+.slot b{font:700 1rem var(--display);color:var(--c)}
+.slot span{font:700 1.35rem var(--display);font-variant-numeric:tabular-nums}
+.slot small{font-size:.65rem;color:var(--muted);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slot.used{background:color-mix(in srgb,var(--c) 16%,var(--card));cursor:default}
+.slot:not(.used):hover{background:color-mix(in srgb,var(--c) 14%,var(--card))}
+.slot.s0{--c:#ef5350}.slot.s1{--c:#fb8c3a}.slot.s2{--c:#d9a600}.slot.s3{--c:#4a7fe0}.slot.s4{--c:#33c06f}.slot.s5{--c:#a35ce8}
+.dname{text-align:center;font:700 2rem/1.15 var(--display);margin:0;text-wrap:balance}
+.dtotal{text-align:center;font:700 .85rem var(--body);color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin:0}
+.dtotal b{color:var(--fg);font:700 1.2rem var(--display);letter-spacing:0}
+.lb-name{display:flex;gap:8px}
+.lb-name input{flex:1}
+.lb-group{border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.lb-group>summary{cursor:pointer;font:700 1rem var(--display);padding:12px 0;list-style:none;display:flex;justify-content:space-between}
+.lb-group>summary::after{content:"▾";color:var(--muted)}
+.lb-group[open]>summary::after{content:"▴"}
+.lb-board{padding:0 0 12px}
+.lb-board h4{margin:6px 0;font:600 .72rem var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.lb-board ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
+.lb-board li{display:grid;grid-template-columns:1.8rem 1fr auto;gap:8px;align-items:center;padding:6px 10px;border-radius:9px;background:var(--bg);font-size:.9rem}
+.lb-board li.me{outline:2px solid var(--accent)}
+.lb-board li b{font:700 1rem var(--display);font-variant-numeric:tabular-nums}
+.lb-board li .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-board .none{color:var(--muted);font-size:.85rem;padding:4px 2px}
+.accmini{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#balls{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+#balls svg{position:absolute;left:0;top:0;will-change:transform;color:var(--fg);opacity:.11;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.rightbar{display:flex;align-items:center;gap:8px}
+.accmini .soundbtn{max-width:none;padding:6px 10px;font-size:.95rem;line-height:1}
+.accmini .soundbtn.on,.accmini #pxBtn.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.langsw{display:flex;border:1px solid var(--line);border-radius:999px;background:var(--card);overflow:hidden}
+.accmini .langsw button{border:0;border-radius:0;max-width:none;padding:6px 11px;background:transparent;color:var(--muted)}
+.accmini .langsw button.on{background:var(--accent);color:var(--accent-fg)}
+.accmini button{font:600 .8rem var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.accmini button:hover{border-color:var(--accent)}
+.home{min-height:60vh}
+.accform{display:flex;flex-direction:column;gap:10px;margin:12px 0 4px}
+.accwho{margin:0;font-size:1.05rem}
+#accOut .tabs{margin-bottom:0}
+.home .big.dex{background:linear-gradient(135deg,#e64980,#d6336c 50%,#f783ac)}
+.dexnum.nm{font-size:2.3rem;line-height:1.15;text-wrap:balance}
+.dexnum{text-align:center;font:700 3.6rem/1 var(--display);letter-spacing:.02em;color:var(--accent);margin:6px 0;font-variant-numeric:tabular-nums}
+.dexsub{text-align:center;margin:0;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.tried{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:0;padding:0;list-style:none}
+.tried li{font-size:.8rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tried li.up{background:#e3ecfc;border-color:#2f6fdc;color:#2f6fdc}
+.tried li.down{background:#fde3e3;border-color:#e03131;color:#e03131}
+.tried li.same{color:var(--good);border-color:var(--good)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tried li.up{background:#1d2b4d;color:#7ca8ff;border-color:#7ca8ff} :root:not([data-theme="light"]) .tried li.down{background:#4a1d1d;color:#ff6b6b;border-color:#ff6b6b}}
+:root[data-theme="dark"] .tried li.up{background:#1d2b4d;color:#7ca8ff;border-color:#7ca8ff} :root[data-theme="dark"] .tried li.down{background:#4a1d1d;color:#ff6b6b;border-color:#ff6b6b}
+.home .big.enc{background:linear-gradient(135deg,#7048e8,#15aabf)}
+.home .big.pdl{background:linear-gradient(135deg,#f76707,#e64980)}
+body[data-m="pdl"]{--mc:#e8590c;--mc2:#d6336c;--accent:#e8590c}
+#modePdl{padding:12px 10px}
+.ec.part{background:#ffe8cc;color:#b45309;border-color:#f5b971}
+.ec b.dots{display:flex;justify-content:center;gap:2px;flex-wrap:wrap;min-height:.9em;padding:.12em 0}
+.ec b.dots u{display:inline-block;width:clamp(.5rem,2.2vw,.8rem);height:clamp(.5rem,2.2vw,.8rem);border-radius:50%;border:1px solid rgba(0,0,0,.35);text-decoration:none}
+.elist{display:flex;flex-direction:column;gap:10px}
+.eg{border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px;background:var(--card)}
+.eg.answer{border-color:var(--good)}
+.eg h4{margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:8px;font:700 1rem var(--display)}
+.eg h4 small{font:500 .72rem var(--body);color:var(--muted)}
+.ecells{display:grid;gap:3px}
+.ec{border-radius:7px;padding:4px 1px;text-align:center;line-height:1.1;border:1px solid transparent;min-width:0;overflow:hidden}
+.ec span{display:block;font-size:clamp(.45rem,1.7vw,.62rem);letter-spacing:0;text-transform:uppercase;opacity:.85}
+.ec b{display:block;font:700 clamp(.55rem,2.4vw,.9rem) var(--display);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ec i{display:block;font-style:normal;font-weight:800;font-size:clamp(.6rem,2.4vw,.9rem)}
+.ec.hi{background:#fde3e3;color:#c92a2a;border-color:#f3a6a6}
+.ec.lo{background:#e3ecfc;color:#1c5fd0;border-color:#9dbcf0}
+.ec.eq{background:#d3f3df;color:#17753f;border-color:#7fd1a1}
+.ec.no{background:var(--bg);color:var(--muted);border-color:var(--line)}
+.ec.tot{outline:2px solid var(--line)}
+#modeEnc{padding:12px 10px}
+.lg.hi{color:#e03131}.lg.lo{color:#2f6fdc}.lg.eq{color:var(--good)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ec.part{background:#4d3314;color:#ffc078;border-color:#8a5a1f} :root:not([data-theme="light"]) .ec.hi{background:#4a1d1d;color:#ff8787;border-color:#7a2e2e} :root:not([data-theme="light"]) .ec.lo{background:#1d2b4d;color:#8ab4ff;border-color:#2f4a85} :root:not([data-theme="light"]) .ec.eq{background:#17381f;color:#69db7c;border-color:#2b6b3d} :root:not([data-theme="light"]) .lg.hi{color:#ff8787} :root:not([data-theme="light"]) .lg.lo{color:#8ab4ff}}
+:root[data-theme="dark"] .ec.part{background:#4d3314;color:#ffc078;border-color:#8a5a1f} :root[data-theme="dark"] .ec.hi{background:#4a1d1d;color:#ff8787;border-color:#7a2e2e} :root[data-theme="dark"] .ec.lo{background:#1d2b4d;color:#8ab4ff;border-color:#2f4a85} :root[data-theme="dark"] .ec.eq{background:#17381f;color:#69db7c;border-color:#2b6b3d} :root[data-theme="dark"] .lg.hi{color:#ff8787} :root[data-theme="dark"] .lg.lo{color:#8ab4ff}
+.home .big.lb{background:linear-gradient(135deg,#f59f00,#e8590c)}
+.hints{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
+.hints li{display:flex;justify-content:space-between;gap:12px;border-radius:10px;padding:9px 12px;border:1px dashed var(--line);color:var(--muted);font-size:.95rem}
+.hints li.open{background:var(--hint);border:1px solid var(--hint-line);color:var(--fg)}
+.hints li b{font-weight:600}
+.row{display:flex;gap:8px}
+input{flex:1;min-width:0;font:inherit;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+button{font:600 .95rem var(--body);padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions button{flex:1}
+.meta{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+footer{font-size:.78rem;color:var(--muted);text-align:center}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== Version pixel (DA Pokémon Platine) ===== */
+html.px{font-size:11px;--display:"Press Start 2P",ui-monospace,Menlo,Consolas,monospace;--body:"Press Start 2P",ui-monospace,Menlo,Consolas,monospace;
+  --bg:#c5cfdd;--card:#eef2f8;--fg:#1c2233;--muted:#4b566e;--line:#1c2233;--accent:#3d5a9e;--accent-fg:#fff;--good:#2a8a4a;--bad:#c2255c}
+@media (prefers-color-scheme:dark){html.px:root:not([data-theme="light"]){--bg:#171a2b;--card:#262b45;--fg:#f2f2f2;--muted:#a9b0d0;--line:#8d95c4;--accent:#9db0ff;--accent-fg:#10131f;--good:#5fe08f;--bad:#ff7aa5}}
+html.px:root[data-theme="dark"]{--bg:#171a2b;--card:#262b45;--fg:#f2f2f2;--muted:#a9b0d0;--line:#8d95c4;--accent:#9db0ff;--accent-fg:#10131f;--good:#5fe08f;--bad:#ff7aa5}
+html.px body{font-size:11px;line-height:1.7;letter-spacing:0;background-image:linear-gradient(45deg,rgba(0,0,0,.05) 25%,transparent 25%,transparent 75%,rgba(0,0,0,.05) 75%),linear-gradient(45deg,rgba(0,0,0,.05) 25%,transparent 25%,transparent 75%,rgba(0,0,0,.05) 75%);background-size:16px 16px;background-position:0 0,8px 8px;image-rendering:pixelated}
+html.px *,html.px *::before,html.px *::after{border-radius:0!important;text-shadow:none!important;transition:none!important;animation-timing-function:steps(4)!important;font-synthesis:none}
+html.px h1{font-size:1.25rem;line-height:1.4}
+html.px .card,html.px .score,html.px .eg,html.px .lb-board,html.px .langsw,html.px .accmini button,html.px button,html.px input,html.px select{border-width:3px!important;border-style:solid!important;border-color:var(--line)!important}
+html.px .card{box-shadow:5px 5px 0 var(--line)!important;background-image:none!important}
+html.px .score,html.px .eg{box-shadow:3px 3px 0 var(--line)}
+html.px button:not(.big){box-shadow:3px 3px 0 var(--line);font-size:.8rem;padding:10px 12px}
+html.px button:not(.big):active{transform:translate(3px,3px);box-shadow:none}
+html.px .primary:not(.big){background:var(--accent)!important;color:var(--accent-fg)!important}
+html.px input,html.px select{font-size:.8rem;background:#fff;color:#1c2233}
+html.px .home .big{border:4px solid #1c2233!important;box-shadow:6px 6px 0 #1c2233!important;font-size:1rem;line-height:1.5;padding:18px 14px;position:relative;overflow:hidden}
+html.px .home .big small{font-size:.6rem;line-height:1.6;opacity:1}
+html.px .home .big::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.10) 0 2px,transparent 2px 4px);pointer-events:none}
+html.px .home .big::after{border-radius:0;width:48px;height:48px;right:-12px;top:-12px;background:rgba(255,255,255,.2)}
+html.px .home .big:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #1c2233!important;filter:none}
+html.px .home .big:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #1c2233!important}
+html.px .ec{border-width:2px;padding:5px 1px}
+html.px .ec span{font-size:clamp(.3rem,1.5vw,.42rem)}
+html.px .ec b{font-size:clamp(.34rem,1.8vw,.55rem)}
+html.px .ec i{font-size:clamp(.45rem,2vw,.7rem)}
+html.px .ec b.dots u{border-radius:0;border:2px solid #1c2233}
+html.px .eg h4{font-size:.75rem}
+html.px .dexnum{font-size:2.4rem}
+html.px .dname{font-size:1.3rem}
+html.px .sname b{font-size:1.1rem}
+html.px .score b{font-size:1rem}
+html.px .score span,html.px .stats-title,html.px .dtotal,html.px .lb-board h4{font-size:.55rem}
+html.px .accmini button,html.px .accmini .soundbtn,html.px .accmini .langsw button{font-size:.6rem;padding:7px 8px;box-shadow:none}
+html.px .accmini .langsw{box-shadow:3px 3px 0 var(--line)}
+html.px .accmini .langsw button{border:0!important}
+html.px #balls svg{fill:currentColor;stroke:none;shape-rendering:crispEdges;opacity:.13}
+html.px img,html.px canvas{image-rendering:pixelated}
+html.px .status{font-size:.7rem;line-height:1.7}
+html.px .shelp,html.px .meta,html.px .dexsub{font-size:.55rem;line-height:1.8}
+.home .big.ord{background:linear-gradient(135deg,#0ca678,#1c7ed6)}
+body[data-m="ord"]{--mc:#0ca678;--mc2:#1c7ed6;--accent:#0ca678}
+:root:not([data-theme="light"]) body[data-m="ord"]{--mc:#38d9a9;--mc2:#4dabf7;--accent:#38d9a9;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="ord"]{--mc:#38d9a9;--mc2:#4dabf7;--accent:#38d9a9;--accent-fg:#10131f}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ocard{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:18px 8px;min-height:11rem;text-align:center;border:2px solid var(--line);background:var(--card);color:var(--fg);border-radius:14px}
+.ocard:not(:disabled):hover{border-color:var(--accent)}
+.ocard .on{font:700 1.15rem/1.2 var(--display);text-wrap:balance}
+.ocard .ot{font-size:.72rem;color:var(--muted)}
+.ocard .ov{font:700 1.5rem var(--display);font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+.ocard.win{border-color:var(--good);background:color-mix(in srgb,var(--good) 16%,var(--card))}
+.ocard.win .ov{color:var(--good)}
+.ocard.lose{border-color:var(--bad)}
+.ocard.picked{outline:3px solid var(--accent)}
+.ocard:disabled{opacity:1;cursor:default}
+html.px .ocard{border-width:3px;box-shadow:3px 3px 0 var(--line)}
+html.px .ocard .on{font-size:.8rem}
+html.px .ocard .ov{font-size:1rem}
+.ocard{transition:transform .45s ease,opacity .45s ease}
+.ocard.slide{transform:translateX(calc(-100% - 10px))}
+.ocard.out{opacity:0;transform:translateX(calc(-100% - 10px))}
+.ocard.nt{transition:none!important}
+.ocard.fade{animation:oFade .4s ease}
+@keyframes oFade{from{opacity:0}to{opacity:1}}
+.ogrid{overflow:hidden;padding:4px;margin:-4px}
+.ocard.in{animation:oIn .5s ease-out}
+@keyframes oIn{from{opacity:0;transform:translateX(calc(100% + 14px))}to{opacity:1;transform:none}}
+html.px .ocard{transition:none}
+html.px .ocard.slide{transition:transform .48s steps(6)}
+</style>
+</head>
+<body>
+<main>
+  <div class="top" id="top" hidden>
+    <h1 id="title">Quel est ce Pokémon&nbsp;?</h1>
+    <div class="scores" id="scoresPoke">
+      <div class="score"><b id="streak">0</b><span>Série</span></div>
+      <div class="score"><b id="best">0</b><span>Meilleure</span></div>
+      <div class="score perfect" title="Pokémon trouvés du premier coup d'affilée"><b id="perfect">0</b><span>Parfaite</span></div>
+      <div class="score perfect" title="Meilleure série parfaite"><b id="bestPerfect">0</b><span>Record ★</span></div>
+    </div>
+    <div class="scores" id="scoresDraft" hidden>
+      <div class="score"><b id="dNow">0</b><span>Total</span></div>
+      <div class="score"><b id="dBest">0</b><span>Record</span></div>
+    </div>
+    <div class="scores" id="scoresDex" hidden>
+      <div class="score"><b id="xStreak">0</b><span>Série</span></div>
+      <div class="score"><b id="xBest">0</b><span>Meilleure</span></div>
+    </div>
+    <div class="scores" id="scoresStat" hidden>
+      <div class="score"><b id="sStreak">0</b><span>Série</span></div>
+      <div class="score"><b id="sBest">0</b><span>Meilleure</span></div>
+    </div>
+  </div>
+
+  <nav class="tabs" id="backNav" hidden>
+    <button type="button" class="tab" id="backBtn">← Menu</button>
+  </nav>
+
+  <div class="accmini" id="accMini"><button type="button" data-mode="acc" id="accBtn"><span id="accBtnTxt">👤 Connexion</span></button><div class="rightbar"><div class="langsw" id="langSw" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button></div><button type="button" id="soundBtn" class="soundbtn" aria-pressed="false">🔇</button><button type="button" id="pxBtn" class="soundbtn" aria-pressed="false">👾</button></div></div>
+
+  <section class="home" id="home" aria-label="Menu">
+    <button type="button" class="primary big poke" data-mode="poke">🔴 Trouve le Pokémon<small>Devine-le grâce à ses stats</small></button>
+    <button type="button" class="primary big draft" data-mode="draft">🎯 Choisis la stat<small>6 Pokémon, 6 stats : vise le BST maximum</small></button>
+    <button type="button" class="primary big stat" data-mode="stat">📊 Trouve la stat<small>Retrouve les 6 stats d'un Pokémon</small></button>
+    <button type="button" class="primary big ord" data-mode="ord">⚖️ Ordre de grandeur<small>Deux Pokémon : lequel a la stat la plus élevée ?</small></button>
+    <button type="button" class="primary big dex" data-mode="dex">🔢 Numéro du dex<small>Retrouve le Pokémon à partir de son numéro</small></button>
+    <button type="button" class="primary big pdl" data-mode="pdl">🧬 Pokédle<small>Types, stade, génération, couleurs, taille, poids</small></button>
+    <button type="button" class="primary big enc" data-mode="enc">🧩 Stats encadrées<small>Devine le Pokémon en comparant tes essais</small></button>
+    <button type="button" class="primary big lb" data-mode="lb">🏆 Classement<small>Le top 5 de chaque mode</small></button>
+  </section>
+
+  <section class="card" id="modeStat" hidden>
+    <div class="status" id="sStatus" role="status" aria-live="polite"></div>
+    <div class="sname"><b id="sName"></b><div class="chips" id="sTypes"></div></div>
+    <form id="sForm" autocomplete="off" class="card" style="padding:0;border:0;background:none;gap:12px">
+      <ul class="srows" id="sRows"></ul>
+      <button class="primary" id="sSubmit" type="submit">Valider</button>
+    </form>
+    <p class="shelp">Entre les 6 stats de base. Flèche bleue ↑ : ta valeur est trop basse. Flèche rouge ↓ : elle est trop haute.</p>
+    <div class="actions">
+      <button id="sGiveUp" type="button">Abandonner</button>
+      <button id="sNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="sTries">Essais : 0</span><span>Les stats trouvées se verrouillent</span></div>
+  </section>
+
+  <section class="card" id="modePdl" hidden>
+    <div class="status" id="pStatus" role="status" aria-live="polite"></div>
+    <p class="dexsub">Pokémon mystère : ???</p>
+    <form class="row" id="pForm" autocomplete="off">
+      <input id="pGuess" list="pNames" placeholder="Propose un Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="pSubmit" type="submit">Valider</button>
+    </form>
+    <datalist id="pNames"></datalist>
+    <p class="shelp pdlhelp"><b class="lg hi">↓ rouge</b> : ton Pokémon a plus que le mystère · <b class="lg lo">↑ bleu</b> : il a moins · <b class="lg eq">✓ vert</b> : exact · <b class="lg part">~ orange</b> : couleurs en partie communes. Colonnes : type 1, type 2, stade d'évolution, génération, couleurs, taille, poids. Le plus récent est en haut.</p>
+    <div class="elist" id="pList"></div>
+    <div class="actions">
+      <button id="pGiveUp" type="button">Abandonner</button>
+      <button id="pNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="pTries">Essais : 0</span><span>Essais illimités</span></div>
+  </section>
+
+  <section class="card" id="modeEnc" hidden>
+    <div class="status" id="eStatus" role="status" aria-live="polite"></div>
+    <div class="opts"><label>Variante <select id="eVar">
+      <option value="stat">Stat : 6 stats + total</option>
+      <option value="classique">Classique : + types</option>
+      <option value="total">Total : + numéro du Pokédex</option>
+    </select></label></div>
+    <p class="dexsub">Pokémon mystère : ???</p>
+    <form class="row" id="eForm" autocomplete="off">
+      <input id="eGuess" list="eNames" placeholder="Propose un Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="eSubmit" type="submit">Valider</button>
+    </form>
+    <datalist id="eNames"></datalist>
+    <p class="shelp"><b class="lg hi">↓ rouge</b> : ton Pokémon a plus que le mystère · <b class="lg lo">↑ bleu</b> : il a moins · <b class="lg eq">✓ vert</b> : exact. Le plus récent est en haut.</p>
+    <div class="elist" id="eList"></div>
+    <div class="actions">
+      <button id="eGiveUp" type="button">Abandonner</button>
+      <button id="eNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="eTries">Essais : 0</span><span>Essais illimités</span></div>
+  </section>
+
+  <section class="card" id="modeOrd" hidden>
+    <div class="scores" id="scoresOrd" style="justify-content:center">
+      <div class="score"><b id="oStreak">0</b><span>Série</span></div>
+      <div class="score"><b id="oBest">0</b><span>Meilleure</span></div>
+    </div>
+    <div class="status" id="oStatus" role="status" aria-live="polite"></div>
+    <div class="opts"><label><span id="oVarLab">Mode</span> <select id="oVar"></select></label></div>
+    <p class="dexsub" id="oQ"></p>
+    <div class="ogrid">
+      <button type="button" class="ocard" id="oA"><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
+      <button type="button" class="ocard" id="oB"><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
+    </div>
+    <div class="actions"><button id="oNext" type="button" class="primary" hidden>Suivant</button></div>
+  </section>
+
+  <section class="card" id="modeDex" hidden>
+    <div class="status" id="xStatus" role="status" aria-live="polite"></div>
+    <div class="opts"><label>Mode <select id="xDir">
+      <option value="f">Numéro → trouver le Pokémon</option>
+      <option value="r">Pokémon → trouver le numéro</option>
+    </select></label></div>
+    <p class="dexsub" id="xSub">Numéro du Pokédex national</p>
+    <div class="dexnum" id="xNum"></div>
+    <form class="row" id="xForm" autocomplete="off">
+      <input id="xGuess" list="xNames" placeholder="Nom du Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="xSubmit" type="submit">Valider</button>
+    </form>
+    <datalist id="xNames"></datalist>
+    <ul class="hints" id="xHints" aria-label="Indices sur les types"></ul>
+    <ul class="tried" id="xTried"></ul>
+    <div class="actions">
+      <button id="xHint" type="button">💡 Indice</button>
+      <button id="xGiveUp" type="button">Abandonner</button>
+      <button id="xNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="xTries">Essais : 0</span><span>Essais illimités · ↑ plus haut, ↓ plus bas</span></div>
+  </section>
+
+  <section class="card" id="modeAcc" hidden>
+    <div class="status" id="accStatus" role="status"></div>
+    <div id="accOut">
+      <div class="tabs" id="accTabs">
+        <button type="button" class="tab on" data-acc="login">Se connecter</button>
+        <button type="button" class="tab" data-acc="create">Créer un compte</button>
+      </div>
+      <form class="accform" id="accForm" autocomplete="on">
+        <input id="accPseudo" maxlength="16" placeholder="Pseudo (3 à 16 : lettres, chiffres, _ -)" autocomplete="username" autocapitalize="off" spellcheck="false" aria-label="Pseudo">
+        <input id="accPass" type="password" placeholder="Mot de passe (6 caractères minimum)" autocomplete="current-password" aria-label="Mot de passe">
+        <input id="accPass2" type="password" placeholder="Confirme le mot de passe" autocomplete="new-password" aria-label="Confirmation du mot de passe" hidden>
+        <button class="primary" id="accGo" type="submit">Se connecter</button>
+      </form>
+      <p class="shelp">Compte pensé pour un jeu entre amis : n'utilise pas un mot de passe que tu emploies ailleurs.</p>
+    </div>
+    <div id="accIn" hidden>
+      <p class="accwho">Connecté en tant que <b id="accName"></b></p>
+      <p class="shelp">Tes records sont liés à ce pseudo et retrouvés à chaque connexion.</p>
+      <button type="button" id="accLogout">Se déconnecter</button>
+    </div>
+  </section>
+
+  <section class="card" id="modeLb" hidden>
+    <div class="status" id="lbStatus" role="status"></div>
+    <div id="lbBoards"></div>
+    <p class="shelp">Chaque pseudo n'apparaît qu'une fois par classement, avec son meilleur score.</p>
+  </section>
+
+  <section class="card" id="modeDraft" hidden>
+    <div class="status" id="dStatus" role="status" aria-live="polite"></div>
+    <div id="dPlay">
+      <p class="dname" id="dName"></p>
+    </div>
+    <div class="opts">
+      <label>Pokémon <select id="dFilter">
+        <option value="all">Tous</option>
+        <option value="mono">Monotype</option>
+        <option value="legend">Légendaires</option>
+        <option value="mega">Méga-évolutions</option>
+      </select></label>
+      <label>Objectif <select id="dGoal">
+        <option value="high">Base stat la plus haute</option>
+        <option value="low">Base stat la plus faible</option>
+      </select></label>
+      <label id="dTypeWrap" hidden>Type <select id="dType"></select></label>
+    </div>
+    <p class="dtotal" id="dTotal"></p>
+    <div class="slots" id="dSlots"></div>
+    <p class="shelp" id="dHelp">Choisis la stat de ce Pokémon que tu gardes. Sa valeur est révélée une fois choisie : vise le total (BST) le plus haut.</p>
+    <div id="dResult" hidden></div>
+    <div class="actions"><button id="dAgain" type="button" class="primary" hidden>Rejouer</button></div>
+  </section>
+
+  <section class="card" id="modePoke" hidden>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <p class="stats-title" id="statsTitle">Statistiques de base</p>
+    <ul class="stats" id="stats"></ul>
+    <ol class="hints" id="hints"></ol>
+    <form class="row" id="form" autocomplete="off">
+      <input id="guess" list="names" placeholder="Nom du Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="submit" type="submit">Valider</button>
+    </form>
+    <datalist id="names"></datalist>
+    <div class="actions">
+      <button id="hintBtn" type="button">💡 Indice</button>
+      <button id="giveUp" type="button">Abandonner</button>
+      <button id="next" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="wrong">Erreurs : 0</span><span id="auto">Chaque erreur révèle un indice</span></div>
+  </section>
+
+  <footer>Données : <a href="https://www.coupcritique.fr/entity/pokemons" target="_blank" rel="noopener">Coup Critique</a>. Pokémon est une marque de Nintendo / Game Freak / The Pokémon Company.</footer>
+</main>
+
+<script>(async()=>{let src="";for(let i=1;i<=4;i++){const r=await fetch("app-"+i+".txt");src+=await r.text();}const s=document.createElement("script");s.textContent=src;document.body.appendChild(s);})();try{if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js");}catch(e){}</script>
+</body>
+</html>

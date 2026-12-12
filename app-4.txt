@@ -1,0 +1,314 @@
+;16P:0.5:8;26P:1.5:85;16B:3:215;16R:5.8:203;16G:5:305;16I:0.7:8.8;16P:0.5:9;16N:1.7:195;17N:0.3:1.5;27N:0.7:16;37N:1.6:36.6;17R:0.4:4.3;27R:0.7:25;37R:1.8:83;17B:0.4:7.5;27B:0.6:17.5;37B:1.8:44;17K:0.3:1.2;27K:0.6:14.8;37K:1.1:26;17N:0.4:6;27N:0.7:14.2;17G:0.4:4.4;27G:0.5:10.5;37B:1.5:45;17P:0.6:7;27W:1.7:180;17R:0.6:3.4;17Y:0.1:0.2;27Y:0.2:0.5;17N:0.5:9.2;27N:0.8:25;17B:0.2:0.3;17B:0.4:8;27B:0.7:14.5;17N:1:110;27N:2.5:920;17B:0.3:4;27B:1.8:82;17I:0.3:1.5;27I:0.9:18.5;17P:0.2:1.5;27P:1:11.5;17K:0.6:4.8;27K:1.2:22.2;17I:0.5:6.8;27I:2.1:135;17P:0.3:3.2;27G:0.7:8.2;37G:1.2:21.4;17Y:0.1:0.3;17W:1.5:76;17K:2:82.8;17S:0.5:12;27S:2:108;17Y:0.5:70;27Y:1.3:250;17K:0.3:1.2;17S:1.9:120.5;27S:2.3:100.5;17R:0.3:40;17W:0.4:19.9;17R:2:212;17S:0.3:3.3;17Y:0.2:0.7;17I:0.9:19;17W:3:185;17G:3.9:210;17S:0.6:29.7;27S:1.2:47;37S:1.6:78.2;17Y:1.8:20.5;17I:1.2:18.6;17R:1.9:45.5;17B:1.3:21.2;17B:0.2:0.1;27B:0.1:999.9;37W:3.4:230;37P:4:120;17W:1.2:55.5;17R:2.4:333.6;17W:1.8:25;17K:3.8:100;17G:9.2:999.9;17W:0.3:0.1;17K:5.5:888;17K:2.4:230;17S:1:80.5;17K:0.7:22.2;17P:0.6:1.8;27P:3.6:150;17N:5.5:820;17W:1.8:13;17Y:1.5:44.5;17S:0.2:8;27S:2.5:800;18G:0.3:5;28G:0.7:14;38G:2.1:90;18W:0.3:4.5;28G:0.6:9;38W:1.4:33;18B:0.3:4;28B:0.7:11.5;38B:1.9:45.2;18N:0.3:2.5;28N:0.6:6;18B:0.2:1.8;28B:0.8:16;38K:2.2:75;18G:0.4:8;28S:0.4:19.5;38R:0.4:40.8;18N:0.6:8.9;28N:1.2:19.9;18G:0.4:2.2;28G:0.5:2.5;18W:0.6:6;28W:1.3:43;18G:0.3:8.5;28G:1:115.5;18Y:0.3:13.5;28Y:1:34;18K:0.3:12;28K:1.1:78;38K:2.8:310.5;18G:0.2:0.5;28G:0.3:1;28G:0.4:13;18N:2.2:7.6;28N:3.8:65.5;18K:0.8:18;18N:0.5:1;28N:1.3:30;18P:0.4:11;28P:1.6:40;18R:0.7:1;28R:3:120;18N:0.6:4;28P:1.6:39;18P:0.1:0.2;28P:0.2:0.4;18I:0.4:3.4;28G:0.6:4.8;38I:2.1:5.1;18K:0.4:5.5;28K:0.8:12.5;38K:1.5:61;38K:1.6:46;28S:0.8:28;28W:1:0.4;28W:0.8:117;38B:1.5:58.2;28N:1.6:66.6;18W:0.2:0.3;28W:0.3:0.5;18Y:3:62;18K:0.3:1;18W:0.3:3.8;28W:1.3:42;18S:2.5:520;18W:1.4:89;18W:0.9:28;18Y:0.3:3;18N:1.2:100;28N:3:650;18G:1.8:190;18B:2.3:150;18G:2.3:215;18B:2:175;18S:1.8:40;18B:0.5:2;28G:1.4:11;38B:3:50;18B:2.8:110;18R:2.9:210;18P:20:950;18N:0.6:12;28K:1.9:105;18G:1.8:70;18Y:1.2:145;18R:2.1:200;18W:2.2:800;18K:2:44.5;18W:1.1:7.7;28N:1.8:95.1;28N:1.8:89;38N:2.4:290;28B:3:110;28K:1.3:43;28K:2.5:60.5;18P:1.6:48;19G:0.4:4.1;29G:0.9:12.2;39G:1.5:31.2;19R:0.4:9.8;29R:1:30.7;39R:1.6:326.5;19W:0.5:6.1;29W:1.2:21.5;39W:1.8:61.9;19N:0.5:10.2;29N:1:120;19W:0.3:4;29G:1:16.5;19G:0.2:1;29K:1:17.5;19Y:0.3:2.5;29Y:0.4:6.5;39Y:0.9:41;19W:0.3:1.8;29W:0.3:2.8;19Y:0.3:10.9;29Y:0.5:14.9;19G:0.3:6.5;29G:0.6:11.9;39G:1.4:48.2;19G:0.6:2.4;19S:0.4:16;29S:0.6:105;39S:2.3:240;19R:0.6:10.5;29R:1.5:85;29P:1.6:62;19Y:0.3:0.4;29Y:1.2:113;19Y:0.4:3.6;29Y:1.4:38.6;19N:0.5:16;29N:1.1:61;19P:0.2:0.7;29P:0.7:27.2;19N:0.6:0.6;29N:1.2:6;19N:0.9:33;29N:1.9:58;19R:1.3:79;19G:0.3:3;29G:0.9:15;19N:0.2:1;29G:0.3:3.5;19P:0.2:1.5;29Y:1.9:90;19I:0.4:8.9;29I:0.7:59.1;39I:0.7:112.8;19W:1.2:1.8;29R:1.2:5.4;19W:1.5:42.9;19B:1.3:60.2;29B:1.3:60.2;19S:1:35;29S:1.8:120;19G:1.6:63;19S:2.5:310;19K:0.7:8;29K:1.5:45;19N:0.6:35;29W:2:15;19I:1.6:37;19W:1.2:45;29W:4.5:700;19S:2.5:90;19B:12:220;19R:0.3:8;39K:1.2:56;29N:1.8:223;29Y:3.2:160;29Y:3.6:39.2;39K:2:120;19N:2.2:320;19I:1.2:8;19N:1.2:21;19P:1.4:4;19Y:3.2:92;19S:2.3:60;19S:0.9:240;19R:0.6:11;19S:1.8:380.7;19K:1.3:111;19O:1.2:36;19G:1.6:303;19S:0.5:17;29S:0.8:30;39W:2.1:210;19N:0.3:5;29Y:1.2:30;19K:1.5:74.2;19W:1.9:152.2;19K:2.7:699.7;19R:0.4:4.9;19K:2:380;19W:1.4:35;19R:2.5:303;19P:3.5:240;19B:3.5:280;19G:1.5:125;29R:0.4:4.4;19G:0.1:1.1;29G:0.2:2.2;19P:1.8:92;19P:1:12.2;19I:1.4:30.1;19G:1.2:39.8;29S:2:60;39G:1.8:93;19R:3.5:590;19Y:5.2:480;19S:1.5:162.5;19B:1.6:156;19B:0.2:6.5;19P:0.3:0.3";
+const PDL = PDL_RAW.split(";").map(r => { const a = r.split(":"); return {stage:+a[0][0], gen:+a[0][1], col:a[0].slice(2), h:+a[1], w:+a[2]}; });
+const PDL_COL = {R:["Rouge","Red","#e03131"],B:["Bleu","Blue","#1c7ed6"],Y:["Jaune","Yellow","#fcc419"],G:["Vert","Green","#2f9e44"],K:["Noir","Black","#212529"],W:["Blanc","White","#f8f9fa"],P:["Violet","Purple","#9c36b5"],N:["Marron","Brown","#8d5524"],O:["Orange","Orange","#f76707"],I:["Rose","Pink","#f783ac"],S:["Gris","Gray","#868e96"]};
+const PDLPOOL = DEXSP.filter(d => d.n <= 1025 && PDL[d.n-1]).map(d => ({n:d.n, name:d.name, t:DEX_TYPES[d.n-1] || [], ...PDL[d.n-1]}));
+let pp = null, pTries = 0, pDone = false, pLast = -1, pSeen = new Set();
+$("pNames").innerHTML = PDLPOOL.slice().sort((a,b) => a.name.localeCompare(b.name, LANG === "en" ? "en" : "fr", {sensitivity:"base"})).map(p => '<option value="'+p.name.replace(/"/g,"&quot;")+'">').join("");
+function renderPdlScores(){}
+function newPdlRound(){
+  let i; do{ i = Math.floor(Math.random()*PDLPOOL.length); }while(i === pLast && PDLPOOL.length > 1);
+  pLast = i; pp = PDLPOOL[i]; pTries = 0; pDone = false; pSeen = new Set();
+  $("pList").innerHTML = ""; $("pTries").textContent = "Essais : 0";
+  $("pGuess").value = ""; $("pGuess").disabled = false; $("pSubmit").disabled = false;
+  $("pGiveUp").hidden = false; $("pNext").hidden = true;
+  const st = $("pStatus"); st.textContent = ""; st.className = "status";
+  renderPdlScores(); $("pGuess").focus();
+}
+const pNum = x => LANG === "en" ? String(x) : String(x).replace(".", ",");
+function pdlCard(g, n, answer){
+  const t = pp, short = s => !s ? "—" : s.length > 4 ? s.slice(0,4) : s;
+  const num = (lab, a, b, txt, extra) => { const c = a > b ? "hi" : a < b ? "lo" : "eq"; return '<div class="ec '+c+(extra||"")+'"><span>'+lab+'</span><b>'+txt+'</b><i>'+(c === "hi" ? "↓" : c === "lo" ? "↑" : "✓")+'</i></div>'; };
+  const typ = (lab, a, b) => '<div class="ec '+(a === b ? "eq" : "no")+'" title="'+(a || "")+'"><span>'+lab+'</span><b>'+short(a)+'</b><i>'+(a === b ? "✓" : "✗")+'</i></div>';
+  const gc = g.col.split(""), tc = t.col.split("");
+  const common = gc.filter(c => tc.includes(c)).length;
+  const ccls = common === gc.length && gc.length === tc.length ? "eq" : common ? "part" : "no";
+  const dots = gc.map(c => '<u style="background:'+PDL_COL[c][2]+'" title="'+PDL_COL[c][LANG === "en" ? 1 : 0]+'"></u>').join("");
+  let h = typ("T1", g.t[0], t.t[0]) + typ("T2", g.t[1], t.t[1]);
+  h += num("Stade", g.stage, t.stage, g.stage) + num("Gén.", g.gen, t.gen, g.gen);
+  h += '<div class="ec '+ccls+'" title="'+gc.map(c => PDL_COL[c][LANG === "en" ? 1 : 0]).join(", ")+'"><span>Coul.</span><b class="dots">'+dots+'</b><i>'+(ccls === "eq" ? "✓" : ccls === "part" ? "~" : "✗")+'</i></div>';
+  h += num("Taille", g.h, t.h, pNum(g.h) + " m") + num("Poids", g.w, t.w, pNum(g.w) + " kg");
+  return '<div class="eg'+(answer ? " answer" : "")+'"><h4>'+g.name+'<small>'+(answer ? "Réponse" : "Essai " + n)+'</small></h4><div class="ecells" style="grid-template-columns:repeat(7,minmax(0,1fr))">'+h+'</div></div>';
+}
+function endPdl(msg, cls){
+  pDone = true; $("pGuess").disabled = true; $("pSubmit").disabled = true; $("pGiveUp").hidden = true; $("pNext").hidden = false;
+  const st = $("pStatus"); st.textContent = msg; st.className = "status " + cls; renderPdlScores(); $("pNext").focus();
+}
+$("pForm").addEventListener("submit", e => {
+  e.preventDefault(); if(pDone) return;
+  const v = norm($("pGuess").value.trim()); if(!v) return;
+  const g = PDLPOOL.find(p => norm(p.name) === v), st = $("pStatus");
+  if(!g){ st.textContent = "Nom inconnu, réessaie."; st.className = "status bad"; return; }
+  if(pSeen.has(g.n)){ st.textContent = "Déjà proposé."; st.className = "status bad"; return; }
+  pSeen.add(g.n); pTries++; $("pTries").textContent = "Essais : " + pTries;
+  $("pList").insertAdjacentHTML("afterbegin", pdlCard(g, pTries, false));
+  $("pGuess").value = "";
+  if(g.n === pp.n){
+    endPdl("Bravo ! C'était " + pp.name + " (" + pTries + " essai" + (pTries > 1 ? "s" : "") + ").", "good");
+  } else { st.textContent = ""; st.className = "status"; $("pGuess").focus(); }
+});
+$("pGiveUp").addEventListener("click", () => {
+  if(pDone) return;
+  $("pList").insertAdjacentHTML("afterbegin", pdlCard(pp, 0, true));
+  endPdl("C'était " + pp.name + ".", "bad");
+});
+$("pNext").addEventListener("click", newPdlRound);
+
+// ===== Mode « Ordre de grandeur » =====
+const oL = (fr, en) => LANG === "en" ? en : fr;
+const ORD_VARS = [["hp","PV","HP",0],["atk","Attaque","Attack",1],["def","Défense","Defense",2],["spa","Attaque Spéciale","Special Attack",3],["spd","Défense Spéciale","Special Defense",4],["spe","Vitesse","Speed",5],["bst","Total des stats","Base stat total",-1],["dex","Numéro du dex","Dex number",-2]];
+const ORD_STAT_POOL = DATA.filter(p => STATS[p[0]]).map(p => ({name: LANG === "en" ? enName(p) : p[2], types: p[3].map(tType), st: STATS[p[0]]}));
+const ORD_DEX_POOL = DEXSP.filter(d => d.n <= 1025).map(d => ({name: d.name, types: DEX_TYPES[d.n-1] || [], n: d.n}));
+const oStreaks = {};
+let oVar = 6, oPair = null, oDone = false, oSel = null;
+const oPool = () => ORD_VARS[oVar][3] === -2 ? ORD_DEX_POOL : ORD_STAT_POOL;
+const oVal = (p, k) => k >= 0 ? p.st[k] : k === -1 ? p.st.reduce((a,b) => a + b, 0) : p.n;
+const oKey = () => "encord_" + ORD_VARS[oVar][0];
+$("oVar").innerHTML = ORD_VARS.map((v,i) => '<option value="'+i+'">'+oL(v[1], v[2])+'</option>').join(""); $("oVar").value = String(oVar);
+function renderOrdScores(){ $("oStreak").textContent = oStreaks[oKey()] || 0; $("oBest").textContent = (store.encBests || {})[oKey()] || 0; }
+let oTimer = null, oBusy = false;
+function oFill(id, p, val){
+  const el = $(id); el.disabled = false; el.className = "ocard";
+  el.querySelector(".on").textContent = p.name; el.querySelector(".ot").textContent = p.types.join(" / ");
+  el.querySelector(".ov").textContent = val === undefined ? "???" : val;
+}
+function oShow(p, k){ const v = oVal(p, k); return k === -2 ? xFmt(v) : v; }
+function newOrdRound(carry){
+  clearTimeout(oTimer); oBusy = false;
+  const pool = oPool(), k = ORD_VARS[oVar][3]; let a, b;
+  if(carry === true && oPair){
+    a = oPair[1];
+    do{ b = pool[Math.floor(Math.random()*pool.length)]; }while(b === a || oVal(a,k) === oVal(b,k));
+  } else {
+    do{ a = pool[Math.floor(Math.random()*pool.length)]; b = pool[Math.floor(Math.random()*pool.length)]; }while(a === b || oVal(a,k) === oVal(b,k));
+  }
+  oPair = [a, b]; oDone = false; oSel = null;
+  const label = oL(ORD_VARS[oVar][1], ORD_VARS[oVar][2]).toLowerCase();
+  $("oQ").textContent = k === -2 ? oL("Lequel a le numéro de Pokédex le plus élevé ?", "Which one has the higher Pokédex number?") : k === -1 ? oL("Lequel a le total de stats le plus élevé ?", "Which one has the higher base stat total?") : oL("Lequel a la stat « " + label + " » la plus élevée ?", "Which one has the higher “" + oL(ORD_VARS[oVar][1], ORD_VARS[oVar][2]) + "” stat?");
+  oFill("oA", a, carry === true ? oShow(a, k) : undefined);
+  oFill("oB", b);
+  if(carry === true){
+    $("oA").classList.add("nt"); $("oB").classList.add("nt", "in");
+    requestAnimationFrame(() => requestAnimationFrame(() => { $("oA").classList.remove("nt"); $("oB").classList.remove("nt"); }));
+  }
+  if(carry !== true) $("oA").disabled = false;
+  $("oNext").hidden = true; const st = $("oStatus"); st.textContent = ""; st.className = "status";
+  renderOrdScores();
+}
+function ordAnswer(i){
+  if(oDone || oBusy) return; oDone = true;
+  const k = ORD_VARS[oVar][3], va = oVal(oPair[0],k), vb = oVal(oPair[1],k), win = va > vb ? 0 : 1, ok = i === win;
+  [["oA",0],["oB",1]].forEach(([id,j]) => { const el = $(id); el.disabled = true; el.classList.add(j === win ? "win" : "lose"); if(j === i) el.classList.add("picked"); el.querySelector(".ov").textContent = oShow(oPair[j], k); });
+  const key = oKey(), st = $("oStatus");
+  if(ok){
+    oStreaks[key] = (oStreaks[key] || 0) + 1; store.encBests = store.encBests || {};
+    if(oStreaks[key] > (store.encBests[key] || 0)){ store.encBests[key] = oStreaks[key]; }
+    save(); st.textContent = oL("Bravo !", "Well done!"); st.className = "status good";
+  } else { oStreaks[key] = 0; st.textContent = oL("Raté… la bonne réponse est en vert.", "Missed… the right answer is in green."); st.className = "status bad"; }
+  renderOrdScores();
+  oBusy = true;
+  oTimer = setTimeout(() => {
+    if(!ok){ newOrdRound(); $("oA").classList.add("fade"); $("oB").classList.add("fade"); return; }
+    $("oB").classList.add("slide"); $("oA").classList.add("out");
+    oTimer = setTimeout(() => { newOrdRound(true); }, 480);
+  }, 1300);
+}
+$("oA").addEventListener("click", () => ordAnswer(0));
+$("oB").addEventListener("click", () => ordAnswer(1));
+$("oNext").addEventListener("click", () => newOrdRound());
+$("oVar").addEventListener("change", () => { oVar = +$("oVar").value; newOrdRound(); });
+
+// ===== Comptes et classements partagés =====
+const FILTERS = [["all","Tous"],["mono","Monotype"],["legend","Légendaires"],["mega","Méga-évolutions"]];
+const BOARD_GROUPS = [
+  {title:"Trouve le Pokémon", boards:[["poke","Plus longue série",1],["perfect","Plus longue série parfaite",1]]},
+  {title:"Trouve la stat", boards:[["stat","Plus longue série",1]]},
+  {title:"Ordre de grandeur", boards:[["encord_hp","PV",1],["encord_atk","Attaque",1],["encord_def","Défense",1],["encord_spa","Attaque Spéciale",1],["encord_spd","Défense Spéciale",1],["encord_spe","Vitesse",1],["encord_bst","Total des stats",1],["encord_dex","Numéro du dex",1]]},
+  {title:"Numéro du dex", boards:[["dex","Numéro → Pokémon",1],["dexrev","Pokémon → numéro",1]]},
+  {title:"Choisis la stat · BST le plus haut", boards:FILTERS.map(([k,l]) => [k, l, 1])},
+  {title:"Choisis la stat · BST le plus faible", boards:FILTERS.map(([k,l]) => [k+"-low", l, -1])}
+];
+function myScores(){
+  const o = {};
+  if(store.best) o.poke = store.best;
+  if(store.bestPerfect) o.perfect = store.bestPerfect;
+  if(store.statBest) o.stat = store.statBest;
+  if(store.dexBest) o.dex = store.dexBest;
+  if(store.dexRevBest) o.dexrev = store.dexRevBest;
+  Object.entries(store.encBests || {}).forEach(([k,v]) => { if(v) o[k] = v; });
+  Object.entries(store.draftBests || {}).forEach(([k,v]) => { if(v != null) o[k] = v; });
+  return o;
+}
+function mergeIntoLocal(cloud){
+  const better = (k,a,b) => a == null ? b : b == null ? a : (k.endsWith("-low") ? Math.min(a,b) : Math.max(a,b));
+  const m = myScores();
+  Object.keys(cloud || {}).forEach(k => { if(typeof cloud[k] === "number") m[k] = better(k, m[k], cloud[k]); });
+  store.best = m.poke || 0; store.bestPerfect = m.perfect || 0; store.statBest = m.stat || 0; store.dexBest = m.dex || 0; store.dexRevBest = m.dexrev || 0;
+  store.draftBests = {}; store.encBests = {};
+  Object.keys(m).forEach(k => { if(k.startsWith("enc")) store.encBests[k] = m[k]; else if(!["poke","perfect","stat","dex","dexrev"].includes(k)) store.draftBests[k] = m[k]; });
+}
+const LB = {db:null, ready:null, rows:[], unsub:null, busy:false, again:false, last:null, canWrite:false};
+const ACC = {id:null, name:null, h:null};
+try{ const ss = JSON.parse(localStorage.getItem("pokedevine-acc") || "null"); if(ss && ss.id){ ACC.id = ss.id; ACC.name = ss.name; ACC.h = ss.h; } }catch(e){}
+function accSave(){ try{ if(ACC.id) localStorage.setItem("pokedevine-acc", JSON.stringify(ACC)); else localStorage.removeItem("pokedevine-acc"); }catch(e){} }
+function lbInit(){
+  if(LB.ready) return LB.ready;
+  LB.ready = (async () => {
+    try{
+      if(!window.claude || !claude.use) return;
+      const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+      if(!db) return;
+      LB.db = db; LB.canWrite = user ? (await user.can("data.write")) !== false : true;
+    }catch(e){}
+  })();
+  return LB.ready;
+}
+async function lbPush(){
+  await lbInit();
+  if(!LB.db || !LB.canWrite || !ACC.id) return;
+  if(LB.busy){ LB.again = true; return; }
+  const sc = myScores(); if(!Object.keys(sc).length) return;
+  const payload = ACC.id + JSON.stringify(sc);
+  if(payload === LB.last) return;
+  LB.busy = true;
+  try{ await LB.db.doc("players/" + ACC.id).update({s: sc}); LB.last = payload; }catch(e){}
+  LB.busy = false;
+  if(LB.again){ LB.again = false; lbPush(); }
+}
+let lbTimer = null;
+const lbPushSoon = () => { clearTimeout(lbTimer); lbTimer = setTimeout(lbPush, 700); };
+function lbRender(){
+  const root = $("lbBoards"); root.innerHTML = "";
+  BOARD_GROUPS.forEach((g, gi) => {
+    const d = document.createElement("details"); d.className = "lb-group"; d.open = gi === 0;
+    const sm = document.createElement("summary"); sm.textContent = g.title; d.appendChild(sm);
+    g.boards.forEach(([key, label, dir]) => {
+      const box = document.createElement("div"); box.className = "lb-board";
+      const h = document.createElement("h4"); h.textContent = label; box.appendChild(h);
+      const rows = LB.rows.filter(r => typeof r.s[key] === "number")
+        .sort((a,b) => dir*(b.s[key]-a.s[key]) || String(a.name).localeCompare(String(b.name))).slice(0,5);
+      if(!rows.length){ const p = document.createElement("div"); p.className = "none"; p.textContent = "Personne pour l'instant."; box.appendChild(p); }
+      else {
+        const ol = document.createElement("ol");
+        rows.forEach((r,i) => {
+          const li = document.createElement("li"); if(r.id === ACC.id) li.className = "me";
+          const a = document.createElement("span"); a.textContent = ["🥇","🥈","🥉"][i] || (i+1);
+          const n = document.createElement("span"); n.className = "nm"; n.textContent = String(r.name || r.id).slice(0,16);
+          const b = document.createElement("b"); b.textContent = r.s[key];
+          li.append(a, n, b); ol.appendChild(li);
+        });
+        box.appendChild(ol);
+      }
+      d.appendChild(box);
+    });
+    root.appendChild(d);
+  });
+}
+async function lbOpen(){
+  lbRender();
+  const st = $("lbStatus"); st.className = "status"; st.textContent = "Chargement…";
+  await lbInit();
+  if(!LB.db){ st.className = "status bad"; st.textContent = "Classement indisponible ici : ouvre le jeu depuis son lien partagé."; return; }
+  const hint = () => !ACC.id ? "Connecte-toi (menu › Connexion) pour apparaître au classement." : (LB.canWrite ? "" : "Tu peux voir les classements, mais pas y publier ton score.");
+  st.textContent = hint();
+  if(ACC.id) lbPush();
+  if(LB.unsub) return;
+  const timer = setTimeout(() => { if(!LB.rows.length) st.textContent = "Classement injoignable pour l'instant."; }, 10000);
+  LB.unsub = LB.db.collection("players").onSnapshot(snap => {
+    clearTimeout(timer);
+    LB.rows = snap.docs.filter(x => x.exists).map(x => { const v = x.data() || {}; return {id:x.id, name:v.name, s:(v.s && typeof v.s === "object") ? v.s : {}}; });
+    if(!$("modeLb").hidden) lbRender();
+  }, e => { clearTimeout(timer); LB.unsub = null; st.className = "status bad"; st.textContent = "Classement indisponible."; });
+}
+// --- Compte : pseudo unique + mot de passe (haché dans le navigateur, PBKDF2)
+const b64 = u => btoa(String.fromCharCode(...u));
+const unb64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function derive(pw, saltB64){
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({name:"PBKDF2", hash:"SHA-256", salt:unb64(saltB64), iterations:100000}, k, 256);
+  return b64(new Uint8Array(bits));
+}
+let accMode = "login";
+function accStatus(msg, cls){ const st = $("accStatus"); st.textContent = msg; st.className = "status " + (cls || ""); }
+function accRefresh(){
+  const on = !!ACC.id;
+  $("accOut").hidden = on; $("accIn").hidden = !on; $("accName").textContent = ACC.name || "";
+  $("accBtnTxt").textContent = on ? "👤 " + ACC.name : "👤 Connexion";
+}
+function accSetTab(m){
+  accMode = m;
+  document.querySelectorAll("#accTabs .tab").forEach(b => b.classList.toggle("on", b.dataset.acc === m));
+  $("accPass2").hidden = m !== "create";
+  $("accGo").textContent = m === "create" ? "Créer mon compte" : "Se connecter";
+  $("accPass").autocomplete = m === "create" ? "new-password" : "current-password";
+  accStatus("");
+}
+$("accTabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if(b) accSetTab(b.dataset.acc); });
+$("accForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const go = $("accGo"); if(go.disabled) return;
+  const pseudo = $("accPseudo").value.trim(), pw = $("accPass").value, id = pseudo.toLowerCase();
+  if(!/^[A-Za-z0-9_-]{3,16}$/.test(pseudo)) return accStatus("Pseudo : 3 à 16 caractères (lettres, chiffres, _ ou -).", "bad");
+  if(pw.length < 6) return accStatus("Mot de passe : 6 caractères minimum.", "bad");
+  if(accMode === "create" && pw !== $("accPass2").value) return accStatus("Les deux mots de passe sont différents.", "bad");
+  if(!window.crypto || !crypto.subtle) return accStatus("Ce navigateur ne permet pas de créer un compte.", "bad");
+  go.disabled = true; accStatus("Un instant…");
+  try{
+    await lbInit();
+    if(!LB.db) return accStatus("Comptes indisponibles ici : ouvre le jeu depuis son lien partagé.", "bad");
+    const ref = LB.db.doc("players/" + id);
+    let cloud = {}, name = pseudo;
+    if(accMode === "create"){
+      if(!LB.canWrite) return accStatus("Tu n'as pas le droit de créer un compte sur cette page.", "bad");
+      const lease = await ref.acquire({holder: b64(crypto.getRandomValues(new Uint8Array(9))), ttlMs: 10000});
+      if(!lease.acquired) return accStatus("Ce pseudo est en cours de création, réessaie dans un instant.", "bad");
+      const cur = await ref.get();
+      if(cur.exists && cur.data() && cur.data().h) return accStatus("Ce pseudo est déjà pris.", "bad");
+      const salt = b64(crypto.getRandomValues(new Uint8Array(16))), h = await derive(pw, salt);
+      await ref.set({name: pseudo, salt, h, s: myScores(), t: Date.now()});
+      ACC.id = id; ACC.name = pseudo; ACC.h = h;
+    } else {
+      const cur = await ref.get(), d = cur.exists ? cur.data() : null;
+      if(!d || !d.h || !d.salt) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
+      const h = await derive(pw, d.salt);
+      if(h !== d.h) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
+      ACC.id = id; ACC.name = d.name || pseudo; ACC.h = h; cloud = d.s || {};
+    }
+    mergeIntoLocal(cloud); accSave(); try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(_){}
+    LB.last = null; lbPush(); accRefresh();
+    $("accPass").value = $("accPass2").value = "";
+    accStatus(accMode === "create" ? "Compte créé, tu es connecté." : "Connecté. Tes records sont récupérés.", "good");
+  }catch(err){
+    accStatus("Une erreur est survenue, réessaie.", "bad");
+  }finally{ go.disabled = false; }
+});
+$("accLogout").addEventListener("click", () => {
+  ACC.id = ACC.name = ACC.h = null; accSave();
+  store.best = 0; store.bestPerfect = 0; store.statBest = 0; store.dexBest = 0; store.dexRevBest = 0; store.draftBests = {}; store.encBests = {};
+  try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(e){}
+  LB.last = null; streak = 0; perfect = 0; sStreak = 0; xStreakF = 0; xStreakR = 0; renderScores(); renderStatScores(); renderDexScores();
+  accRefresh(); accStatus("Déconnecté.", "good");
+});
+
+// ===== Menu =====
+function setMode(m){
+  const stat = m === "stat", poke = m === "poke", draft = m === "draft", lb = m === "lb", acc = m === "acc", dex = m === "dex", enc = m === "enc", pdl = m === "pdl", ord = m === "ord", game = stat || poke || draft || lb || acc || dex || enc || pdl || ord;
+  $("home").hidden = game; $("accMini").hidden = game;
+  if(["poke","draft","stat","dex","enc","pdl","ord","lb"].includes(m)) document.body.dataset.m = m; else delete document.body.dataset.m;
+  $("top").hidden = !game; $("backNav").hidden = !game;
+  $("modePoke").hidden = !poke; $("modeStat").hidden = !stat; $("modeDraft").hidden = !draft; $("modeLb").hidden = !lb; $("modeAcc").hidden = !acc; $("modeDex").hidden = !dex; $("scoresDex").hidden = !dex; $("modeEnc").hidden = !enc; $("modePdl").hidden = !pdl; $("modeOrd").hidden = !ord;
+  $("scoresPoke").hidden = !poke; $("scoresStat").hidden = !stat; $("scoresDraft").hidden = !draft;
+  $("title").innerHTML = stat ? "Trouve les stats" : draft ? "Choisis les stats" : lb ? "Classements" : dex ? "Numéro du dex" : enc ? "Stats encadrées" : ord ? "Ordre de grandeur" : pdl ? "Pokédle" : acc ? "Mon compte" : "Quel est ce Pok\u00e9mon&nbsp;?";
+  if(stat && !sp) newStatRound();
+  if(draft) newDraft();
+  if(dex && !xp) newDexRound();
+  if(enc && !ep) newEncRound();
+  if(pdl && !pp) newPdlRound();
+  if(ord && !oPair) newOrdRound();
+  if(lb) lbOpen();
+  if(acc){ accRefresh(); accStatus(""); }
+  renderScores(); renderStatScores(); renderDexScores();
+}
+document.addEventListener("click", e => { if(!e.target.closest("#home,#accMini")) return; const b = e.target.closest("[data-mode]"); if(b) setMode(b.dataset.mode); });
+$("backBtn").addEventListener("click", () => setMode("home"));
+accRefresh();
+setMode("home");
