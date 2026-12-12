@@ -1,4 +1,133 @@
-(0,4) : t;
+0112,"voltorb-hisui":10231,"mr-mime-galar":10168,"tauros-paldea-aqua":10252,"tauros-paldea-blaze":10251,"tauros-paldea-combat":10250,"eevee-partner":10159,"wooper-paldea":10253,"qwilfish-hisui":10234,"sneasel-hisui":10235,"corsola-galar":10173,"zigzagoon-galar":10174,"linoone-galar":10175,"castform-rainy":10014,"castform-snowy":10015,"castform-sunny":10013,"kyogre-primal":10077,"groudon-primal":10078,"deoxys-attack":10001,"deoxys-defense":10002,"deoxys-speed":10003,"wormadam-plant":413,"wormadam-sandy":10004,"wormadam-trash":10005,"rotom-fan":10011,"rotom-frost":10010,"rotom-heat":10008,"rotom-mow":10012,"rotom-wash":10009,"dialga-origin":10245,"palkia-origin":10246,"giratina-origin":10007,"shaymin-sky":10006,"darumaka-galar":10176,"darmanitan-galar-zen":10178,"darmanitan-zen":10017,"yamask-galar":10179,"zorua-hisui":10238,"tornadus-therian":10019,"thundurus-therian":10020,"landorus-therian":10021,"kyurem-black":10022,"kyurem-white":10023,"meloetta-pirouette":10018,"greninja-ash":10117,"floette-eternal":10061,"aegislash-blade":10026,"sliggoo-hisui":10241,"pumpkaboo-large":10028,"pumpkaboo-small":10027,"pumpkaboo-super":10029,"gourgeist-large":10031,"gourgeist-small":10030,"gourgeist-super":10032,"zygarde-10":10181,"zygarde-complete":10120,"hoopa-unbound":10086,"oricorio-pau":10124,"oricorio-pompom":10123,"oricorio-sensu":10125,"lycanroc-dusk":10152,"lycanroc-midnight":10126,"wishiwashi-school":10127,"minior-core":10136,"necrozma-dawn-wings":10156,"necrozma-dusk-mane":10155,"necrozma-ultra":10157,"eiscue-noice":10185,"indeedee-female":10186,"zacian-crowned":10188,"zamazenta-crowned":10189,"eternatus-eternamax":10190,"urshifu-rapid":10191,"calyrex-ice":10193,"calyrex-shadow":10194,"ursaluna-bloodmoon":10272,"basculegion-female":10248,"enamorus-therian":10249,"oinkologne-female":10254,"palafin-hero":10256,"gimmighoul-roaming":10263,"ogerpon-cornerstone":10275,"ogerpon-hearthflame":10274,"ogerpon-wellspring":10273,"terapagos-stellar":10277,"terapagos-terastal":10276,"pikachu-partner":10158};
+function pokeImg(k){const id=typeof k==="number"?k:IMG_MAP[k];return id?IMG_BASE+id+".png":"";}
+const FORMS_RAW = [
+["rattata-alola", 19, "% d'Alola", "Alolan %", "Dark/Normal", [30, 56, 35, 25, 35, 72]],
+["pikachu-partner", 25, "% Partenaire", "Partner %", "Electric", [45, 80, 50, 75, 60, 120]],
+["sandshrew-alola", 27, "% d'Alola", "Alolan %", "Ice/Steel", [50, 75, 90, 10, 35, 40]],
+["vulpix-alola", 37, "% d'Alola", "Alolan %", "Ice", [38, 41, 40, 50, 65, 65]],
+["diglett-alola", 50, "% d'Alola", "Alolan %", "Ground/Steel", [10, 55, 30, 35, 45, 90]],
+["meowth-alola", 52, "% d'Alola", "Alolan %", "Dark", [40, 35, 35, 50, 40, 90]],
+["meowth-galar", 52, "% de Galar", "Galarian %", "Steel", [50, 65, 55, 40, 40, 40]],
+["growlithe-hisui", 58, "% de Hisui", "Hisuian %", "Fire/Rock", [60, 75, 45, 65, 50, 55]],
+["geodude-alola", 74, "% d'Alola", "Alolan %", "Rock/Electric", [40, 80, 100, 30, 30, 20]],
+["graveler-alola", 75, "% d'Alola", "Alolan %", "Rock/Electric", [55, 95, 115, 45, 45, 35]],
+["ponyta-galar", 77, "% de Galar", "Galarian %", "Psychic", [50, 85, 55, 65, 65, 90]],
+["slowpoke-galar", 79, "% de Galar", "Galarian %", "Psychic", [90, 65, 65, 40, 40, 15]],
+["farfetchd-galar", 83, "% de Galar", "Galarian %", "Fighting", [52, 95, 55, 58, 62, 55]],
+["grimer-alola", 88, "% d'Alola", "Alolan %", "Poison/Dark", [80, 80, 50, 40, 50, 25]],
+["voltorb-hisui", 100, "% de Hisui", "Hisuian %", "Electric/Grass", [40, 30, 50, 55, 55, 100]],
+["mr-mime-galar", 122, "% de Galar", "Galarian %", "Ice/Psychic", [50, 65, 65, 90, 90, 100]],
+["tauros-paldea-aqua", 128, "% de Paldea (Race Aqua)", "Paldean % (Aqua Breed)", "Fighting/Water", [75, 110, 105, 30, 70, 100]],
+["tauros-paldea-blaze", 128, "% de Paldea (Race Flamme)", "Paldean % (Blaze Breed)", "Fighting/Fire", [75, 110, 105, 30, 70, 100]],
+["tauros-paldea-combat", 128, "% de Paldea (Race Combat)", "Paldean % (Combat Breed)", "Fighting", [75, 110, 105, 30, 70, 100]],
+["eevee-partner", 133, "% Partenaire", "Partner %", "Normal", [65, 75, 70, 65, 85, 75]],
+["wooper-paldea", 194, "% de Paldea", "Paldean %", "Poison/Ground", [55, 45, 45, 25, 25, 15]],
+["qwilfish-hisui", 211, "% de Hisui", "Hisuian %", "Dark/Poison", [65, 95, 85, 55, 55, 85]],
+["sneasel-hisui", 215, "% de Hisui", "Hisuian %", "Fighting/Poison", [55, 95, 55, 35, 75, 115]],
+["corsola-galar", 222, "% de Galar", "Galarian %", "Ghost", [60, 55, 100, 65, 100, 30]],
+["zigzagoon-galar", 263, "% de Galar", "Galarian %", "Dark/Normal", [38, 30, 41, 30, 41, 60]],
+["linoone-galar", 264, "% de Galar", "Galarian %", "Dark/Normal", [78, 70, 61, 50, 61, 100]],
+["castform-rainy", 351, "% Forme Pluie", "Rainy %", "Water", [70, 70, 70, 70, 70, 70]],
+["castform-snowy", 351, "% Forme Neige", "Snowy %", "Ice", [70, 70, 70, 70, 70, 70]],
+["castform-sunny", 351, "% Forme Soleil", "Sunny %", "Fire", [70, 70, 70, 70, 70, 70]],
+["kyogre-primal", 382, "% Primo", "Primal %", "Water", [100, 150, 90, 180, 160, 90]],
+["groudon-primal", 383, "% Primo", "Primal %", "Ground/Fire", [100, 180, 160, 150, 90, 90]],
+["deoxys-attack", 386, "% Forme Attaque", "Attack Forme %", "Psychic", [50, 180, 20, 180, 20, 150]],
+["deoxys-defense", 386, "% Forme Défense", "Defense Forme %", "Psychic", [50, 70, 160, 70, 160, 90]],
+["deoxys-speed", 386, "% Forme Vitesse", "Speed Forme %", "Psychic", [50, 95, 90, 95, 90, 180]],
+["wormadam-plant", 413, "% Cape Plante", "Plant Cloak %", "Bug/Grass", [60, 59, 85, 79, 105, 36]],
+["wormadam-sandy", 413, "% Cape Sable", "Sandy Cloak %", "Bug/Ground", [60, 79, 105, 59, 85, 36]],
+["wormadam-trash", 413, "% Cape Déchet", "Trash Cloak %", "Bug/Steel", [60, 69, 95, 69, 95, 36]],
+["rotom-fan", 479, "% Hélice", "Fan %", "Electric/Flying", [50, 65, 107, 105, 107, 86]],
+["rotom-frost", 479, "% Froid", "Frost %", "Electric/Ice", [50, 65, 107, 105, 107, 86]],
+["rotom-heat", 479, "% Chaleur", "Heat %", "Electric/Fire", [50, 65, 107, 105, 107, 86]],
+["rotom-mow", 479, "% Tonte", "Mow %", "Electric/Grass", [50, 65, 107, 105, 107, 86]],
+["rotom-wash", 479, "% Lavage", "Wash %", "Electric/Water", [50, 65, 107, 105, 107, 86]],
+["dialga-origin", 483, "% Forme Originelle", "Origin Forme %", "Steel/Dragon", [100, 100, 120, 150, 120, 90]],
+["palkia-origin", 484, "% Forme Originelle", "Origin Forme %", "Water/Dragon", [90, 100, 100, 150, 120, 120]],
+["giratina-origin", 487, "% Forme Originelle", "Origin Forme %", "Ghost/Dragon", [150, 120, 100, 120, 100, 90]],
+["shaymin-sky", 492, "% Forme Céleste", "Sky Forme %", "Grass/Flying", [100, 103, 75, 120, 75, 127]],
+["darumaka-galar", 554, "% de Galar", "Galarian %", "Ice", [70, 90, 45, 15, 45, 50]],
+["darmanitan-galar-zen", 555, "% Mode Transe de Galar", "Galarian Zen Mode %", "Ice/Fire", [105, 160, 55, 30, 55, 135]],
+["darmanitan-zen", 555, "% Mode Transe", "Zen Mode %", "Fire/Psychic", [105, 30, 105, 140, 105, 55]],
+["yamask-galar", 562, "% de Galar", "Galarian %", "Ground/Ghost", [38, 55, 85, 30, 65, 30]],
+["zorua-hisui", 570, "% de Hisui", "Hisuian %", "Normal/Ghost", [35, 60, 40, 85, 40, 70]],
+["tornadus-therian", 641, "% Forme Totémique", "Therian Forme %", "Flying", [79, 100, 80, 110, 90, 121]],
+["thundurus-therian", 642, "% Forme Totémique", "Therian Forme %", "Electric/Flying", [79, 105, 70, 145, 80, 101]],
+["landorus-therian", 645, "% Forme Totémique", "Therian Forme %", "Ground/Flying", [89, 145, 90, 105, 80, 91]],
+["kyurem-black", 646, "% Noir", "Black %", "Dragon/Ice", [125, 170, 100, 120, 90, 95]],
+["kyurem-white", 646, "% Blanc", "White %", "Dragon/Ice", [125, 120, 90, 170, 100, 95]],
+["meloetta-pirouette", 648, "% Forme Danse", "Pirouette Forme %", "Normal/Fighting", [100, 128, 90, 77, 77, 128]],
+["greninja-ash", 658, "Amphinobi-Sacha", "Ash-Greninja", "Water/Dark", [72, 145, 67, 153, 71, 132]],
+["floette-eternal", 670, "% Fleur Éternelle", "Eternal Flower %", "Fairy", [74, 65, 67, 125, 128, 92]],
+["aegislash-blade", 681, "% Forme Lame", "Blade Forme %", "Steel/Ghost", [60, 140, 50, 140, 50, 60]],
+["sliggoo-hisui", 705, "% de Hisui", "Hisuian %", "Steel/Dragon", [58, 75, 83, 83, 113, 40]],
+["pumpkaboo-large", 710, "% Taille Grande", "Large Size %", "Ghost/Grass", [54, 66, 70, 44, 55, 46]],
+["pumpkaboo-small", 710, "% Taille Mini", "Small Size %", "Ghost/Grass", [44, 66, 70, 44, 55, 56]],
+["pumpkaboo-super", 710, "% Taille Ultra", "Super Size %", "Ghost/Grass", [59, 66, 70, 44, 55, 41]],
+["gourgeist-large", 711, "% Taille Grande", "Large Size %", "Ghost/Grass", [75, 95, 122, 58, 75, 69]],
+["gourgeist-small", 711, "% Taille Mini", "Small Size %", "Ghost/Grass", [55, 85, 122, 58, 75, 99]],
+["gourgeist-super", 711, "% Taille Ultra", "Super Size %", "Ghost/Grass", [85, 100, 122, 58, 75, 54]],
+["zygarde-10", 718, "% Forme 10%", "% 10% Forme", "Dragon/Ground", [54, 100, 71, 61, 85, 115]],
+["zygarde-complete", 718, "% Forme Parfaite", "Complete Forme %", "Dragon/Ground", [216, 100, 121, 91, 95, 85]],
+["hoopa-unbound", 720, "% Déchaîné", "% Unbound", "Psychic/Dark", [80, 160, 60, 170, 130, 80]],
+["oricorio-pau", 741, "% Style Hula", "Pa'u Style %", "Psychic/Flying", [75, 70, 70, 98, 70, 93]],
+["oricorio-pompom", 741, "% Style Pom-Pom", "Pom-Pom Style %", "Electric/Flying", [75, 70, 70, 98, 70, 93]],
+["oricorio-sensu", 741, "% Style Buyō", "Sensu Style %", "Ghost/Flying", [75, 70, 70, 98, 70, 93]],
+["lycanroc-dusk", 745, "% Forme Crépusculaire", "Dusk Form %", "Rock", [75, 117, 65, 55, 65, 110]],
+["lycanroc-midnight", 745, "% Forme Nocturne", "Midnight Form %", "Rock", [85, 115, 75, 55, 75, 82]],
+["wishiwashi-school", 746, "% Forme Banc", "School Form %", "Water", [45, 140, 130, 140, 135, 30]],
+["minior-core", 774, "% Forme Noyau", "Core Form %", "Rock/Flying", [60, 100, 60, 100, 60, 120]],
+["necrozma-dawn-wings", 800, "% Ailes de l'Aurore", "Dawn Wings %", "Psychic/Ghost", [97, 113, 109, 157, 127, 77]],
+["necrozma-dusk-mane", 800, "% Crinière du Couchant", "Dusk Mane %", "Psychic/Steel", [97, 157, 127, 113, 109, 77]],
+["necrozma-ultra", 800, "Ultra-% ", "Ultra %", "Psychic/Dragon", [97, 167, 97, 167, 97, 129]],
+["eiscue-noice", 875, "% Tête Dégel", "Noice Face %", "Ice", [75, 80, 70, 65, 50, 130]],
+["indeedee-female", 876, "% Femelle", "Female %", "Psychic/Normal", [70, 55, 65, 95, 105, 85]],
+["zacian-crowned", 888, "% Épée Suprême", "Crowned %", "Fairy/Steel", [92, 150, 115, 80, 115, 148]],
+["zamazenta-crowned", 889, "% Bouclier Suprême", "Crowned %", "Fighting/Steel", [92, 120, 140, 80, 140, 128]],
+["eternatus-eternamax", 890, "% Infinimax", "Eternamax %", "Poison/Dragon", [255, 115, 250, 125, 250, 130]],
+["urshifu-rapid", 892, "% Style Mille Poings", "Rapid Strike Style %", "Fighting/Water", [100, 130, 100, 63, 60, 97]],
+["calyrex-ice", 898, "Sylveroy Cavalier du Froid", "Ice Rider Calyrex", "Psychic/Ice", [100, 165, 150, 85, 130, 50]],
+["calyrex-shadow", 898, "Sylveroy Cavalier d'Effroi", "Shadow Rider Calyrex", "Psychic/Ghost", [100, 85, 80, 165, 100, 150]],
+["ursaluna-bloodmoon", 901, "% Lune Sanglante", "Bloodmoon %", "Ground/Normal", [113, 70, 120, 135, 65, 52]],
+["basculegion-female", 902, "% Femelle", "Female %", "Water/Ghost", [120, 92, 65, 100, 75, 78]],
+["enamorus-therian", 905, "% Forme Totémique", "Therian Forme %", "Fairy/Flying", [74, 115, 110, 135, 100, 46]],
+["oinkologne-female", 916, "% Femelle", "Female %", "Normal", [115, 90, 70, 59, 90, 65]],
+["palafin-hero", 964, "% Super Héros", "Hero %", "Water", [100, 160, 97, 106, 87, 100]],
+["gimmighoul-roaming", 999, "% Forme Marche", "Roaming Form %", "Ghost", [45, 30, 25, 75, 45, 80]],
+["ogerpon-cornerstone", 1017, "% Masque de la Pierre", "Cornerstone Mask %", "Grass/Rock", [80, 120, 84, 60, 96, 110]],
+["ogerpon-hearthflame", 1017, "% Masque du Fourneau", "Hearthflame Mask %", "Grass/Fire", [80, 120, 84, 60, 96, 110]],
+["ogerpon-wellspring", 1017, "% Masque du Puits", "Wellspring Mask %", "Grass/Water", [80, 120, 84, 60, 96, 110]],
+["terapagos-stellar", 1024, "% Forme Stellaire", "Stellar Form %", "Normal", [160, 105, 110, 130, 110, 85]],
+["terapagos-terastal", 1024, "% Forme Teracristal", "Terastal Form %", "Normal", [95, 95, 110, 105, 110, 85]]
+];
+const TYPE_FROM_EN = Object.fromEntries(Object.entries(TYPE_EN).map(([f,e]) => [e,f]));
+const STATS_FORMS = {};
+const FORMS_EXTRA = FORMS_RAW.map(([slug, n, fr, en, ts, st]) => {
+  const base = (DEXSP.find(d => d.n === n) || {name:""}).name;
+  STATS_FORMS[slug] = st;
+  return [slug, n, (LANG === "en" ? en : fr).replace("%", base).trim(), ts.split("/").map(t => tType(TYPE_FROM_EN[t] || t)), [], ""];
+});
+const ENCPOOL = DATA.filter(p => STATS[p[0]]).concat(ENCEXTRA);
+const ENCVARS = ["stat","classique","total"];
+let ep = null, eTries = 0, eDone = false, eLast = -1, eSeen = new Set();
+const eVar = () => $("eVar").value;
+const eKey = () => "enc" + eVar();
+$("eNames").innerHTML = ENCPOOL.slice().sort((a,b) => a[2].localeCompare(b[2],"fr",{sensitivity:"base"})).map(p => '<option value="'+p[2].replace(/"/g,"&quot;")+'">').join("");
+function renderEncScores(){}
+function newEncRound(){
+  let i; do{ i = Math.floor(Math.random()*ENCPOOL.length); }while(i === eLast && ENCPOOL.length > 1);
+  eLast = i; ep = ENCPOOL[i]; eTries = 0; eDone = false; eSeen = new Set();
+  $("eList").innerHTML = ""; $("eTries").textContent = "Essais : 0";
+  $("eGuess").value = ""; $("eGuess").disabled = false; $("eSubmit").disabled = false;
+  $("eGiveUp").hidden = false; $("eNext").hidden = true;
+  const st = $("eStatus"); st.textContent = ""; st.className = "status";
+  renderEncScores(); $("eGuess").focus();
+}
+function encCard(g, n, answer){
+  const gs = STATS[g[0]], ts = STATS[ep[0]], v = eVar();
+  const num = (lab, a, b, extra) => { const c = a > b ? "hi" : a < b ? "lo" : "eq"; return '<div class="ec '+c+(extra||"")+'"><span>'+lab+'</span><b>'+a+'</b><i>'+(c === "hi" ? "↓" : c === "lo" ? "↑" : "✓")+'</i></div>'; };
+  const short = t => t === "Aucun" ? "—" : t.length > 4 ? t.slice(0,4) : t;
   const typ = (lab, a, b) => '<div class="ec '+(a === b ? "eq" : "no")+'" title="'+a+'"><span>'+lab+'</span><b>'+short(a)+'</b><i>'+(a === b ? "✓" : "✗")+'</i></div>';
   let h = '', cols = 7;
   if(v !== "stat"){ h += typ("T1", g[3][0], ep[3][0]) + typ("T2", g[3][1] || "Aucun", ep[3][1] || "Aucun"); cols += 2; }
