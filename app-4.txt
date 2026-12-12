@@ -150,10 +150,50 @@ const LB = {db:null, ready:null, rows:[], unsub:null, busy:false, again:false, l
 const ACC = {id:null, name:null, h:null};
 try{ const ss = JSON.parse(localStorage.getItem("pokedevine-acc") || "null"); if(ss && ss.id){ ACC.id = ss.id; ACC.name = ss.name; ACC.h = ss.h; } }catch(e){}
 function accSave(){ try{ if(ACC.id) localStorage.setItem("pokedevine-acc", JSON.stringify(ACC)); else localStorage.removeItem("pokedevine-acc"); }catch(e){} }
+// --- Base de données de secours : Firestore (API REST), utilisée quand le jeu n'est pas sur claude.ai
+function fbAdapter(cfg){
+  const base = "https://firestore.googleapis.com/v1/projects/" + cfg.projectId + "/databases/(default)/documents/";
+  const key = "key=" + encodeURIComponent(cfg.apiKey);
+  const enc = v => typeof v === "string" ? {stringValue: v} : typeof v === "number" ? (Number.isInteger(v) ? {integerValue: String(v)} : {doubleValue: v}) : typeof v === "boolean" ? {booleanValue: v} : v && typeof v === "object" ? {mapValue: {fields: Object.fromEntries(Object.entries(v).map(([k, x]) => [k, enc(x)]))}} : {nullValue: null};
+  const dec = f => "stringValue" in f ? f.stringValue : "integerValue" in f ? Number(f.integerValue) : "doubleValue" in f ? f.doubleValue : "booleanValue" in f ? f.booleanValue : "mapValue" in f ? Object.fromEntries(Object.entries(f.mapValue.fields || {}).map(([k, x]) => [k, dec(x)])) : null;
+  const fields = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, enc(v)]));
+  const data = d => Object.fromEntries(Object.entries(d.fields || {}).map(([k, v]) => [k, dec(v)]));
+  const idOf = d => d.name.split("/").pop();
+  const fail = (r, code) => { const e = new Error("firestore " + r.status); e.code = code || r.status; throw e; };
+  return {
+    doc(path){
+      const url = base + path;
+      return {
+        async get(){ const r = await fetch(url + "?" + key); if(r.status === 404) return {exists:false, data:() => null}; if(!r.ok) fail(r); const d = await r.json(); return {exists:true, data:() => data(d)}; },
+        async set(o){ const r = await fetch(url + "?" + key + "&currentDocument.exists=false", {method:"PATCH", headers:{"Content-Type":"application/json"}, body: JSON.stringify({fields: fields(o)})}); if(r.status === 409 || r.status === 403) fail(r, "exists"); if(!r.ok) fail(r); },
+        async update(o){ const mask = Object.keys(o).map(k => "updateMask.fieldPaths=" + encodeURIComponent(k)).join("&"); const r = await fetch(url + "?" + key + "&currentDocument.exists=true&" + mask, {method:"PATCH", headers:{"Content-Type":"application/json"}, body: JSON.stringify({fields: fields(o)})}); if(!r.ok) fail(r); },
+        async acquire(){ return {acquired:true}; }
+      };
+    },
+    collection(name){
+      return {
+        onSnapshot(ok, bad){
+          let alive = true, timer = null;
+          const tick = async () => {
+            try{
+              const r = await fetch(base + name + "?pageSize=300&" + key); if(!r.ok) fail(r);
+              const j = await r.json(); if(!alive) return;
+              ok({docs: (j.documents || []).map(d => ({id: idOf(d), exists: true, data: () => data(d)}))});
+            }catch(e){ if(alive && bad) bad(e); }
+            if(alive) timer = setTimeout(tick, 20000);
+          };
+          tick();
+          return () => { alive = false; clearTimeout(timer); };
+        }
+      };
+    }
+  };
+}
 function lbInit(){
   if(LB.ready) return LB.ready;
   LB.ready = (async () => {
     try{
+      if(window.PD_FIREBASE){ LB.db = fbAdapter(window.PD_FIREBASE); LB.canWrite = true; return; }
       if(!window.claude || !claude.use) return;
       const [db, user] = await Promise.all([claude.use("db"), claude.use("user")]);
       if(!db) return;
@@ -278,7 +318,7 @@ $("accForm").addEventListener("submit", async e => {
     $("accPass").value = $("accPass2").value = "";
     accStatus(accMode === "create" ? "Compte créé, tu es connecté." : "Connecté. Tes records sont récupérés.", "good");
   }catch(err){
-    accStatus("Une erreur est survenue, réessaie.", "bad");
+    accStatus(err && err.code === "exists" ? "Ce pseudo est déjà pris." : "Une erreur est survenue, réessaie.", "bad");
   }finally{ go.disabled = false; }
 });
 $("accLogout").addEventListener("click", () => {
