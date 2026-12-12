@@ -138,6 +138,13 @@ body[data-m] .srows .diff.eq{background:color-mix(in srgb,var(--good) 18%,var(--
 .tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
 .tab{flex:1;border:0;background:transparent;color:var(--muted);padding:9px 8px;border-radius:9px;font-size:.9rem}
 .tab.on{background:var(--accent);color:var(--accent-fg)}
+.pi{image-rendering:pixelated;object-fit:contain;flex:none}
+.pi.big{display:block;margin:0 auto;width:112px;height:112px}
+.pi.sm{width:30px;height:30px;vertical-align:middle;margin-right:4px}
+.hn{display:flex;align-items:center;min-width:0}
+.dname .pi.big,.sname .pi.big{margin-bottom:2px}
+.rimg{text-align:center;min-height:0}
+.ocard .pi.big{width:104px;height:104px}
 .sname{text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 .sname b{font:700 1.7rem/1.15 var(--display);text-wrap:balance}
 .chips{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
@@ -382,7 +389,7 @@ html.px .ocard.slide{transition:transform .48s steps(6)}
 
   <section class="card" id="modeStat" hidden>
     <div class="status" id="sStatus" role="status" aria-live="polite"></div>
-    <div class="sname"><b id="sName"></b><div class="chips" id="sTypes"></div></div>
+    <div class="sname"><span id="sImg"></span><b id="sName"></b><div class="chips" id="sTypes"></div></div>
     <form id="sForm" autocomplete="off" class="card" style="padding:0;border:0;background:none;gap:12px">
       <ul class="srows" id="sRows"></ul>
       <button class="primary" id="sSubmit" type="submit">Valider</button>
@@ -443,8 +450,8 @@ html.px .ocard.slide{transition:transform .48s steps(6)}
     <div class="opts"><label><span id="oVarLab">Mode</span> <select id="oVar"></select></label></div>
     <p class="dexsub" id="oQ"></p>
     <div class="ogrid">
-      <button type="button" class="ocard" id="oA"><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
-      <button type="button" class="ocard" id="oB"><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
+      <button type="button" class="ocard" id="oA"><span class="oimg"></span><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
+      <button type="button" class="ocard" id="oB"><span class="oimg"></span><b class="on"></b><span class="ot"></span><em class="ov">???</em></button>
     </div>
     <div class="actions"><button id="oNext" type="button" class="primary" hidden>Suivant</button></div>
   </section>
@@ -527,6 +534,7 @@ html.px .ocard.slide{transition:transform .48s steps(6)}
 
   <section class="card" id="modePoke" hidden>
     <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="rimg" id="rImg"></div>
     <p class="stats-title" id="statsTitle">Statistiques de base</p>
     <ul class="stats" id="stats"></ul>
     <ol class="hints" id="hints"></ol>

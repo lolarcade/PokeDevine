@@ -1,5 +1,9 @@
-0112,"voltorb-hisui":10231,"mr-mime-galar":10168,"tauros-paldea-aqua":10252,"tauros-paldea-blaze":10251,"tauros-paldea-combat":10250,"eevee-partner":10159,"wooper-paldea":10253,"qwilfish-hisui":10234,"sneasel-hisui":10235,"corsola-galar":10173,"zigzagoon-galar":10174,"linoone-galar":10175,"castform-rainy":10014,"castform-snowy":10015,"castform-sunny":10013,"kyogre-primal":10077,"groudon-primal":10078,"deoxys-attack":10001,"deoxys-defense":10002,"deoxys-speed":10003,"wormadam-plant":413,"wormadam-sandy":10004,"wormadam-trash":10005,"rotom-fan":10011,"rotom-frost":10010,"rotom-heat":10008,"rotom-mow":10012,"rotom-wash":10009,"dialga-origin":10245,"palkia-origin":10246,"giratina-origin":10007,"shaymin-sky":10006,"darumaka-galar":10176,"darmanitan-galar-zen":10178,"darmanitan-zen":10017,"yamask-galar":10179,"zorua-hisui":10238,"tornadus-therian":10019,"thundurus-therian":10020,"landorus-therian":10021,"kyurem-black":10022,"kyurem-white":10023,"meloetta-pirouette":10018,"greninja-ash":10117,"floette-eternal":10061,"aegislash-blade":10026,"sliggoo-hisui":10241,"pumpkaboo-large":10028,"pumpkaboo-small":10027,"pumpkaboo-super":10029,"gourgeist-large":10031,"gourgeist-small":10030,"gourgeist-super":10032,"zygarde-10":10181,"zygarde-complete":10120,"hoopa-unbound":10086,"oricorio-pau":10124,"oricorio-pompom":10123,"oricorio-sensu":10125,"lycanroc-dusk":10152,"lycanroc-midnight":10126,"wishiwashi-school":10127,"minior-core":10136,"necrozma-dawn-wings":10156,"necrozma-dusk-mane":10155,"necrozma-ultra":10157,"eiscue-noice":10185,"indeedee-female":10186,"zacian-crowned":10188,"zamazenta-crowned":10189,"eternatus-eternamax":10190,"urshifu-rapid":10191,"calyrex-ice":10193,"calyrex-shadow":10194,"ursaluna-bloodmoon":10272,"basculegion-female":10248,"enamorus-therian":10249,"oinkologne-female":10254,"palafin-hero":10256,"gimmighoul-roaming":10263,"ogerpon-cornerstone":10275,"ogerpon-hearthflame":10274,"ogerpon-wellspring":10273,"terapagos-stellar":10277,"terapagos-terastal":10276,"pikachu-partner":10158};
-function pokeImg(k){const id=typeof k==="number"?k:IMG_MAP[k];return id?IMG_BASE+id+".png":"";}
+,50,75;734,48,70,30,30,30,45;736,47,62,45,55,45,46;737,57,82,95,55,75,36;739,47,82,57,42,47,63;742,40,45,40,55,40,84;744,45,65,40,30,40,60;747,50,53,62,43,52,45;749,70,100,70,45,55,45;751,38,40,52,40,72,27;753,40,55,35,50,35,35;755,40,35,55,65,75,15;757,48,44,40,71,40,77;759,70,75,50,45,50,50;761,42,30,38,30,38,32;762,52,40,48,40,48,62;767,25,35,40,20,30,80;769,55,55,80,70,45,15;772,95,95,95,95,95,59;782,45,55,65,45,45,45;783,55,75,90,65,70,65;789,43,29,31,29,31,37;790,43,29,131,29,131,37;803,67,73,67,73,67,73;808,46,65,65,55,35,34;810,50,65,50,40,40,65;811,70,85,70,55,60,80;813,50,71,40,40,40,69;814,65,86,60,55,60,94;816,50,40,40,70,40,70;817,65,60,55,95,55,90;819,70,55,55,35,35,25;821,38,47,35,33,35,57;822,68,67,55,43,55,77;824,25,20,20,25,45,45;825,50,35,80,50,90,30;827,40,28,28,47,52,50;829,40,40,60,40,60,10;831,42,40,55,40,45,48;833,50,64,50,38,38,44;835,59,45,50,40,50,26;837,30,40,50,40,50,30;838,80,60,90,60,70,50;840,40,40,80,40,40,20;843,52,57,75,35,50,46;846,41,63,40,40,30,66;848,40,38,35,54,35,40;850,50,65,45,50,50,45;852,50,68,60,50,50,32;854,40,45,45,74,54,50;856,42,30,45,56,53,39;857,57,40,65,86,73,49;859,45,45,30,55,40,50;860,65,60,45,75,55,70;868,45,40,40,50,61,34;872,30,25,35,45,30,20;878,72,80,49,40,49,40;884,70,95,115,120,50,85;885,28,60,30,40,30,82;886,68,80,50,60,50,102;891,60,90,60,53,50,72;906,40,61,54,45,45,65;907,61,80,63,60,63,83;909,67,45,59,63,40,36;910,81,55,78,90,58,49;912,55,65,45,50,45,50;913,70,85,65,65,60,65;915,54,45,40,35,45,35;917,35,41,45,29,40,20;919,33,46,40,21,25,45;921,45,50,20,40,25,60;922,60,75,40,50,40,85;924,50,50,45,40,45,75;926,37,55,70,30,55,65;928,41,35,45,58,51,30;929,52,53,60,78,78,33;932,55,55,75,35,35,25;933,60,60,100,35,65,35;935,40,50,40,50,40,35;938,61,31,41,59,35,45;940,40,40,35,55,40,70;942,60,78,60,40,51,51;944,40,65,35,40,35,75;946,40,65,30,45,35,60;948,40,40,35,50,100,70;951,50,62,40,62,40,50;953,41,50,60,31,58,30;955,30,35,30,55,30,75;957,50,45,45,35,64,58;958,65,55,55,45,82,78;960,10,55,25,35,25,95;963,45,70,63,30,45,47;965,45,70,63,30,45,47;969,48,35,42,105,60,60;971,50,61,60,30,55,34;974,108,68,45,30,40,43;996,65,75,45,35,45,55;997,90,95,66,45,65,62;999,45,30,70,75,70,10;1011,80,80,110,95,80,40;1012,40,45,45,74,54,50";
+EXTRA_ST.split(";").forEach(t => { const a = t.split(",").map(Number); STATS["sp" + a[0]] = a.slice(1); });
+const EXTRA_NUMS = new Set(DEX_EXTRA.split("|").map(t => +t.split(" ")[0]));
+const ENCEXTRA = DEXSP.filter(d => EXTRA_NUMS.has(d.n)).map(d => ["sp" + d.n, d.n, d.name, DEX_TYPES[d.n-1] || [], [], ""]);
+// Formes alternatives et variantes régionales absentes de DATA (stats de base : PokemonDB). Pour de futurs modes de jeu.
+// FORMS_EXTRA : même forme de ligne que ENCEXTRA [slug, n° dex, nom, types, [], ""] ; stats dans STATS_FORMS[slug] = [PV, Atq, Déf, AtqSpé, DéfSpé, Vit]
 const FORMS_RAW = [
 ["rattata-alola", 19, "% d'Alola", "Alolan %", "Dark/Normal", [30, 56, 35, 25, 35, 72]],
 ["pikachu-partner", 25, "% Partenaire", "Partner %", "Electric", [45, 80, 50, 75, 60, 120]],
@@ -135,7 +139,7 @@ function encCard(g, n, answer){
   const gt = gs.reduce((a,b)=>a+b,0), tt = ts.reduce((a,b)=>a+b,0);
   h += num("Total", gt, tt, " tot");
   if(v === "total"){ const a = dexNum(g), b = dexNum(ep); if(a != null && b != null){ h += num("N°", a, b); cols++; } }
-  return '<div class="eg'+(answer ? " answer" : "")+'"><h4>'+g[2]+'<small>'+(answer ? "Réponse" : "Essai " + n)+'</small></h4><div class="ecells" style="grid-template-columns:repeat('+cols+',minmax(0,1fr))">'+h+'</div></div>';
+  return '<div class="eg'+(answer ? " answer" : "")+'"><h4><span class="hn">'+pimg(g[0],"sm")+g[2]+'</span><small>'+(answer ? "Réponse" : "Essai " + n)+'</small></h4><div class="ecells" style="grid-template-columns:repeat('+cols+',minmax(0,1fr))">'+h+'</div></div>';
 }
 function endEnc(msg, cls){
   eDone = true; $("eGuess").disabled = true; $("eSubmit").disabled = true; $("eGiveUp").hidden = true; $("eNext").hidden = false;
@@ -194,7 +198,7 @@ function pdlCard(g, n, answer){
   h += num("Stade", g.stage, t.stage, g.stage) + num("Gén.", g.gen, t.gen, g.gen);
   h += '<div class="ec '+ccls+'" title="'+gc.map(c => PDL_COL[c][LANG === "en" ? 1 : 0]).join(", ")+'"><span>Coul.</span><b class="dots">'+dots+'</b><i>'+(ccls === "eq" ? "✓" : ccls === "part" ? "~" : "✗")+'</i></div>';
   h += num("Taille", g.h, t.h, pNum(g.h) + " m") + num("Poids", g.w, t.w, pNum(g.w) + " kg");
-  return '<div class="eg'+(answer ? " answer" : "")+'"><h4>'+g.name+'<small>'+(answer ? "Réponse" : "Essai " + n)+'</small></h4><div class="ecells" style="grid-template-columns:repeat(7,minmax(0,1fr))">'+h+'</div></div>';
+  return '<div class="eg'+(answer ? " answer" : "")+'"><h4><span class="hn">'+pimg(g.n,"sm")+g.name+'</span><small>'+(answer ? "Réponse" : "Essai " + n)+'</small></h4><div class="ecells" style="grid-template-columns:repeat(7,minmax(0,1fr))">'+h+'</div></div>';
 }
 function endPdl(msg, cls){
   pDone = true; $("pGuess").disabled = true; $("pSubmit").disabled = true; $("pGiveUp").hidden = true; $("pNext").hidden = false;
@@ -224,8 +228,8 @@ $("pNext").addEventListener("click", newPdlRound);
 // ===== Mode « Ordre de grandeur » =====
 const oL = (fr, en) => LANG === "en" ? en : fr;
 const ORD_VARS = [["hp","PV","HP",0],["atk","Attaque","Attack",1],["def","Défense","Defense",2],["spa","Attaque Spéciale","Special Attack",3],["spd","Défense Spéciale","Special Defense",4],["spe","Vitesse","Speed",5],["bst","Total des stats","Base stat total",-1],["dex","Numéro du dex","Dex number",-2]];
-const ORD_STAT_POOL = DATA.filter(p => STATS[p[0]]).map(p => ({name: LANG === "en" ? enName(p) : p[2], types: p[3].map(tType), st: STATS[p[0]]}));
-const ORD_DEX_POOL = DEXSP.filter(d => d.n <= 1025).map(d => ({name: d.name, types: DEX_TYPES[d.n-1] || [], n: d.n}));
+const ORD_STAT_POOL = DATA.filter(p => STATS[p[0]]).map(p => ({name: LANG === "en" ? enName(p) : p[2], types: p[3].map(tType), st: STATS[p[0]], img: p[0]}));
+const ORD_DEX_POOL = DEXSP.filter(d => d.n <= 1025).map(d => ({name: d.name, types: DEX_TYPES[d.n-1] || [], n: d.n, img: d.n}));
 const oStreaks = {};
 let oVar = 6, oPair = null, oDone = false, oSel = null;
 const oPool = () => ORD_VARS[oVar][3] === -2 ? ORD_DEX_POOL : ORD_STAT_POOL;
@@ -236,7 +240,7 @@ function renderOrdScores(){ $("oStreak").textContent = oStreaks[oKey()] || 0; $(
 let oTimer = null, oBusy = false;
 function oFill(id, p, val){
   const el = $(id); el.disabled = false; el.className = "ocard";
-  el.querySelector(".on").textContent = p.name; el.querySelector(".ot").textContent = p.types.join(" / ");
+  el.querySelector(".oimg").innerHTML = pimg(p.img,"big"); el.querySelector(".on").textContent = p.name; el.querySelector(".ot").textContent = p.types.join(" / ");
   el.querySelector(".ov").textContent = val === undefined ? "???" : val;
 }
 function oShow(p, k){ const v = oVal(p, k); return k === -2 ? xFmt(v) : v; }
