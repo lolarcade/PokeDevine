@@ -112,10 +112,10 @@ function tdtRender(){
   $("tdtNote").textContent = TD.mod ? oL("⚙️ Un talent de ce Pokémon modifie ses faiblesses : il est pris en compte.","⚙️ An ability of this Pokémon changes its weaknesses: it is taken into account.") : "";
   $("tdtStreak").textContent = TD.streak; $("tdtBest").textContent = store.tdtBest || 0;
 }
-function tdtEnd(msg, cls){
+function tdtEnd(msg, cls, shown){
   TD.over = true; $("tdtGuess").disabled = true; $("tdtSubmit").disabled = true; $("tdtGiveUp").hidden = true; $("tdtNext").hidden = false;
   const st = $("tdtStatus"); st.textContent = msg; st.className = "status " + cls;
-  $("tdtImg").innerHTML = pimg(TD.p[0],"big"); tdtRender(); $("tdtNext").focus();
+  $("tdtImg").innerHTML = pimg((shown || TD.p)[0],"big"); tdtRender(); $("tdtNext").focus();
 }
 $("tdtForm").addEventListener("submit", e => {
   e.preventDefault(); if(TD.over) return;
@@ -127,7 +127,7 @@ $("tdtForm").addEventListener("submit", e => {
   TD.tries++; $("tdtGuess").value = "";
   if(bestN === 5){
     if(TD.tries === 1){ TD.streak++; if(TD.streak > (store.tdtBest || 0)){ store.tdtBest = TD.streak; } save(); }
-    tdtEnd((best.p === TD.p ? oL("Bravo, c'est ","Correct, it's ") + TD.p[2] : oL("Bravo ! ","Correct! ") + best.p[2] + oL(" a exactement ce profil. Le Pokémon tiré était ",", exactly this profile. The drawn Pokémon was ") + TD.p[2]) + (TD.tries === 1 ? oL(" — du premier coup !"," — first try!") : "."), "good"); return;
+    tdtEnd(oL("Bravo, c'est ","Correct, it's ") + best.p[2] + (TD.tries === 1 ? oL(" — du premier coup !"," — first try!") : "."), "good", best.p); return;
   }
   if(!TD.fail){ TD.fail = true; TD.streak = 0; }
   const cats = TDT_CATS();
@@ -295,4 +295,5 @@ async function lbOpen(){
 const b64 = u => btoa(String.fromCharCode(...u));
 const unb64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
 async function derive(pw, saltB64){
-  const k = await crypto.subtle.importKey
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({name:"PBKDF2", hash:"SHA-256", sa
