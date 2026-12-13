@@ -150,7 +150,7 @@ function uniPool(){
   if(!UNI){ Object.keys(STATS_FORMS).forEach(k => { if(!STATS[k]) STATS[k] = STATS_FORMS[k]; }); UNI = DATA.filter(p => STATS[p[0]]).concat(ENCEXTRA, FORMS_EXTRA); }
   return UNI;
 }
-const POOLSEL = {pzl:"fin", tdt:"fin", poke:"fin", stat:"fin", draft:"fin", ord:"fin"};
+const POOLSEL = {pzl:"uni", tdt:"fin", poke:"fin", stat:"fin", draft:"fin", ord:"fin"};
 const poolOf = m => POOLSEL[m] === "uni" ? uniPool() : DATA.filter(p => STATS[p[0]]);
 const poolLabel = id => '<label>Pool <select id="'+id+'"><option value="fin">Fin de lignée</option><option value="uni">Univers</option></select></label>';
 const STAT_LABELS = ["PV","Atq","Déf","Ats","Dfs","Vit"];
