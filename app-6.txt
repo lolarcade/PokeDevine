@@ -91,10 +91,14 @@ const BOARD_GROUPS = [
   {title:"Numéro du dex", boards:[["dex","Numéro → Pokémon",1],["dexrev","Pokémon → numéro",1]]},
   {title:"Table des types", boards:[["tdt","Plus longue série parfaite",1]]},
   {title:"Pokédoku", boards:[["pkd3","Grille 3×3 · série parfaite",1],["pkd4","Grille 4×4 · série parfaite",1]]},
+  {title:"Ordre de grandeur · Univers", boards:[["encord_uni_hp","PV",1],["encord_uni_atk","Attaque",1],["encord_uni_def","Défense",1],["encord_uni_spa","Attaque Spéciale",1],["encord_uni_spd","Défense Spéciale",1],["encord_uni_spe","Vitesse",1],["encord_uni_bst","Total des stats",1],["encord_uni_dex","Numéro du dex",1]]},
+  {title:"Puzzle", boards:[["pzl_zoom","Zoom · série parfaite",1],["pzl_sil","Silhouette · série parfaite",1]]},
   {title:"Pokédle", boards:[["encpdl-low","Moins d'essais",-1]]},
   {title:"Stats encadrées", boards:[["encstat-low","Variante Stat · moins d'essais",-1],["encclassique-low","Variante Classique · moins d'essais",-1],["enctotal-low","Variante Total · moins d'essais",-1]]},
   {title:"Choisis la stat · BST le plus haut", boards:FILTERS.map(([k,l]) => [k, l, 1])},
-  {title:"Choisis la stat · BST le plus faible", boards:FILTERS.map(([k,l]) => [k+"-low", l, -1])}
+  {title:"Choisis la stat · BST le plus faible", boards:FILTERS.map(([k,l]) => [k+"-low", l, -1])},
+  {title:"Choisis la stat · Univers · BST le plus haut", boards:FILTERS.map(([k,l]) => ["uni-"+k, l, 1])},
+  {title:"Choisis la stat · Univers · BST le plus faible", boards:FILTERS.map(([k,l]) => ["uni-"+k+"-low", l, -1])}
 ];
 function myScores(){
   const o = {};
@@ -106,6 +110,7 @@ function myScores(){
   if(store.dexRevBest) o.dexrev = store.dexRevBest;
   Object.entries(store.encBests || {}).forEach(([k,v]) => { if(v) o[k] = v; });
   Object.entries(store.pkdBest || {}).forEach(([k,v]) => { if(v) o[k] = v; });
+  Object.entries(store.pzlBestP || {}).forEach(([k,v]) => { if(v) o["pzl_" + k] = v; });
   Object.entries(store.draftBests || {}).forEach(([k,v]) => { if(v != null) o[k] = v; });
   return o;
 }
@@ -115,7 +120,8 @@ function mergeIntoLocal(cloud){
   Object.keys(cloud || {}).forEach(k => { if(typeof cloud[k] === "number") m[k] = better(k, m[k], cloud[k]); });
   store.best = m.poke || 0; store.bestPerfect = m.perfect || 0; store.statBest = m.stat || 0; store.tdtBest = m.tdt || 0; store.dexBest = m.dex || 0; store.dexRevBest = m.dexrev || 0;
   store.draftBests = {}; store.encBests = {}; store.pkdBest = {pkd3: m.pkd3 || 0, pkd4: m.pkd4 || 0};
-  Object.keys(m).forEach(k => { if(k.startsWith("enc")) store.encBests[k] = m[k]; else if(!["poke","perfect","stat","dex","dexrev","pkd3","pkd4","tdt"].includes(k)) store.draftBests[k] = m[k]; });
+  store.pzlBestP = {zoom: m.pzl_zoom || 0, sil: m.pzl_sil || 0};
+  Object.keys(m).forEach(k => { if(k.startsWith("enc")) store.encBests[k] = m[k]; else if(k.startsWith("pzl_")) return; else if(!["poke","perfect","stat","dex","dexrev","pkd3","pkd4","tdt"].includes(k)) store.draftBests[k] = m[k]; });
 }
 const LB = {db:null, ready:null, rows:[], unsub:null, busy:false, again:false, last:null, canWrite:false};
 const ACC = {id:null, name:null, h:null};
@@ -294,7 +300,7 @@ $("accForm").addEventListener("submit", async e => {
 });
 $("accLogout").addEventListener("click", () => {
   ACC.id = ACC.name = ACC.h = null; accSave();
-  store.best = 0; store.bestPerfect = 0; store.statBest = 0; store.dexBest = 0; store.dexRevBest = 0; store.draftBests = {}; store.encBests = {};
+  store.best = 0; store.bestPerfect = 0; store.statBest = 0; store.dexBest = 0; store.dexRevBest = 0; store.draftBests = {}; store.encBests = {}; store.pzlBestP = {}; store.pkdBest = {}; store.tdtBest = 0;
   try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(e){}
   LB.last = null; streak = 0; perfect = 0; sStreak = 0; xStreakF = 0; xStreakR = 0; renderScores(); renderStatScores(); renderDexScores();
   accRefresh(); accStatus("Déconnecté.", "good");
