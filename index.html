@@ -473,7 +473,7 @@ html.px .pz-box{border-radius:0;border-width:4px}
     <button type="button" class="primary big pdl" data-mode="pdl">🧬 Pokédle<small>Types, stade, génération, couleurs, taille, poids</small></button>
     <button type="button" class="primary big enc" data-mode="enc">🧩 Stats encadrées<small>Devine le Pokémon en comparant tes essais</small></button>
     <button type="button" class="primary big pkd" data-mode="pkd">🔳 Pokédoku<small>Remplis la grille : un Pokémon par case, selon les conditions</small></button>
-    <button type="button" class="primary big pzl" data-mode="pzl">🧩 Puzzle<small>Zoom, silhouette, yeux, tête, queue… devine le Pokémon</small></button>
+    <button type="button" class="primary big pzl" data-mode="pzl">🧩 Puzzle<small>Zoom ou silhouette : devine le Pokémon</small></button>
     <button type="button" class="primary big lb" data-mode="lb">🏆 Classement<small>Le top 5 de chaque mode</small></button>
   </section>
 
@@ -732,6 +732,6 @@ html.px .pz-box{border-radius:0;border-width:4px}
   <footer>Données : <a href="https://www.coupcritique.fr/entity/pokemons" target="_blank" rel="noopener">Coup Critique</a>. Pokémon est une marque de Nintendo / Game Freak / The Pokémon Company.</footer>
 </main>
 
-<script>(async()=>{let src="";for(let i=1;i<=9;i++){const r=await fetch("app-"+i+".txt");src+=await r.text();}const s=document.createElement("script");s.textContent=src;document.body.appendChild(s);})();try{if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js");}catch(e){}</script>
+<script>(async()=>{let src="";for(let i=1;i<=6;i++){const r=await fetch("app-"+i+".txt");src+=await r.text();}const s=document.createElement("script");s.textContent=src;document.body.appendChild(s);})();try{if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js");}catch(e){}</script>
 </body>
 </html>
