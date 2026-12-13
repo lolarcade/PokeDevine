@@ -72,6 +72,16 @@ function pzOpen(){
 }
 window.addEventListener("resize", () => { if(PZ.p && !$("modePzl").hidden) pzDraw(PZ.over); });
 
+
+// ===== Bascule du style du menu (nouveau « Navi-Fun » / ancien) =====
+(function(){
+  const b = $("menuStyleBtn"), root = document.documentElement; let m2 = true;
+  try{ m2 = localStorage.getItem("pokedevine-menu") !== "0"; }catch(e){}
+  const paint = () => { root.classList.toggle("m2", m2); b.textContent = m2 ? oL("🎨 Voir l'ancien style du menu","🎨 Show the old menu style") : oL("🎨 Voir le nouveau style du menu","🎨 Show the new menu style"); };
+  b.addEventListener("click", () => { m2 = !m2; try{ localStorage.setItem("pokedevine-menu", m2 ? "1" : "0"); }catch(e){} paint(); });
+  paint();
+})();
+
 // ===== Comptes et classements partagés =====
 const FILTERS = [["all","Tous"],["mono","Monotype"],["legend","Légendaires"],["mega","Méga-évolutions"]];
 const BOARD_GROUPS = [

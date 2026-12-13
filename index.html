@@ -467,6 +467,28 @@ body[data-m="pzl"]{--mc:#5c940d;--mc2:#e8590c;--accent:#5c940d}
 .opts label.chk{flex-direction:row;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:.85rem;min-width:11rem}
 .opts label.chk input{width:22px;height:22px;flex:none;padding:0;margin:0;accent-color:var(--accent)}
 html.px .pz-box{border-radius:0;border-width:4px}
+/* Menu « Navi-Fun » : cartes pastel brillantes (bascule avec le bouton du bas ; l'ancien style reste disponible) */
+html.m2:not(.px) .home .big.pdx{--h:210}
+html.m2:not(.px) .home .big.poke{--h:355}
+html.m2:not(.px) .home .big.tdt{--h:268}
+html.m2:not(.px) .home .big.draft{--h:140}
+html.m2:not(.px) .home .big.stat{--h:232}
+html.m2:not(.px) .home .big.ord{--h:168}
+html.m2:not(.px) .home .big.dex{--h:332}
+html.m2:not(.px) .home .big.pdl{--h:28}
+html.m2:not(.px) .home .big.enc{--h:52}
+html.m2:not(.px) .home .big.pkd{--h:186}
+html.m2:not(.px) .home .big.pzl{--h:92}
+html.m2:not(.px) .home .big.lb{--h:42}
+html.m2:not(.px) .home{gap:13px}
+html.m2:not(.px) .home .big{color:#1d2a3a;padding:15px 14px 13px;font:800 1.18rem var(--display);gap:7px;border:3px solid hsl(var(--h) 38% 26%);border-radius:15px;text-shadow:0 1px 0 rgba(255,255,255,.9);
+  background:linear-gradient(180deg,hsl(var(--h) 100% 98%) 0 48%,hsl(var(--h) 88% 89%) 50%,hsl(var(--h) 80% 84%) 100%);
+  box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px hsl(var(--h) 55% 76%),0 4px 0 hsl(var(--h) 38% 22%),0 12px 18px -10px rgba(0,0,0,.45);filter:none}
+html.m2:not(.px) .home .big::after{content:"";position:absolute;inset:0;width:auto;height:auto;right:auto;top:auto;border-radius:0;background:repeating-linear-gradient(0deg,transparent 0 3px,hsl(var(--h) 70% 60% / .10) 3px 4px);pointer-events:none}
+html.m2:not(.px) .home .big small{display:inline-block;font:700 .7rem var(--body);letter-spacing:.04em;opacity:1;padding:3px 14px;border-radius:999px;background:linear-gradient(#2b2b36,#14141a);color:hsl(var(--h) 95% 86%);text-shadow:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+html.m2:not(.px) .home .big:hover{transform:translateY(-3px);filter:none;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px hsl(var(--h) 55% 76%),0 7px 0 hsl(var(--h) 38% 22%),0 16px 20px -10px rgba(0,0,0,.5)}
+html.m2:not(.px) .home .big:active{transform:translateY(3px);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px hsl(var(--h) 55% 76%),0 1px 0 hsl(var(--h) 38% 22%)}
+.msb{align-self:center;margin-top:4px;padding:7px 14px;border-radius:999px;border:1px dashed var(--line);background:transparent;color:var(--muted);font:600 .78rem var(--body)}
 </style>
 </head>
 <body>
@@ -512,6 +534,7 @@ html.px .pz-box{border-radius:0;border-width:4px}
     <button type="button" class="primary big pkd" data-mode="pkd">🔳 Pokédoku<small>Remplis la grille : un Pokémon par case, selon les conditions</small></button>
     <button type="button" class="primary big pzl" data-mode="pzl">🧩 Puzzle<small>Zoom ou silhouette : devine le Pokémon</small></button>
     <button type="button" class="primary big lb" data-mode="lb">🏆 Classement<small>Le top 5 de chaque mode</small></button>
+    <button type="button" class="msb" id="menuStyleBtn"></button>
   </section>
 
   <section class="card" id="modeStat" hidden>
