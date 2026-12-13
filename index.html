@@ -474,17 +474,29 @@ body[data-m="pzl"]{--mc:#5c940d;--mc2:#e8590c;--accent:#5c940d}
 .opts label.chk input{width:22px;height:22px;flex:none;padding:0;margin:0;accent-color:var(--accent)}
 html.px .pz-box{border-radius:0;border-width:4px}
 /* Menu « Navi-Fun » : cartes pastel brillantes (bascule avec le bouton du bas ; l'ancien style reste disponible) */
-html.m2:not(.px) .home .big.pdx{--h:210}
-html.m2:not(.px) .home .big.poke{--h:355}
-html.m2:not(.px) .home .big.tdt{--h:268}
-html.m2:not(.px) .home .big.draft{--h:140}
-html.m2:not(.px) .home .big.stat{--h:232}
-html.m2:not(.px) .home .big.ord{--h:168}
-html.m2:not(.px) .home .big.dex{--h:332}
-html.m2:not(.px) .home .big.pdl{--h:28}
-html.m2:not(.px) .home .big.enc{--h:52}
-html.m2:not(.px) .home .big.pkd{--h:186}
-html.m2:not(.px) .home .big.pzl{--h:92}
+/* menu : dégradé continu rouge → rose */
+.home .big.pdx{background:linear-gradient(135deg,#e03131,#f2590d)}
+.home .big.poke{background:linear-gradient(135deg,#f2590d,#e8890c)}
+.home .big.tdt{background:linear-gradient(135deg,#e8890c,#74a80f)}
+.home .big.draft{background:linear-gradient(135deg,#74a80f,#2f9e44)}
+.home .big.stat{background:linear-gradient(135deg,#2f9e44,#0ca678)}
+.home .big.ord{background:linear-gradient(135deg,#0ca678,#1098ad)}
+.home .big.dex{background:linear-gradient(135deg,#1098ad,#1c7ed6)}
+.home .big.pdl{background:linear-gradient(135deg,#1c7ed6,#4263eb)}
+.home .big.enc{background:linear-gradient(135deg,#4263eb,#7048e8)}
+.home .big.pkd{background:linear-gradient(135deg,#7048e8,#ae3ec9)}
+.home .big.pzl{background:linear-gradient(135deg,#ae3ec9,#d6336c)}
+html.m2:not(.px) .home .big.pdx{--h:0}
+html.m2:not(.px) .home .big.poke{--h:22}
+html.m2:not(.px) .home .big.tdt{--h:40}
+html.m2:not(.px) .home .big.draft{--h:85}
+html.m2:not(.px) .home .big.stat{--h:135}
+html.m2:not(.px) .home .big.ord{--h:165}
+html.m2:not(.px) .home .big.dex{--h:188}
+html.m2:not(.px) .home .big.pdl{--h:210}
+html.m2:not(.px) .home .big.enc{--h:232}
+html.m2:not(.px) .home .big.pkd{--h:262}
+html.m2:not(.px) .home .big.pzl{--h:292}
 html.m2:not(.px) .home .big.lb{--h:42}
 html.m2:not(.px) .home{gap:13px}
 html.m2:not(.px) .home .big{color:#1d2a3a;padding:15px 14px 13px;font:800 1.18rem var(--display);gap:7px;border:3px solid hsl(var(--h) 38% 26%);border-radius:15px;text-shadow:0 1px 0 rgba(255,255,255,.9);
