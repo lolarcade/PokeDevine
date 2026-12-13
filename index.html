@@ -361,16 +361,36 @@ body[data-m="pdx"]{--mc:#1c7ed6;--mc2:#15aabf;--accent:#1c7ed6}
 :root:not([data-theme="light"]) body[data-m="pdx"]{--mc:#4dabf7;--mc2:#3bc9db;--accent:#4dabf7;--accent-fg:#10131f}
 :root[data-theme="dark"] body[data-m="pdx"]{--mc:#4dabf7;--mc2:#3bc9db;--accent:#4dabf7;--accent-fg:#10131f}
 .home .big.pdx{background:linear-gradient(135deg,#1c7ed6,#15aabf)}
-/* Pokédex : style Rubis Oméga / Saphir Alpha */
-#modePdx{--fg:#f3fbff;--muted:#a9d6f2;--line:rgba(255,255,255,.28);background:radial-gradient(circle at 20% 0,rgba(255,255,255,.18) 0 2px,transparent 3px) 0 0/22px 22px,linear-gradient(165deg,#0a3a8c,#1581d6 55%,#2fd0e6);color:var(--fg);border:2px solid #0a2d6b}
-#pdxSearch{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:999px;border:2px solid #fff;background:rgba(255,255,255,.95);color:#0b2a52;font:600 .95rem var(--body)}
-.pdx-list{display:flex;flex-direction:column;gap:5px;margin-top:12px}
-.pdx-r{display:flex;align-items:center;gap:10px;width:100%;padding:3px 12px 3px 6px;border-radius:12px;border:0;border-left:8px solid #ff8a1f;background:rgba(255,255,255,.93);color:#0b2a52;text-align:left;content-visibility:auto;contain-intrinsic-size:auto 56px}
-.pdx-r:hover{background:#fff4e0}
+/* Pokédex : style Rubis Oméga / Saphir Alpha (liste à droite, aperçu rond à gauche) */
+#modePdx{--fg:#f3fbff;--muted:#a9d6f2;--line:rgba(255,255,255,.28);background-color:#1b63c8;background-image:linear-gradient(45deg,rgba(0,40,120,.28) 25%,transparent 25%,transparent 75%,rgba(0,40,120,.28) 75%),linear-gradient(45deg,rgba(0,40,120,.28) 25%,transparent 25%,transparent 75%,rgba(0,40,120,.28) 75%);background-size:30px 30px;background-position:0 0,15px 15px;color:var(--fg);border:3px solid #0a3a85;padding:10px}
+.pdx-head{display:flex;justify-content:space-between;align-items:stretch;height:38px;border-radius:10px;overflow:hidden;background:linear-gradient(#3a3f4b,#14161c);color:#fff}
+.pdx-cnt{display:flex;align-items:center;gap:10px;padding:0 14px;font:800 1.15rem var(--display)}
+.pdx-tab{display:flex;align-items:center;padding:0 22px 0 34px;background:linear-gradient(#f0623a,#d9381c);clip-path:polygon(16px 0,100% 0,100% 100%,0 100%);font:800 1.1rem var(--display);letter-spacing:.02em}
+.pdx-ttl{display:none}
+.pdx-ball{display:inline-block;width:20px;height:20px;border-radius:50%;border:2px solid #222;background:linear-gradient(#e5252a 0 44%,#222 44% 56%,#fff 56%);position:relative;flex:none}
+.pdx-ball::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#fff;border:1.5px solid #222}
+.pdx-main{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:8px;margin-top:10px;align-items:stretch}
+.pdx-pv{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0}
+.pdx-disc{position:relative;width:100%;aspect-ratio:3/4;border-radius:46px/26px;background:linear-gradient(90deg,#8fb7e8,#dcecff 28%,#fff 50%,#dcecff 72%,#8fb7e8);box-shadow:0 0 0 3px #1a4aa3,inset 0 0 18px rgba(30,80,170,.35);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pdx-disc::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.35) 0 6px,transparent 6px 12px);opacity:.5}
+.pdx-disc .pi{position:relative;width:78%;height:auto;aspect-ratio:1;object-fit:contain;image-rendering:pixelated}
+.pdx-pv::before,.pdx-pv::after{content:"";position:absolute;top:50%;width:16px;height:64px;margin-top:-32px;border:5px solid #e5252a;border-radius:6px;z-index:2}
+.pdx-pv::before{left:-4px;border-right:0;border-radius:6px 0 0 6px}
+.pdx-pv::after{right:-4px;border-left:0;border-radius:0 6px 6px 0}
+.pdx-pname{font:800 .95rem var(--display);text-align:center;overflow-wrap:anywhere}
+.pdx-foot{display:none}
+.pdx-listbox{min-width:0}
+.pdx-list{display:flex;flex-direction:column;gap:6px;height:min(62vh,440px);overflow-y:auto;overflow-x:hidden;padding:0 4px 0 20px;scrollbar-width:thin;scrollbar-color:#fff rgba(255,255,255,.22)}
+.pdx-list::-webkit-scrollbar{width:9px}.pdx-list::-webkit-scrollbar-thumb{background:#fff;border-radius:6px}.pdx-list::-webkit-scrollbar-track{background:rgba(255,255,255,.22);border-radius:6px}
+.pdx-r{position:relative;z-index:0;flex:none;display:flex;align-items:center;gap:10px;width:100%;height:44px;padding:0 12px;border-radius:11px;border:3px solid #f59a2e;background:#fff;color:#1f2630;text-align:left}
+.pdx-r em{font:800 1.02rem var(--display);font-style:normal;font-variant-numeric:tabular-nums;color:#1f2630}
 .pdx-r b{flex:1;min-width:0;font:700 1rem var(--display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pdx-r em{font:700 .85rem var(--display);font-style:normal;color:#fff;background:#1c7ed6;border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
+.pdx-r .pdx-ball{display:none}
+.pdx-r.cur::after{content:"";position:absolute;inset:-7px -6px -7px -22px;background:#e5252a;z-index:-1;clip-path:polygon(0 50%,16px 0,100% 0,100% 100%,16px 100%)}
 .pdx-r[hidden]{display:none}
-.pi.pdxs{width:52px;height:52px;margin:0}
+.pdx-search{display:flex;align-items:center;gap:10px;margin-top:10px;padding:8px 14px;border-radius:12px;background:linear-gradient(#2f8f7c,#1b6a5a);border:2px solid #0f4a3f;color:#fff}
+#pdxSearch{flex:1;min-width:0;box-sizing:border-box;padding:2px 0;border:0;outline:0;background:transparent;color:#fff;font:700 1rem var(--body)}
+#pdxSearch::placeholder{color:rgba(255,255,255,.8)}
 .pdx-bar{display:flex;gap:8px}
 .pdx-bar button{padding:8px 14px;border-radius:999px;border:2px solid #fff;background:rgba(255,255,255,.95);color:#0b2a52;font-weight:700}
 .pdx-bar #pdxBack{flex:1}
@@ -388,12 +408,29 @@ body[data-m="pdx"]{--mc:#1c7ed6;--mc2:#15aabf;--accent:#1c7ed6}
 .pdx-ab b{font:700 .88rem var(--body);overflow-wrap:anywhere}
 #pdxStats{background:rgba(5,30,80,.55);border-radius:10px;padding:10px}
 #pdxStats li{grid-template-columns:2.4rem 1fr 2.2rem;gap:6px;font-size:.8rem}
-html.px #modePdx{background:#c4302b;border:4px solid #4a1210;border-radius:0;color:#fff;--muted:#ffd9d4;--line:rgba(0,0,0,.35)}
-html.px #pdxSearch{border-radius:0;border:3px solid #4a1210;font-size:.6rem}
-html.px .pdx-r{border-radius:0;border:3px solid #4a1210;border-left-width:10px;background:#f6edd2;box-shadow:3px 3px 0 #4a1210}
-html.px .pdx-r{padding:2px 8px!important;min-height:0!important;gap:8px}
-html.px .pdx-r b{font-size:.62rem}
-html.px .pdx-r em{border-radius:0;background:#4a1210;font-size:.55rem}
+html.px #modePdx{--muted:#ffd9d4;--line:rgba(0,0,0,.35);background-color:#fff;background-image:linear-gradient(#d4d4d4 1px,transparent 1px),linear-gradient(90deg,#d4d4d4 1px,transparent 1px);background-size:36px 36px;border:4px solid #1c1c1c;border-radius:0;color:#222;padding:0 0 10px}
+html.px .pdx-head{height:44px;border-radius:0;background:linear-gradient(#e8373a,#b3131a);border-bottom:4px solid #1c1c1c;justify-content:center;align-items:center;color:#fff}
+html.px .pdx-cnt,html.px .pdx-tab{display:none}
+html.px .pdx-ttl{display:block;font:400 .8rem 'Press Start 2P',monospace;text-shadow:2px 2px 0 #1c1c1c}
+html.px .pdx-main{padding:0 8px;margin-top:10px;gap:10px}
+html.px .pdx-pv::before,html.px .pdx-pv::after{display:none}
+html.px .pdx-pv{justify-content:flex-start}
+html.px .pdx-pname{order:-1;width:100%;box-sizing:border-box;padding:8px 6px;border:4px solid #1c1c1c;border-left:10px solid #e8373a;border-right:10px solid #e8373a;background:#f8f8f8;color:#333;font:400 .55rem 'Press Start 2P',monospace}
+html.px .pdx-disc{border-radius:50%;aspect-ratio:1;background:radial-gradient(circle,#f4f4f4 0 24%,#e2e2e2 24% 52%,#f4f4f4 52% 78%,transparent 78%);box-shadow:none}
+html.px .pdx-disc::before{display:none}
+html.px .pdx-foot{display:block;width:100%;box-sizing:border-box;padding:8px 6px;border:4px solid #1c1c1c;border-left:10px solid #e8373a;border-right:10px solid #e8373a;background:#f8f8f8;color:#333;font:400 .5rem/1.9 'Press Start 2P',monospace}
+html.px .pdx-list{height:min(62vh,440px);gap:0;padding:0 0 0 0;background:#f8f8f8;border:4px solid #1c1c1c;border-radius:10px;scrollbar-color:#3a5fe0 #fff}
+html.px .pdx-list::-webkit-scrollbar{width:16px}html.px .pdx-list::-webkit-scrollbar-thumb{background:#3a5fe0;border:3px solid #1c1c1c;border-radius:6px}html.px .pdx-list::-webkit-scrollbar-track{background:#fff;border-left:3px solid #1c1c1c;border-radius:0}
+html.px .pdx-r{height:40px;padding:0 6px 0 0;border:0;border-radius:0;background:transparent;color:#444;gap:8px;border-left:14px solid #e8373a}
+html.px .pdx-r .pdx-ball{display:inline-block;margin-left:-3px}
+html.px .pdx-r em{font:400 .55rem 'Press Start 2P',monospace;color:#555}
+html.px .pdx-r b{font:400 .55rem 'Press Start 2P',monospace;color:#555}
+html.px .pdx-r.cur{outline:3px solid #e8373a;outline-offset:-3px;border-radius:14px;background:#fff;z-index:1}
+html.px .pdx-r.cur::after{display:none}
+html.px .pdx-search{margin:10px 8px 0;border-radius:0;background:#e8373a;border:4px solid #1c1c1c;color:#fff}
+html.px #pdxSearch{font:400 .55rem 'Press Start 2P',monospace}
+html.px #pdxDetail{padding:8px;color:#fff;--fg:#fff}
+html.px #modePdx{--fg:#222}
 html.px .pdx-bar button,html.px #pdxForm{border-radius:0;border:3px solid #4a1210;background:#f6edd2;font-size:.6rem}
 html.px .pdx-title{font-size:.9rem}
 html.px .pdx-title em{border-radius:0;background:#4a1210}
@@ -613,8 +650,12 @@ html.px .pz-box{border-radius:0;border-width:4px}
 
   <section class="card pdx" id="modePdx" hidden>
     <div id="pdxListWrap">
-      <input id="pdxSearch" type="search" placeholder="Rechercher un nom ou un numéro" aria-label="Rechercher" autocomplete="off" spellcheck="false">
-      <div class="pdx-list" id="pdxList"></div>
+      <div class="pdx-head"><span class="pdx-cnt"><i class="pdx-ball"></i><b id="pdxCount">0</b></span><span class="pdx-ttl">Pokédex</span><span class="pdx-tab">Numéro</span></div>
+      <div class="pdx-main">
+        <div class="pdx-pv"><div class="pdx-disc" id="pdxDisc"></div><div class="pdx-pname" id="pdxPName"></div><div class="pdx-foot" id="pdxFoot"></div></div>
+        <div class="pdx-listbox"><div class="pdx-list" id="pdxList"></div></div>
+      </div>
+      <label class="pdx-search"><span aria-hidden="true">🔍</span><input id="pdxSearch" type="search" placeholder="Recherche" aria-label="Rechercher" autocomplete="off" spellcheck="false"></label>
     </div>
     <div id="pdxDetail" hidden>
       <div class="pdx-bar">
