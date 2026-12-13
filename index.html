@@ -401,6 +401,24 @@ html.px .pdx-spr{border-radius:0;background:#f6edd2;border:4px solid #4a1210}
 html.px .pdx-ab,html.px #pdxStats{border-radius:0;background:#f6edd2;color:#2a0d0b;border:3px solid #4a1210;--muted:#6b3b36;--line:rgba(0,0,0,.2)}
 html.px .pdx-ab b{font-size:.55rem}
 html.px .pdx-left .chips span{border-radius:0;border:2px solid #4a1210}
+body[data-m="tdt"]{--mc:#7048e8;--mc2:#e64980;--accent:#7048e8}
+:root:not([data-theme="light"]) body[data-m="tdt"]{--mc:#b197fc;--mc2:#f783ac;--accent:#b197fc;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="tdt"]{--mc:#b197fc;--mc2:#f783ac;--accent:#b197fc;--accent-fg:#10131f}
+.home .big.tdt{background:linear-gradient(135deg,#7048e8,#e64980)}
+.tdt-box{display:flex;flex-direction:column;gap:8px}
+.tdt-row{display:flex;flex-direction:column;gap:4px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.tdt-row b{font:700 .8rem var(--body);letter-spacing:.03em}
+.tdt-row small{font-weight:600;color:var(--muted)}
+.tdt-ch{display:flex;flex-wrap:wrap;gap:5px}
+.tc{font:700 .76rem var(--body);padding:3px 10px;border-radius:999px;color:#fff;background:var(--c)}
+.tc.cw4{--c:#c92a2a}.tc.cw2{--c:#e8590c}.tc.cr2{--c:#2f9e44}.tc.cr4{--c:#087f5b}.tc.ci{--c:#495057}
+.tdt-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.tdt-log li{display:flex;align-items:center;gap:8px;padding:3px 8px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.tdt-log .tl-n{flex:1;min-width:0;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tdt-log .tl-m{display:flex;gap:3px}
+.tdt-log i{font:700 .66rem var(--body);font-style:normal;padding:2px 6px;border-radius:6px;color:#fff}
+.tdt-log i.y{background:#2f9e44}.tdt-log i.n{background:#e03131}
+html.px .tc,html.px .tdt-log i,html.px .tdt-row{border-radius:0}
 </style>
 </head>
 <body>
@@ -436,6 +454,7 @@ html.px .pdx-left .chips span{border-radius:0;border:2px solid #4a1210}
   <section class="home" id="home" aria-label="Menu">
     <button type="button" class="primary big pdx" data-mode="pdx">📕 Pokédex<small>Tous les Pokémon : stats, types, talents et formes</small></button>
     <button type="button" class="primary big poke" data-mode="poke">🔴 Trouve le Pokémon<small>Devine-le grâce à ses stats</small></button>
+    <button type="button" class="primary big tdt" data-mode="tdt">🛡️ Table des types<small>Trouve le Pokémon à partir de ses faiblesses et résistances</small></button>
     <button type="button" class="primary big draft" data-mode="draft">🎯 Choisis la stat<small>6 Pokémon, 6 stats : vise le BST maximum</small></button>
     <button type="button" class="primary big stat" data-mode="stat">📊 Trouve la stat<small>Retrouve les 6 stats d'un Pokémon</small></button>
     <button type="button" class="primary big ord" data-mode="ord">⚖️ Ordre de grandeur<small>Deux Pokémon : lequel a la stat la plus élevée ?</small></button>
@@ -600,6 +619,27 @@ html.px .pdx-left .chips span{border-radius:0;border:2px solid #4a1210}
     </div>
   </section>
 
+  <section class="card" id="modeTdt" hidden>
+    <div class="scores" style="justify-content:center">
+      <div class="score"><b id="tdtStreak">0</b><span>Série parfaite</span></div>
+      <div class="score"><b id="tdtBest">0</b><span>Meilleure</span></div>
+    </div>
+    <div class="status" id="tdtStatus" role="status" aria-live="polite"></div>
+    <div class="tdt-box" id="tdtBox"></div>
+    <p class="shelp" id="tdtNote"></p>
+    <div class="rimg" id="tdtImg"></div>
+    <form class="row" id="tdtForm" autocomplete="off">
+      <input id="tdtGuess" list="tdtNames" placeholder="Nom du Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="tdtSubmit" type="submit">Valider</button>
+    </form>
+    <datalist id="tdtNames"></datalist>
+    <ul class="tdt-log" id="tdtLog"></ul>
+    <div class="actions">
+      <button id="tdtGiveUp" type="button">Abandonner</button>
+      <button id="tdtNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+  </section>
+
   <section class="card" id="modeLb" hidden>
     <div class="status" id="lbStatus" role="status"></div>
     <div id="lbBoards"></div>
@@ -653,6 +693,6 @@ html.px .pdx-left .chips span{border-radius:0;border:2px solid #4a1210}
   <footer>Données : <a href="https://www.coupcritique.fr/entity/pokemons" target="_blank" rel="noopener">Coup Critique</a>. Pokémon est une marque de Nintendo / Game Freak / The Pokémon Company.</footer>
 </main>
 
-<script>(async()=>{let src="";for(let i=1;i<=5;i++){const r=await fetch("app-"+i+".txt");src+=await r.text();}const s=document.createElement("script");s.textContent=src;document.body.appendChild(s);})();try{if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js");}catch(e){}</script>
+<script>(async()=>{let src="";for(let i=1;i<=6;i++){const r=await fetch("app-"+i+".txt");src+=await r.text();}const s=document.createElement("script");s.textContent=src;document.body.appendChild(s);})();try{if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js");}catch(e){}</script>
 </body>
 </html>
