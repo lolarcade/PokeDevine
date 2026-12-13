@@ -318,7 +318,7 @@ $("accLogout").addEventListener("click", () => {
 // ===== Menu =====
 let CURMODE = "";
 function setMode(m){
-  CURMODE = m; { const lbm = $("lbModeBtn"); if(lbm) lbm.hidden = ["lb","acc","pdx"].includes(m) || !m; }
+  CURMODE = m; { const lbm = $("lbModeBtn"); if(lbm) lbm.hidden = ["lb","acc","pdx","home"].includes(m) || !m; }
   const stat = m === "stat", poke = m === "poke", draft = m === "draft", lb = m === "lb", acc = m === "acc", dex = m === "dex", enc = m === "enc", pdl = m === "pdl", ord = m === "ord", pkd = m === "pkd", pdx = m === "pdx", tdt = m === "tdt", pzl = m === "pzl", game = pzl || tdt || stat || poke || draft || lb || acc || dex || enc || pdl || ord || pkd || pdx;
   $("home").hidden = game; $("accMini").hidden = game;
   if(["poke","draft","stat","dex","enc","pdl","ord","pkd","pdx","tdt","pzl","lb"].includes(m)) document.body.dataset.m = m; else delete document.body.dataset.m;

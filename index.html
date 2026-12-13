@@ -136,7 +136,9 @@ body[data-m] .srows .lab{font-size:1rem}
 body[data-m] .srows .diff{min-height:2.1em;display:flex;align-items:center;justify-content:center;font-size:1.25rem;border-radius:8px}
 body[data-m] .srows .diff.eq{background:color-mix(in srgb,var(--good) 18%,var(--card))}
 .tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
-.lbtop{display:block;margin:0 0 6px auto;font:600 .8rem var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);line-height:1}
+.top{position:relative}
+.top h1{padding-right:46px}
+.lbtop{position:absolute;right:0;top:6px;z-index:3;font:600 .8rem var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);line-height:1}
 .lbtop:hover{border-color:var(--accent)}
 .lbtop[hidden]{display:none}
 html.px .lbtop{font-size:.6rem;padding:7px 8px}
@@ -500,8 +502,8 @@ html:not(.m2):not(.px) .home .big{isolation:isolate}
 </head>
 <body>
 <main>
-  <button type="button" class="lbtop" id="lbModeBtn" aria-label="Classement du mode" title="Classement de ce mode" hidden>🏆</button>
   <div class="top" id="top" hidden>
+    <button type="button" class="lbtop" id="lbModeBtn" aria-label="Classement du mode" title="Classement de ce mode" hidden>🏆</button>
     <h1 id="title">Quel est ce Pokémon&nbsp;?</h1>
     <div class="scores" id="scoresPoke">
       <div class="score"><b id="streak">0</b><span>Série</span></div>
