@@ -136,8 +136,10 @@ body[data-m] .srows .lab{font-size:1rem}
 body[data-m] .srows .diff{min-height:2.1em;display:flex;align-items:center;justify-content:center;font-size:1.25rem;border-radius:8px}
 body[data-m] .srows .diff.eq{background:color-mix(in srgb,var(--good) 18%,var(--card))}
 .tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
-.tab.lbmini{flex:none;padding:9px 12px;font-size:.85rem;line-height:1}
-.tab.lbmini[hidden]{display:none}
+.lbtop{display:block;margin:0 0 6px auto;font:600 .8rem var(--body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);line-height:1}
+.lbtop:hover{border-color:var(--accent)}
+.lbtop[hidden]{display:none}
+html.px .lbtop{font-size:.6rem;padding:7px 8px}
 .tab{flex:1;border:0;background:transparent;color:var(--muted);padding:9px 8px;border-radius:9px;font-size:.9rem}
 .tab.on{background:var(--accent);color:var(--accent-fg)}
 .pi{image-rendering:pixelated;object-fit:contain;flex:none}
@@ -498,6 +500,7 @@ html:not(.m2):not(.px) .home .big{isolation:isolate}
 </head>
 <body>
 <main>
+  <button type="button" class="lbtop" id="lbModeBtn" aria-label="Classement du mode" title="Classement de ce mode" hidden>🏆</button>
   <div class="top" id="top" hidden>
     <h1 id="title">Quel est ce Pokémon&nbsp;?</h1>
     <div class="scores" id="scoresPoke">
@@ -521,7 +524,7 @@ html:not(.m2):not(.px) .home .big{isolation:isolate}
   </div>
 
   <nav class="tabs" id="backNav" hidden>
-    <button type="button" class="tab lbmini" id="lbModeBtn" aria-label="Classement du mode" title="Classement de ce mode" hidden>🏆</button><button type="button" class="tab" id="backBtn">← Menu</button>
+    <button type="button" class="tab" id="backBtn">← Menu</button>
   </nav>
 
   <div class="accmini" id="accMini"><button type="button" data-mode="acc" id="accBtn"><span id="accBtnTxt">👤 Connexion</span></button><button type="button" data-mode="lb" id="lbTopBtn" class="soundbtn" aria-label="Classement" title="Classement">🏆</button><div class="rightbar"><div class="langsw" id="langSw" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr">FR</button><button type="button" data-lang="en">EN</button></div><button type="button" id="soundBtn" class="soundbtn" aria-pressed="false">🔇</button><button type="button" id="pxBtn" class="soundbtn" aria-pressed="false">👾</button></div></div>
