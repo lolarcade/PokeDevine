@@ -419,6 +419,17 @@ body[data-m="tdt"]{--mc:#7048e8;--mc2:#e64980;--accent:#7048e8}
 .tdt-log i{font:700 .66rem var(--body);font-style:normal;padding:2px 6px;border-radius:6px;color:#fff}
 .tdt-log i.y{background:#2f9e44}.tdt-log i.n{background:#e03131}
 html.px .tc,html.px .tdt-log i,html.px .tdt-row{border-radius:0}
+body[data-m="pzl"]{--mc:#5c940d;--mc2:#e8590c;--accent:#5c940d}
+:root:not([data-theme="light"]) body[data-m="pzl"]{--mc:#a9e34b;--mc2:#ffa94d;--accent:#a9e34b;--accent-fg:#10131f}
+:root[data-theme="dark"] body[data-m="pzl"]{--mc:#a9e34b;--mc2:#ffa94d;--accent:#a9e34b;--accent-fg:#10131f}
+.home .big.pzl{background:linear-gradient(135deg,#5c940d,#e8590c)}
+.pz-box{position:relative;width:100%;max-width:340px;aspect-ratio:1;margin:0 auto;overflow:hidden;border-radius:16px;border:2px solid var(--line);background:repeating-conic-gradient(color-mix(in srgb,var(--fg) 7%,var(--card)) 0 25%,var(--card) 0 50%) 0 0/24px 24px}
+.pz-i{position:absolute;image-rendering:pixelated;max-width:none;transition:left .35s,top .35s,width .35s,height .35s}
+.pz-hints{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.pz-hints li{font:600 .8rem var(--body);padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--accent-fg)}
+.opts label.chk{flex-direction:row;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:.85rem;min-width:11rem}
+.opts label.chk input{width:22px;height:22px;flex:none;padding:0;margin:0;accent-color:var(--accent)}
+html.px .pz-box{border-radius:0;border-width:4px}
 </style>
 </head>
 <body>
@@ -462,6 +473,7 @@ html.px .tc,html.px .tdt-log i,html.px .tdt-row{border-radius:0}
     <button type="button" class="primary big pdl" data-mode="pdl">🧬 Pokédle<small>Types, stade, génération, couleurs, taille, poids</small></button>
     <button type="button" class="primary big enc" data-mode="enc">🧩 Stats encadrées<small>Devine le Pokémon en comparant tes essais</small></button>
     <button type="button" class="primary big pkd" data-mode="pkd">🔳 Pokédoku<small>Remplis la grille : un Pokémon par case, selon les conditions</small></button>
+    <button type="button" class="primary big pzl" data-mode="pzl">🧩 Puzzle<small>Zoom, silhouette, yeux, tête, queue… devine le Pokémon</small></button>
     <button type="button" class="primary big lb" data-mode="lb">🏆 Classement<small>Le top 5 de chaque mode</small></button>
   </section>
 
@@ -638,6 +650,31 @@ html.px .tc,html.px .tdt-log i,html.px .tdt-row{border-radius:0}
       <button id="tdtGiveUp" type="button">Abandonner</button>
       <button id="tdtNext" type="button" class="primary" hidden>Suivant</button>
     </div>
+  </section>
+
+  <section class="card" id="modePzl" hidden>
+    <div class="scores" style="justify-content:center">
+      <div class="score"><b id="pzStreak">0</b><span>Série</span></div>
+      <div class="score"><b id="pzBest">0</b><span>Meilleure</span></div>
+    </div>
+    <div class="opts">
+      <label><span>Puzzle</span> <select id="pzType"></select></label>
+      <label id="pzDezWrap" class="chk"><input type="checkbox" id="pzDez" checked> <span>Dézoomer à chaque erreur</span></label>
+    </div>
+    <div class="status" id="pzStatus" role="status" aria-live="polite"></div>
+    <div class="pz-box" id="pzBox"></div>
+    <ul class="pz-hints" id="pzHints"></ul>
+    <form class="row" id="pzForm" autocomplete="off">
+      <input id="pzGuess" list="pzNames" placeholder="Nom du Pokémon" aria-label="Nom du Pokémon" autocapitalize="off" spellcheck="false">
+      <button class="primary" id="pzSubmit" type="submit">Valider</button>
+    </form>
+    <datalist id="pzNames"></datalist>
+    <div class="actions">
+      <button id="pzHintBtn" type="button">💡 Indice</button>
+      <button id="pzGiveUp" type="button">Abandonner</button>
+      <button id="pzNext" type="button" class="primary" hidden>Suivant</button>
+    </div>
+    <div class="meta"><span id="pzTries">Essais : 0</span><span>Essais illimités</span></div>
   </section>
 
   <section class="card" id="modeLb" hidden>
