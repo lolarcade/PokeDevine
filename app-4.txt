@@ -1,4 +1,4 @@
-85,70,40,40,60;625,65,125,100,60,70,70;627,70,83,50,37,50,60;629,70,55,75,45,65,60;633,52,65,50,45,50,38;634,72,85,70,65,70,58;636,55,85,55,50,55,60;650,56,61,65,48,45,38;651,61,78,95,56,58,57;653,40,45,40,62,60,60;654,59,59,58,90,70,73;656,41,56,40,62,44,71;657,54,63,52,83,56,97;659,38,36,38,32,36,57;661,45,50,43,40,38,62;662,62,73,55,56,52,84;664,38,35,40,27,25,35;665,45,22,60,27,30,29;667,62,50,58,73,54,72;669,44,38,39,61,79,42;670,54,45,47,75,98,52;672,66,65,48,62,57,52;674,67,82,62,46,48,43;677,62,48,54,63,60,68;679,45,80,100,35,37,28;680,59,110,150,45,49,35;682,78,52,60,63,65,23;684,62,48,66,59,57,49;686,53,54,53,37,46,45;688,42,52,67,39,56,50;690,50,60,60,60,60,30;692,50,53,62,58,63,44;694,44,38,33,61,43,70;696,58,89,77,45,45,48;698,77,59,50,67,63,46;704,45,50,35,55,75,40;705,68,75,53,83,113,60;708,43,70,48,50,60,38;710,49,66,70,44,55,51;712,55,69,85,32,35,28;714,40,30,35,45,40,55;722,68,55,55,50,50,42;723,78,75,75,70,70,52;725,45,65,40,60,40,70;726,65,85,50,80,50,90;728,50,54,54,66,56,40;729,60,69,69,91,81,50;731,35,75,30,30,30,65;732,55,85,50,40,50,75;734,48,70,30,30,30,45;736,47,62,45,55,45,46;737,57,82,95,55,75,36;739,47,82,57,42,47,63;742,40,45,40,55,40,84;744,45,65,40,30,40,60;747,50,53,62,43,52,45;749,70,100,70,45,55,45;751,38,40,52,40,72,27;753,40,55,35,50,35,35;755,40,35,55,65,75,15;757,48,44,40,71,40,77;759,70,75,50,45,50,50;761,42,30,38,30,38,32;762,52,40,48,40,48,62;767,25,35,40,20,30,80;769,55,55,80,70,45,15;772,95,95,95,95,95,59;782,45,55,65,45,45,45;783,55,75,90,65,70,65;789,43,29,31,29,31,37;790,43,29,131,29,131,37;803,67,73,67,73,67,73;808,46,65,65,55,35,34;810,50,65,50,40,40,65;811,70,85,70,55,60,80;813,50,71,40,40,40,69;814,65,86,60,55,60,94;816,50,40,40,70,40,70;817,65,60,55,95,55,90;819,70,55,55,35,35,25;821,38,47,35,33,35,57;822,68,67,55,43,55,77;824,25,20,20,25,45,45;825,50,35,80,50,90,30;827,40,28,28,47,52,50;829,40,40,60,40,60,10;831,42,40,55,40,45,48;833,50,64,50,38,38,44;835,59,45,50,40,50,26;837,30,40,50,40,50,30;838,80,60,90,60,70,50;840,40,40,80,40,40,20;843,52,57,75,35,50,46;846,41,63,40,40,30,66;848,40,38,35,54,35,40;850,50,65,45,50,50,45;852,50,68,60,50,50,32;854,40,45,45,74,54,50;856,42,30,45,56,53,39;857,57,40,65,86,73,49;859,45,45,30,55,40,50;860,65,60,45,75,55,70;868,45,40,40,50,61,34;872,30,25,35,45,30,20;878,72,80,49,40,49,40;884,70,95,115,120,50,85;885,28,60,30,40,30,82;886,68,80,50,60,50,102;891,60,90,60,53,50,72;906,40,61,54,45,45,65;907,61,80,63,60,63,83;909,67,45,59,63,40,36;910,81,55,78,90,58,49;912,55,65,45,50,45,50;913,70,85,65,65,60,65;915,54,45,40,35,45,35;917,35,41,45,29,40,20;919,33,46,40,21,25,45;921,45,50,20,40,25,60;922,60,75,40,50,40,85;924,50,50,45,40,45,75;926,37,55,70,30,55,65;928,41,35,45,58,51,30;929,52,53,60,78,78,33;932,55,55,75,35,35,25;933,60,60,100,35,65,35;935,40,50,40,50,40,35;938,61,31,41,59,35,45;940,40,40,35,55,40,70;942,60,78,60,40,51,51;944,40,65,35,40,35,75;946,40,65,30,45,35,60;948,40,40,35,50,100,70;951,50,62,40,62,40,50;953,41,50,60,31,58,30;955,30,35,30,55,30,75;957,50,45,45,35,64,58;958,65,55,55,45,82,78;960,10,55,25,35,25,95;963,45,70,63,30,45,47;965,45,70,63,30,45,47;969,48,35,42,105,60,60;971,50,61,60,30,55,34;974,108,68,45,30,40,43;996,65,75,45,35,45,55;997,90,95,66,45,65,62;999,45,30,70,75,70,10;1011,80,80,110,95,80,40;1012,40,45,45,74,54,50";
+,50,47,50,57,50,65;597,44,50,91,24,86,10;599,40,55,70,45,60,30;600,60,80,95,70,85,50;602,35,55,40,45,40,60;603,65,85,70,75,70,40;605,55,55,55,85,55,30;607,50,30,55,65,55,20;608,60,40,60,95,60,55;610,46,87,60,30,40,57;611,66,117,70,40,50,67;613,55,70,40,60,40,40;616,50,40,85,40,65,25;619,45,85,50,55,50,65;622,59,74,50,35,50,35;624,45,85,70,40,40,60;625,65,125,100,60,70,70;627,70,83,50,37,50,60;629,70,55,75,45,65,60;633,52,65,50,45,50,38;634,72,85,70,65,70,58;636,55,85,55,50,55,60;650,56,61,65,48,45,38;651,61,78,95,56,58,57;653,40,45,40,62,60,60;654,59,59,58,90,70,73;656,41,56,40,62,44,71;657,54,63,52,83,56,97;659,38,36,38,32,36,57;661,45,50,43,40,38,62;662,62,73,55,56,52,84;664,38,35,40,27,25,35;665,45,22,60,27,30,29;667,62,50,58,73,54,72;669,44,38,39,61,79,42;670,54,45,47,75,98,52;672,66,65,48,62,57,52;674,67,82,62,46,48,43;677,62,48,54,63,60,68;679,45,80,100,35,37,28;680,59,110,150,45,49,35;682,78,52,60,63,65,23;684,62,48,66,59,57,49;686,53,54,53,37,46,45;688,42,52,67,39,56,50;690,50,60,60,60,60,30;692,50,53,62,58,63,44;694,44,38,33,61,43,70;696,58,89,77,45,45,48;698,77,59,50,67,63,46;704,45,50,35,55,75,40;705,68,75,53,83,113,60;708,43,70,48,50,60,38;710,49,66,70,44,55,51;712,55,69,85,32,35,28;714,40,30,35,45,40,55;722,68,55,55,50,50,42;723,78,75,75,70,70,52;725,45,65,40,60,40,70;726,65,85,50,80,50,90;728,50,54,54,66,56,40;729,60,69,69,91,81,50;731,35,75,30,30,30,65;732,55,85,50,40,50,75;734,48,70,30,30,30,45;736,47,62,45,55,45,46;737,57,82,95,55,75,36;739,47,82,57,42,47,63;742,40,45,40,55,40,84;744,45,65,40,30,40,60;747,50,53,62,43,52,45;749,70,100,70,45,55,45;751,38,40,52,40,72,27;753,40,55,35,50,35,35;755,40,35,55,65,75,15;757,48,44,40,71,40,77;759,70,75,50,45,50,50;761,42,30,38,30,38,32;762,52,40,48,40,48,62;767,25,35,40,20,30,80;769,55,55,80,70,45,15;772,95,95,95,95,95,59;782,45,55,65,45,45,45;783,55,75,90,65,70,65;789,43,29,31,29,31,37;790,43,29,131,29,131,37;803,67,73,67,73,67,73;808,46,65,65,55,35,34;810,50,65,50,40,40,65;811,70,85,70,55,60,80;813,50,71,40,40,40,69;814,65,86,60,55,60,94;816,50,40,40,70,40,70;817,65,60,55,95,55,90;819,70,55,55,35,35,25;821,38,47,35,33,35,57;822,68,67,55,43,55,77;824,25,20,20,25,45,45;825,50,35,80,50,90,30;827,40,28,28,47,52,50;829,40,40,60,40,60,10;831,42,40,55,40,45,48;833,50,64,50,38,38,44;835,59,45,50,40,50,26;837,30,40,50,40,50,30;838,80,60,90,60,70,50;840,40,40,80,40,40,20;843,52,57,75,35,50,46;846,41,63,40,40,30,66;848,40,38,35,54,35,40;850,50,65,45,50,50,45;852,50,68,60,50,50,32;854,40,45,45,74,54,50;856,42,30,45,56,53,39;857,57,40,65,86,73,49;859,45,45,30,55,40,50;860,65,60,45,75,55,70;868,45,40,40,50,61,34;872,30,25,35,45,30,20;878,72,80,49,40,49,40;884,70,95,115,120,50,85;885,28,60,30,40,30,82;886,68,80,50,60,50,102;891,60,90,60,53,50,72;906,40,61,54,45,45,65;907,61,80,63,60,63,83;909,67,45,59,63,40,36;910,81,55,78,90,58,49;912,55,65,45,50,45,50;913,70,85,65,65,60,65;915,54,45,40,35,45,35;917,35,41,45,29,40,20;919,33,46,40,21,25,45;921,45,50,20,40,25,60;922,60,75,40,50,40,85;924,50,50,45,40,45,75;926,37,55,70,30,55,65;928,41,35,45,58,51,30;929,52,53,60,78,78,33;932,55,55,75,35,35,25;933,60,60,100,35,65,35;935,40,50,40,50,40,35;938,61,31,41,59,35,45;940,40,40,35,55,40,70;942,60,78,60,40,51,51;944,40,65,35,40,35,75;946,40,65,30,45,35,60;948,40,40,35,50,100,70;951,50,62,40,62,40,50;953,41,50,60,31,58,30;955,30,35,30,55,30,75;957,50,45,45,35,64,58;958,65,55,55,45,82,78;960,10,55,25,35,25,95;963,45,70,63,30,45,47;965,45,70,63,30,45,47;969,48,35,42,105,60,60;971,50,61,60,30,55,34;974,108,68,45,30,40,43;996,65,75,45,35,45,55;997,90,95,66,45,65,62;999,45,30,70,75,70,10;1011,80,80,110,95,80,40;1012,40,45,45,74,54,50";
 EXTRA_ST.split(";").forEach(t => { const a = t.split(",").map(Number); STATS["sp" + a[0]] = a.slice(1); });
 const EXTRA_NUMS = new Set(DEX_EXTRA.split("|").map(t => +t.split(" ")[0]));
 const ENCEXTRA = DEXSP.filter(d => EXTRA_NUMS.has(d.n)).map(d => ["sp" + d.n, d.n, d.name, DEX_TYPES[d.n-1] || [], [], ""]);
@@ -306,6 +306,110 @@ $("oVar").addEventListener("change", () => { oVar = +$("oVar").value; newOrdRoun
   });
 })();
 
+// ===== Mode « Pokédoku » =====
+const PKD = {n:3, rows:[], cols:[], cells:[], left:0, sel:null, over:true, fail:false, started:false, streak:{3:0,4:0}};
+let PKD_C = null, PKD_M = null;
+function pkdConds(){
+  if(PKD_C) return PKD_C;
+  const pool = uniPool(), leg = new Set([772,773,789,790,808,891,905]);
+  LEGEND.forEach(sl => { const r = DATA.find(p => p[0] === sl); if(r){ const n = dexNum(r); if(n) leg.add(n); } });
+  const num = p => p[1] <= 1025 ? p[1] : (dexNum(p) || 0);
+  const SN = [oL("PV","HP"), oL("Attaque","Attack"), oL("Défense","Defense"), oL("Att. Spé.","Sp. Atk"), oL("Déf. Spé.","Sp. Def"), oL("Vitesse","Speed")];
+  const C = [];
+  const add = (key, label, test) => C.push({key, label, mask: Uint8Array.from(pool, p => test(p) ? 1 : 0)});
+  TYPES.forEach(t => add("t:"+t, t, p => p[3].map(tType).includes(t)));
+  for(let g = 1; g <= 9; g++) add("gen", oL("Génération ","Generation ")+g, p => genOf(num(p)) === g);
+  add("leg", oL("Légendaire / Fabuleux","Legendary / Mythical"), p => leg.has(num(p)));
+  for(let k = 0; k < 6; k++){
+    [80,90,100,110,120,130,140].forEach(v => add("s"+k, SN[k]+" > "+v, p => STATS[p[0]][k] > v));
+    [30,40,50,60,70].forEach(v => add("s"+k, SN[k]+" < "+v, p => STATS[p[0]][k] < v));
+  }
+  [500,550,600,650,700].forEach(v => add("bst", "Total > "+v, p => STATS[p[0]].reduce((a,b)=>a+b,0) > v));
+  [250,300,350,400].forEach(v => add("bst", "Total < "+v, p => STATS[p[0]].reduce((a,b)=>a+b,0) < v));
+  PKD_M = C.map(a => C.map(b => { let c = 0; for(let i = 0; i < pool.length; i++) if(a.mask[i] && b.mask[i]) c++; return c; }));
+  C.forEach((c,i) => c.i = i);
+  return PKD_C = C;
+}
+function pkdMake(n){
+  const C = pkdConds(), M = PKD_M, W = c => c.key[0] === "t" ? 3 : c.key === "gen" ? 3 : c.key === "leg" ? 4 : 1;
+  const sh = a => a.map(i => [-Math.log(Math.random())/W(C[i]), i]).sort((x,y) => x[0]-y[0]).map(x => x[1]);
+  for(let t = 0; t < 20000; t++){
+    const idx = sh(C.map((c,i)=>i)), cols = [], keys = new Set();
+    for(const i of idx){ if(cols.length === n) break; if(keys.has(C[i].key)) continue; cols.push(i); keys.add(C[i].key); }
+    const cand = sh(idx.filter(i => !keys.has(C[i].key) && cols.every(c => M[i][c] >= 1 && M[i][c] <= 10))), rows = [];
+    for(const i of cand){ if(rows.length === n) break; if(rows.some(r => C[r].key === C[i].key)) continue; rows.push(i); }
+    if(rows.length === n) return {rows, cols};
+  }
+  return null;
+}
+function pkdAnswers(r, c){ const pool = uniPool(), a = PKD_C[PKD.rows[r]].mask, b = PKD_C[PKD.cols[c]].mask, o = []; for(let i = 0; i < pool.length; i++) if(a[i] && b[i]) o.push(pool[i]); return o; }
+function pkdKey(){ return "pkd" + PKD.n; }
+function pkdRender(){
+  const n = PKD.n, C = PKD_C, g = $("pkdGrid");
+  g.style.gridTemplateColumns = "minmax(54px,.9fr) repeat("+n+",minmax(0,1fr))";
+  let h = '<div></div>' + PKD.cols.map(i => '<div class="pk-h">'+C[i].label+'</div>').join("");
+  for(let r = 0; r < n; r++){
+    h += '<div class="pk-h">'+C[PKD.rows[r]].label+'</div>';
+    for(let c = 0; c < n; c++){
+      const x = PKD.cells[r][c], sel = PKD.sel && PKD.sel[0] === r && PKD.sel[1] === c;
+      h += '<button type="button" class="pk-c'+(x ? (x.rev ? " rev" : " ok") : "")+(sel ? " sel" : "")+'" data-r="'+r+'" data-c="'+c+'"'+(x && !x.rev ? " disabled" : "")+' aria-label="'+(r+1)+','+(c+1)+'">'+(x ? pimg(x.p[0],"pk")+'<small></small>' : "")+'</button>';
+    }
+  }
+  g.innerHTML = h;
+  g.querySelectorAll(".pk-c").forEach(b => { const x = PKD.cells[+b.dataset.r][+b.dataset.c]; if(x) b.querySelector("small").textContent = x.p[2]; });
+  $("pkdLeft").textContent = oL("Tentatives restantes : ","Attempts left: ") + PKD.left;
+  $("pkdStreak").textContent = PKD.streak[n]; $("pkdBest").textContent = (store.pkdBest || {})[pkdKey()] || 0;
+}
+function pkdNew(){
+  PKD.n = +$("pkdSize").value; const n = PKD.n, g = pkdMake(n);
+  PKD.rows = g.rows; PKD.cols = g.cols; PKD.cells = Array.from({length:n}, () => Array(n).fill(null));
+  PKD.left = n*n; PKD.sel = null; PKD.over = false; PKD.fail = false; PKD.started = false;
+  $("pkdGuess").value = ""; $("pkdGuess").disabled = false; $("pkdSubmit").disabled = false; $("pkdGiveUp").hidden = false; $("pkdNext").hidden = true;
+  const st = $("pkdStatus"); st.textContent = oL("Choisis une case, puis propose un Pokémon qui respecte les deux conditions.","Pick a cell, then name a Pokémon that fits both conditions."); st.className = "status";
+  pkdRender();
+}
+function pkdEnd(msg, cls, reveal){
+  PKD.over = true; PKD.sel = null;
+  if(reveal) for(let r = 0; r < PKD.n; r++) for(let c = 0; c < PKD.n; c++) if(!PKD.cells[r][c]){ const a = pkdAnswers(r,c); PKD.cells[r][c] = {p:a[Math.floor(Math.random()*a.length)], rev:true}; }
+  $("pkdGuess").disabled = true; $("pkdSubmit").disabled = true; $("pkdGiveUp").hidden = true; $("pkdNext").hidden = false;
+  const st = $("pkdStatus"); st.textContent = msg; st.className = "status " + cls; pkdRender(); $("pkdNext").focus();
+}
+function pkdTry(){
+  if(PKD.over) return;
+  const st = $("pkdStatus"), raw = $("pkdGuess").value.trim(), v = norm(raw); if(!v) return;
+  if(!PKD.sel){ st.textContent = oL("Choisis d'abord une case.","Pick a cell first."); st.className = "status bad"; return; }
+  const ms = uniPool().filter(p => norm(p[2]) === v);
+  if(!ms.length){ st.textContent = oL("Nom inconnu, réessaie.","Unknown name, try again."); st.className = "status bad"; return; }
+  const [r, c] = PKD.sel, A = PKD_C[PKD.rows[r]].mask, B = PKD_C[PKD.cols[c]].mask, pool = uniPool();
+  const hit = ms.find(p => { const i = pool.indexOf(p); return A[i] && B[i]; });
+  PKD.started = true; PKD.left--; $("pkdGuess").value = "";
+  if(hit){
+    PKD.cells[r][c] = {p:hit}; PKD.sel = null; pkdRender();
+    if(PKD.cells.every(row => row.every(x => x))){
+      PKD.streak[PKD.n]++; store.pkdBest = store.pkdBest || {};
+      if(PKD.streak[PKD.n] > (store.pkdBest[pkdKey()] || 0)) store.pkdBest[pkdKey()] = PKD.streak[PKD.n];
+      save(); pkdEnd(oL("Grille parfaite ! Série : ","Perfect grid! Streak: ") + PKD.streak[PKD.n], "good", false); return;
+    }
+    st.textContent = oL("Bien joué !","Nice!"); st.className = "status good";
+  } else {
+    if(!PKD.fail){ PKD.fail = true; PKD.streak[PKD.n] = 0; }
+    pkdRender();
+    const el = $("pkdGrid").querySelector('.pk-c[data-r="'+r+'"][data-c="'+c+'"]'); if(el){ el.classList.add("bad"); setTimeout(() => el.classList.remove("bad"), 700); }
+    st.textContent = oL("Ce n'est pas ça. La grille parfaite est perdue, mais continue !","Not it. The perfect grid is lost, but keep going!"); st.className = "status bad";
+  }
+  if(PKD.left <= 0) pkdEnd(oL("Plus de tentatives. Série parfaite perdue.","Out of attempts. Perfect streak lost."), "bad", true);
+  else pkdRender();
+}
+$("pkdGrid").addEventListener("click", e => { const b = e.target.closest(".pk-c"); if(!b || PKD.over || b.disabled) return; PKD.sel = [+b.dataset.r, +b.dataset.c]; pkdRender(); $("pkdGuess").focus(); });
+$("pkdForm").addEventListener("submit", e => { e.preventDefault(); pkdTry(); });
+$("pkdGiveUp").addEventListener("click", () => { if(PKD.over) return; PKD.streak[PKD.n] = 0; pkdEnd(oL("Voilà un exemple pour chaque case. Série parfaite perdue.","Here is an example for each cell. Perfect streak lost."), "bad", true); });
+$("pkdNext").addEventListener("click", pkdNew);
+$("pkdSize").addEventListener("change", pkdNew);
+function pkdOpen(){
+  if(!$("pkdNames").children.length) $("pkdNames").innerHTML = [...new Set(uniPool().map(p => p[2]))].sort((a,b) => a.localeCompare(b, LANG === "en" ? "en" : "fr", {sensitivity:"base"})).map(n => '<option value="'+n.replace(/"/g,"&quot;")+'">').join("");
+  if(PKD.over) pkdNew(); else pkdRender();
+}
+
 // ===== Comptes et classements partagés =====
 const FILTERS = [["all","Tous"],["mono","Monotype"],["legend","Légendaires"],["mega","Méga-évolutions"]];
 const BOARD_GROUPS = [
@@ -313,6 +417,7 @@ const BOARD_GROUPS = [
   {title:"Trouve la stat", boards:[["stat","Plus longue série",1]]},
   {title:"Ordre de grandeur", boards:[["encord_hp","PV",1],["encord_atk","Attaque",1],["encord_def","Défense",1],["encord_spa","Attaque Spéciale",1],["encord_spd","Défense Spéciale",1],["encord_spe","Vitesse",1],["encord_bst","Total des stats",1],["encord_dex","Numéro du dex",1]]},
   {title:"Numéro du dex", boards:[["dex","Numéro → Pokémon",1],["dexrev","Pokémon → numéro",1]]},
+  {title:"Pokédoku", boards:[["pkd3","Grille 3×3 · série parfaite",1],["pkd4","Grille 4×4 · série parfaite",1]]},
   {title:"Pokédle", boards:[["encpdl-low","Moins d'essais",-1]]},
   {title:"Stats encadrées", boards:[["encstat-low","Variante Stat · moins d'essais",-1],["encclassique-low","Variante Classique · moins d'essais",-1],["enctotal-low","Variante Total · moins d'essais",-1]]},
   {title:"Choisis la stat · BST le plus haut", boards:FILTERS.map(([k,l]) => [k, l, 1])},
@@ -326,6 +431,7 @@ function myScores(){
   if(store.dexBest) o.dex = store.dexBest;
   if(store.dexRevBest) o.dexrev = store.dexRevBest;
   Object.entries(store.encBests || {}).forEach(([k,v]) => { if(v) o[k] = v; });
+  Object.entries(store.pkdBest || {}).forEach(([k,v]) => { if(v) o[k] = v; });
   Object.entries(store.draftBests || {}).forEach(([k,v]) => { if(v != null) o[k] = v; });
   return o;
 }
@@ -334,8 +440,8 @@ function mergeIntoLocal(cloud){
   const m = myScores();
   Object.keys(cloud || {}).forEach(k => { if(typeof cloud[k] === "number") m[k] = better(k, m[k], cloud[k]); });
   store.best = m.poke || 0; store.bestPerfect = m.perfect || 0; store.statBest = m.stat || 0; store.dexBest = m.dex || 0; store.dexRevBest = m.dexrev || 0;
-  store.draftBests = {}; store.encBests = {};
-  Object.keys(m).forEach(k => { if(k.startsWith("enc")) store.encBests[k] = m[k]; else if(!["poke","perfect","stat","dex","dexrev"].includes(k)) store.draftBests[k] = m[k]; });
+  store.draftBests = {}; store.encBests = {}; store.pkdBest = {pkd3: m.pkd3 || 0, pkd4: m.pkd4 || 0};
+  Object.keys(m).forEach(k => { if(k.startsWith("enc")) store.encBests[k] = m[k]; else if(!["poke","perfect","stat","dex","dexrev","pkd3","pkd4"].includes(k)) store.draftBests[k] = m[k]; });
 }
 const LB = {db:null, ready:null, rows:[], unsub:null, busy:false, again:false, last:null, canWrite:false};
 const ACC = {id:null, name:null, h:null};
@@ -448,98 +554,4 @@ async function lbOpen(){
     clearTimeout(timer);
     LB.rows = snap.docs.filter(x => x.exists).map(x => { const v = x.data() || {}; return {id:x.id, name:v.name, s:(v.s && typeof v.s === "object") ? v.s : {}}; });
     if(!$("modeLb").hidden) lbRender();
-  }, e => { clearTimeout(timer); LB.unsub = null; st.className = "status bad"; st.textContent = "Classement indisponible."; });
-}
-// --- Compte : pseudo unique + mot de passe (haché dans le navigateur, PBKDF2)
-const b64 = u => btoa(String.fromCharCode(...u));
-const unb64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
-async function derive(pw, saltB64){
-  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
-  const bits = await crypto.subtle.deriveBits({name:"PBKDF2", hash:"SHA-256", salt:unb64(saltB64), iterations:100000}, k, 256);
-  return b64(new Uint8Array(bits));
-}
-let accMode = "login";
-function accStatus(msg, cls){ const st = $("accStatus"); st.textContent = msg; st.className = "status " + (cls || ""); }
-function accRefresh(){
-  const on = !!ACC.id;
-  $("accOut").hidden = on; $("accIn").hidden = !on; $("accName").textContent = ACC.name || "";
-  $("accBtnTxt").textContent = on ? "👤 " + ACC.name : "👤 Connexion";
-}
-function accSetTab(m){
-  accMode = m;
-  document.querySelectorAll("#accTabs .tab").forEach(b => b.classList.toggle("on", b.dataset.acc === m));
-  $("accPass2").hidden = m !== "create";
-  $("accGo").textContent = m === "create" ? "Créer mon compte" : "Se connecter";
-  $("accPass").autocomplete = m === "create" ? "new-password" : "current-password";
-  accStatus("");
-}
-$("accTabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if(b) accSetTab(b.dataset.acc); });
-$("accForm").addEventListener("submit", async e => {
-  e.preventDefault();
-  const go = $("accGo"); if(go.disabled) return;
-  const pseudo = $("accPseudo").value.trim(), pw = $("accPass").value, id = pseudo.toLowerCase();
-  if(!/^[A-Za-z0-9_-]{3,16}$/.test(pseudo)) return accStatus("Pseudo : 3 à 16 caractères (lettres, chiffres, _ ou -).", "bad");
-  if(pw.length < 6) return accStatus("Mot de passe : 6 caractères minimum.", "bad");
-  if(accMode === "create" && pw !== $("accPass2").value) return accStatus("Les deux mots de passe sont différents.", "bad");
-  if(!window.crypto || !crypto.subtle) return accStatus("Ce navigateur ne permet pas de créer un compte.", "bad");
-  go.disabled = true; accStatus("Un instant…");
-  try{
-    await lbInit();
-    if(!LB.db) return accStatus("Comptes indisponibles ici : ouvre le jeu depuis son lien partagé.", "bad");
-    const ref = LB.db.doc("players/" + id);
-    let cloud = {}, name = pseudo;
-    if(accMode === "create"){
-      if(!LB.canWrite) return accStatus("Tu n'as pas le droit de créer un compte sur cette page.", "bad");
-      const lease = await ref.acquire({holder: b64(crypto.getRandomValues(new Uint8Array(9))), ttlMs: 10000});
-      if(!lease.acquired) return accStatus("Ce pseudo est en cours de création, réessaie dans un instant.", "bad");
-      const cur = await ref.get();
-      if(cur.exists && cur.data() && cur.data().h) return accStatus("Ce pseudo est déjà pris.", "bad");
-      const salt = b64(crypto.getRandomValues(new Uint8Array(16))), h = await derive(pw, salt);
-      await ref.set({name: pseudo, salt, h, s: myScores(), t: Date.now()});
-      ACC.id = id; ACC.name = pseudo; ACC.h = h;
-    } else {
-      const cur = await ref.get(), d = cur.exists ? cur.data() : null;
-      if(!d || !d.h || !d.salt) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
-      const h = await derive(pw, d.salt);
-      if(h !== d.h) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
-      ACC.id = id; ACC.name = d.name || pseudo; ACC.h = h; cloud = d.s || {};
-    }
-    mergeIntoLocal(cloud); accSave(); try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(_){}
-    LB.last = null; lbPush(); accRefresh();
-    $("accPass").value = $("accPass2").value = "";
-    accStatus(accMode === "create" ? "Compte créé, tu es connecté." : "Connecté. Tes records sont récupérés.", "good");
-  }catch(err){
-    accStatus(err && err.code === "exists" ? "Ce pseudo est déjà pris." : "Une erreur est survenue, réessaie.", "bad");
-  }finally{ go.disabled = false; }
-});
-$("accLogout").addEventListener("click", () => {
-  ACC.id = ACC.name = ACC.h = null; accSave();
-  store.best = 0; store.bestPerfect = 0; store.statBest = 0; store.dexBest = 0; store.dexRevBest = 0; store.draftBests = {}; store.encBests = {};
-  try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(e){}
-  LB.last = null; streak = 0; perfect = 0; sStreak = 0; xStreakF = 0; xStreakR = 0; renderScores(); renderStatScores(); renderDexScores();
-  accRefresh(); accStatus("Déconnecté.", "good");
-});
-
-// ===== Menu =====
-function setMode(m){
-  const stat = m === "stat", poke = m === "poke", draft = m === "draft", lb = m === "lb", acc = m === "acc", dex = m === "dex", enc = m === "enc", pdl = m === "pdl", ord = m === "ord", game = stat || poke || draft || lb || acc || dex || enc || pdl || ord;
-  $("home").hidden = game; $("accMini").hidden = game;
-  if(["poke","draft","stat","dex","enc","pdl","ord","lb"].includes(m)) document.body.dataset.m = m; else delete document.body.dataset.m;
-  $("top").hidden = !game; $("backNav").hidden = !game;
-  $("modePoke").hidden = !poke; $("modeStat").hidden = !stat; $("modeDraft").hidden = !draft; $("modeLb").hidden = !lb; $("modeAcc").hidden = !acc; $("modeDex").hidden = !dex; $("scoresDex").hidden = !dex; $("modeEnc").hidden = !enc; $("modePdl").hidden = !pdl; $("modeOrd").hidden = !ord;
-  $("scoresPoke").hidden = !poke; $("scoresStat").hidden = !stat; $("scoresDraft").hidden = !draft;
-  $("title").innerHTML = stat ? "Trouve les stats" : draft ? "Choisis les stats" : lb ? "Classements" : dex ? "Numéro du dex" : enc ? "Stats encadrées" : ord ? "Ordre de grandeur" : pdl ? "Pokédle" : acc ? "Mon compte" : "Quel est ce Pok\u00e9mon&nbsp;?";
-  if(stat && !sp) newStatRound();
-  if(draft) newDraft();
-  if(dex && !xp) newDexRound();
-  if(enc && !ep) newEncRound();
-  if(pdl && !pp) newPdlRound();
-  if(ord && !oPair) newOrdRound();
-  if(lb) lbOpen();
-  if(acc){ accRefresh(); accStatus(""); }
-  renderScores(); renderStatScores(); renderDexScores();
-}
-document.addEventListener("click", e => { if(!e.target.closest("#home,#accMini")) return; const b = e.target.closest("[data-mode]"); if(b) setMode(b.dataset.mode); });
-$("backBtn").addEventListener("click", () => setMode("home"));
-accRefresh();
-setMode("home");
+  }, e => { clearTimeout(timer); LB.unsub = null; st.className = "status bad"; st.textContent = "Classement indisponibl

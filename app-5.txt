@@ -1,0 +1,96 @@
+e."; });
+}
+// --- Compte : pseudo unique + mot de passe (haché dans le navigateur, PBKDF2)
+const b64 = u => btoa(String.fromCharCode(...u));
+const unb64 = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+async function derive(pw, saltB64){
+  const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({name:"PBKDF2", hash:"SHA-256", salt:unb64(saltB64), iterations:100000}, k, 256);
+  return b64(new Uint8Array(bits));
+}
+let accMode = "login";
+function accStatus(msg, cls){ const st = $("accStatus"); st.textContent = msg; st.className = "status " + (cls || ""); }
+function accRefresh(){
+  const on = !!ACC.id;
+  $("accOut").hidden = on; $("accIn").hidden = !on; $("accName").textContent = ACC.name || "";
+  $("accBtnTxt").textContent = on ? "👤 " + ACC.name : "👤 Connexion";
+}
+function accSetTab(m){
+  accMode = m;
+  document.querySelectorAll("#accTabs .tab").forEach(b => b.classList.toggle("on", b.dataset.acc === m));
+  $("accPass2").hidden = m !== "create";
+  $("accGo").textContent = m === "create" ? "Créer mon compte" : "Se connecter";
+  $("accPass").autocomplete = m === "create" ? "new-password" : "current-password";
+  accStatus("");
+}
+$("accTabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if(b) accSetTab(b.dataset.acc); });
+$("accForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const go = $("accGo"); if(go.disabled) return;
+  const pseudo = $("accPseudo").value.trim(), pw = $("accPass").value, id = pseudo.toLowerCase();
+  if(!/^[A-Za-z0-9_-]{3,16}$/.test(pseudo)) return accStatus("Pseudo : 3 à 16 caractères (lettres, chiffres, _ ou -).", "bad");
+  if(pw.length < 6) return accStatus("Mot de passe : 6 caractères minimum.", "bad");
+  if(accMode === "create" && pw !== $("accPass2").value) return accStatus("Les deux mots de passe sont différents.", "bad");
+  if(!window.crypto || !crypto.subtle) return accStatus("Ce navigateur ne permet pas de créer un compte.", "bad");
+  go.disabled = true; accStatus("Un instant…");
+  try{
+    await lbInit();
+    if(!LB.db) return accStatus("Comptes indisponibles ici : ouvre le jeu depuis son lien partagé.", "bad");
+    const ref = LB.db.doc("players/" + id);
+    let cloud = {}, name = pseudo;
+    if(accMode === "create"){
+      if(!LB.canWrite) return accStatus("Tu n'as pas le droit de créer un compte sur cette page.", "bad");
+      const lease = await ref.acquire({holder: b64(crypto.getRandomValues(new Uint8Array(9))), ttlMs: 10000});
+      if(!lease.acquired) return accStatus("Ce pseudo est en cours de création, réessaie dans un instant.", "bad");
+      const cur = await ref.get();
+      if(cur.exists && cur.data() && cur.data().h) return accStatus("Ce pseudo est déjà pris.", "bad");
+      const salt = b64(crypto.getRandomValues(new Uint8Array(16))), h = await derive(pw, salt);
+      await ref.set({name: pseudo, salt, h, s: myScores(), t: Date.now()});
+      ACC.id = id; ACC.name = pseudo; ACC.h = h;
+    } else {
+      const cur = await ref.get(), d = cur.exists ? cur.data() : null;
+      if(!d || !d.h || !d.salt) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
+      const h = await derive(pw, d.salt);
+      if(h !== d.h) return accStatus("Pseudo ou mot de passe incorrect.", "bad");
+      ACC.id = id; ACC.name = d.name || pseudo; ACC.h = h; cloud = d.s || {};
+    }
+    mergeIntoLocal(cloud); accSave(); try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(_){}
+    LB.last = null; lbPush(); accRefresh();
+    $("accPass").value = $("accPass2").value = "";
+    accStatus(accMode === "create" ? "Compte créé, tu es connecté." : "Connecté. Tes records sont récupérés.", "good");
+  }catch(err){
+    accStatus(err && err.code === "exists" ? "Ce pseudo est déjà pris." : "Une erreur est survenue, réessaie.", "bad");
+  }finally{ go.disabled = false; }
+});
+$("accLogout").addEventListener("click", () => {
+  ACC.id = ACC.name = ACC.h = null; accSave();
+  store.best = 0; store.bestPerfect = 0; store.statBest = 0; store.dexBest = 0; store.dexRevBest = 0; store.draftBests = {}; store.encBests = {};
+  try{ localStorage.setItem("pokedevine", JSON.stringify(store)); }catch(e){}
+  LB.last = null; streak = 0; perfect = 0; sStreak = 0; xStreakF = 0; xStreakR = 0; renderScores(); renderStatScores(); renderDexScores();
+  accRefresh(); accStatus("Déconnecté.", "good");
+});
+
+// ===== Menu =====
+function setMode(m){
+  const stat = m === "stat", poke = m === "poke", draft = m === "draft", lb = m === "lb", acc = m === "acc", dex = m === "dex", enc = m === "enc", pdl = m === "pdl", ord = m === "ord", pkd = m === "pkd", game = stat || poke || draft || lb || acc || dex || enc || pdl || ord || pkd;
+  $("home").hidden = game; $("accMini").hidden = game;
+  if(["poke","draft","stat","dex","enc","pdl","ord","pkd","lb"].includes(m)) document.body.dataset.m = m; else delete document.body.dataset.m;
+  $("top").hidden = !game; $("backNav").hidden = !game;
+  $("modePoke").hidden = !poke; $("modeStat").hidden = !stat; $("modeDraft").hidden = !draft; $("modeLb").hidden = !lb; $("modeAcc").hidden = !acc; $("modeDex").hidden = !dex; $("scoresDex").hidden = !dex; $("modeEnc").hidden = !enc; $("modePdl").hidden = !pdl; $("modeOrd").hidden = !ord; $("modePkd").hidden = !pkd;
+  $("scoresPoke").hidden = !poke; $("scoresStat").hidden = !stat; $("scoresDraft").hidden = !draft;
+  $("title").innerHTML = stat ? "Trouve les stats" : draft ? "Choisis les stats" : lb ? "Classements" : dex ? "Numéro du dex" : enc ? "Stats encadrées" : ord ? "Ordre de grandeur" : pkd ? "Pokédoku" : pdl ? "Pokédle" : acc ? "Mon compte" : "Quel est ce Pok\u00e9mon&nbsp;?";
+  if(stat && !sp) newStatRound();
+  if(draft) newDraft();
+  if(dex && !xp) newDexRound();
+  if(enc && !ep) newEncRound();
+  if(pdl && !pp) newPdlRound();
+  if(ord && !oPair) newOrdRound();
+  if(pkd) pkdOpen();
+  if(lb) lbOpen();
+  if(acc){ accRefresh(); accStatus(""); }
+  renderScores(); renderStatScores(); renderDexScores();
+}
+document.addEventListener("click", e => { if(!e.target.closest("#home,#accMini")) return; const b = e.target.closest("[data-mode]"); if(b) setMode(b.dataset.mode); });
+$("backBtn").addEventListener("click", () => setMode("home"));
+accRefresh();
+setMode("home");
